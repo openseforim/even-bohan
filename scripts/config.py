@@ -39,7 +39,7 @@ scholars, its rich men and himself, which ends in a lament for the sufferings of
 known now above all for the passage in which the author wishes that he had been born a woman. No complete English
 translation is known."""
 
-BACKGROUND_BLURB = ""
+BACKGROUND_BLURB = "Kalonymus of Arles, how the book is built, and the persecutions of 1306–1321 behind it."
 
 INDEX_BODY = """<h2>The Hebrew text</h2>
 <ul>
