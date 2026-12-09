@@ -259,7 +259,7 @@ def toc_html():
 
 
 def index_page(counts):
-    bg = ('<p class="about-link"><a href="background.html">About the book →</a></p>'
+    bg = ('<p class="about-link"><a href="background.html">Background for the reader →</a></p>'
           if (ROOT / "BACKGROUND.md").exists() else "")
     page = HEAD.format(title=f"{C.SHORT}: Hebrew and English") + f"""<header class="home">
 <h1>{C.TITLE_HTML}</h1>
