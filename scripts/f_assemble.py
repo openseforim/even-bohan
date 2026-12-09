@@ -59,8 +59,11 @@ def assemble(num, units):
 
     rows = [r for r in allrows if takes(r)]
     sset = {B.split_spec(s)[0] for s in stems}
-    fns = {(f["page"], str(f["n"])): f for u in units for f in u["footnotes"]
-           if f["page"] in sset and (f["page"], str(f["n"])) in calls}
+    fns = {}  # a list per number: the print numbers two notes 166 on p047, and both are kept, in order
+    for u in units:
+        for f in u["footnotes"]:
+            if f["page"] in sset and (f["page"], str(f["n"])) in calls:
+                fns.setdefault((f["page"], str(f["n"])), []).append(f)
     problems = []
     warn = {}
 
@@ -86,7 +89,9 @@ def assemble(num, units):
     fn_en = []
     for stem, n, _ in hn:
         key = seq_to_key[int(n)]
-        f = fns.pop(key, None)
+        f = fns[key].pop(0) if fns.get(key) else None
+        if not fns.get(key):
+            fns.pop(key, None)
         if f is None:
             problems.append(f"footnote {key} has no English")
             fn_en.append(f"{n}) [missing]")

@@ -7,7 +7,7 @@ SUBTITLE = "The Touchstone (1322), with an English translation paragraph by para
 EDITION = "Lemberg 1865"
 SCAN_NAME = "the archive.org scan"
 NOTES_HEAD = "<i>Avnei Milluim</i>: the source notes of the 1865 edition, by Joseph Kohen-Zedek"
-REST = "The rest of the book (pp. 23–105 of the Lemberg edition) and the editors' front matter"
+REST = "The rest of the rhymed half (pp. 41–62 of the Lemberg edition), then the lament on the persecutions (pp. 102–104) and the author's closing note"
 
 # Page files are the images of the archive.org item evenboankalonymu01qalo (file pNNN = image NNNN of the item's jp2
 # set). The text begins on file p017 = printed page 1, so printed page = file number - 16.
@@ -42,6 +42,14 @@ PARTS = {
         "A foolish people; the decree in the court above and the lords of the demons; the wise die and the "
         "fool is honoured",
         ["p035+1"] + _pages(36, 38) + ["p039-1"]),
+    5: ("The Jewish year, festival by festival",
+        "What people do in place of what they should do: the New Year, the ten days and the Day of Atonement, "
+        "Sukkot, Hanukkah, Purim, the eve of Passover and the Seder night, Shavuot, the Sabbaths and festivals",
+        ["p039+1"] + _pages(40, 50)),
+    6: ("The men who boast (1)",
+        "The rich man; the man proud of his fathers and his lineage; the clever man without learning; "
+        "the pious cheat",
+        _pages(51, 56) + ["p057-1"]),
 }
 
 ABOUT = """Kalonymus ben Kalonymus ben Meir (born at Arles in 1286, died after 1328), called Maestro Calo, was a
@@ -90,7 +98,7 @@ WORK = {"schema": 1, "slug": "even-bohan", "order": 27, "kind": "translation",
         "title": "Kalonymus ben Kalonymus, *Even Boḥan*", "short_title": "*Even Boḥan*", "title_he": TITLE_HE,
         "author": "Kalonymus ben Kalonymus (1286 – after 1328)",
         "source_lang": "Hebrew",
-        "status_label": "In progress · pp. 1–23 of 105",
+        "status_label": "In progress · pp. 1–41 of the rhymed half (pp. 1–62)",
         "start": "part-01.html", "start_label": "The opening",
         "summary": "A moral satire in rhymed prose on the Jewish society of Provence and Catalonia, written in 1322, "
                    "with an English translation paragraph by paragraph.",

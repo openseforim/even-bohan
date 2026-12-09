@@ -1,0 +1,2030 @@
+# Part 5: The Jewish year, festival by festival
+# Write the alignment to part-05.align.txt (see scripts/seg_align.py)
+
+======== u1  (31 H, 89 E)
+H1: אספרה אל חוק יי.
+H2: כמה הוא שמור בידי בני ישראל
+H3: כמו שמקובל מסיני
+H4: זריזות גדולה נמצאת בם
+H5: בקיום המצות בדקדוק ופנאי⟦129⟧
+H6: חדשיהם ומועדיהם לכבדם כראוי
+H7: אינו עליהם לטורח.
+H8: רגליהם ירוצו להיות בטוב ביום טובה
+H9: כגבור לרוץ אורח.
+H10: מועד ושבת לעדות בכוסף
+H11: להכין זבח ומנחה.
+H12: איש כמתנת ידו
+H13: חיה ועוף בקר וצאן לטבחה.
+H14: מה נפלאו פניהם פני להבים
+H15: בערבי שבתות וימים טובים
+H16: בשחרם לטרף בהיותם כואבים.
+H17: לתור להם כל נתח טוב בבית הטבח.
+H18: והכינו את אשר יביאו
+H19: הפוחת לא יפחות משני תבשילים
+H20: והמוסיף הרי זה משובח.
+H21: מעדני מלך ביום ובלילה
+H22: הקהל חקה אחת התעודה.
+H23: ובמלאת כרסם ספקו
+H24: מיני מגדים בקנוח סעודה⟦130⟧
+H25: ולמען דעת צדקות עמינו
+H26: וכשרון מעשיהם.
+H27: אגיד מנהגם בחגיהם ובמועדיהם.
+H28: היאך הם נוהגים ורגילים.
+H29: בכל מועדי השנה הקטנים עם הגדולים
+H30: להסיר מעליהם חרפה ועלבון.
+H31: אחד לאחד למצוא חשבון.
+
+E1: I will tell
+E2: of the statute
+E3: of the Lord [Ps 2:7]:
+E4: how it is kept
+E5: in the hands
+E6: of the children
+E7: of Israel,
+E8: as it was received
+E9: from Sinai.
+E10: Great zeal is found
+E11: in them
+E12: in keeping the commandments,
+E13: with exactness
+E14: and leisure{129}.
+E15: Their new moons
+E16: and their appointed festivals:
+E17: to honour them
+E18: as is fitting is no burden
+E19: upon them [against Isa 1:14].
+E20: Their feet run [Isa 59:7]
+E21: to be
+E22: in good cheer
+E23: on the day
+E24: of good [Eccl 7:14],
+E25: like a strong man
+E26: to run his course [Ps 19:6].
+E27: Festival and Sabbath [Lam 2:6]
+E28: are a testimony ⚠1
+E29: to their longing
+E30: to prepare sacrifice
+E31: and offering [Ps 40:7],
+E32: each man according
+E33: to the gift
+E34: of his hand [Deut 16:17]:
+E35: beast and fowl,
+E36: cattle and sheep
+E37: for slaughter.
+E38: How wondrous are their faces,
+E39: faces of flames [Isa 13:8],
+E40: on the eves
+E41: of Sabbaths
+E42: and festival days,
+E43: when they seek early
+E44: for prey [Job 24:5]
+E45: while they are
+E46: in pain [Gen 34:25],
+E47: to search out
+E48: for themselves every good piece [Ezek 24:4]
+E49: in the slaughterhouse.
+E50: And they prepare what they bring
+E51: in [Exod 16:5]:
+E52: he who gives less may not give less
+E53: than two cooked dishes,
+E54: and he
+E55: who adds,
+E56: he is
+E57: to be praised [a talmudic phrase].
+E58: Royal dainties [Gen 49:20]
+E59: by day
+E60: and by night:
+E61: for the congregation there is one statute [Num 15:15],
+E62: the attestation.
+E63: And when their belly is full,
+E64: their sufficiency [Job 20:22]
+E65: is kinds
+E66: of sweet things
+E67: at the end
+E68: of the meal{130}.
+E69: And so
+E70: that the righteous acts [Mic 6:5]
+E71: of our people
+E72: and the skill
+E73: of their deeds [Eccl 4:4]
+E74: may be known,
+E75: I will tell their custom
+E76: on their feasts
+E77: and on their festivals:
+E78: how they conduct themselves
+E79: and what they are used
+E80: to do
+E81: in all the festivals
+E82: of the year,
+E83: the small
+E84: with the great,
+E85: to remove
+E86: from them reproach
+E87: and insult;
+E88: one by one,
+E89: to find the reckoning [Eccl 7:27].
+
+======== u2  (82 H, 191 E)
+H1: בריש שתא בריות בו יפקדו
+H2: לטוב ולמוטב ביום הזכרון.
+H3: בצאת השם ממקומו לדין עמים
+H4: בנסוע הארון.
+H5: יום הכסה עתיק יומין יתיב
+H6: וספרין פתיחו
+H7: לרצון או לחרון.
+H8: כל יושבי תבל אבב חוטרי מלי⟦131⟧
+H9: תחת השבט עוברים כבני מרון⟦132⟧
+H10: ומלאך מליץ בקול גדול קורא בגרון
+H11: שובה ישראל
+H12: מי בכם המיחלים
+H13: אסירי התקוה שובו לבצרון.
+H14: הירא את דבר השם
+H15: יזמין עצמו לתפלה
+H16: ולמלחמת היצר ולדורון⟦133⟧
+H17: מנחה היא חלבו ודמו שיתמעטו
+H18: בצום ובכי
+H19: ולב נשבר משנה שברון.
+H20: ראוי שיתאונן אדם מרשעו
+H21: גבר על חטאיו
+H22: מיראת חרב לי"י נוקמת
+H23: ומלא יגון ושברון.
+H24: אז ראיתי העם יוסיפו לחטוא
+H25: חרבם לטושה.
+H26: ומצחם נחושה
+H27: לא יצעקו לאל
+H28: לא צוחי למיכאל ולא לגבריאל.
+H29: ולא למטטרון.
+H30: העם לא נזהר למגדול ועד קטן.
+H31: בתקוע שופר לערבב השטן.
+H32: לשלח בו מגערת
+H33: גירא בעיניה⟦134⟧
+H34: להעתיק מעשיהם אל הכשרון.
+H35: או ירקד בין קרניהם⟦135⟧
+H36: לגאוה ובוז לבשו וילבשם
+H37: יעטו במעיל קנאה וחסרון.
+H38: נהגו כל ישראל.
+H39: בלילות האל.
+H40: לחלות פני אל.
+H41: לקדם אשמורות
+H42: בשפרפרא בנגהא.
+H43: ישחרונהו בזמירות ורון
+H44: והיום הזה עול ימים.
+H45: וזקן משכימי קום אל הכרמים.
+H46: להביא אל היקב פורה
+H47: בספינה או בקרון.
+H48: גדולה מזו הרבה ראיתי
+H49: העת עת שרב
+H50: זמנין דמשכא תקופת תמוז⟦136⟧ עד התם
+H51: מיבשת חבצלת השרון,
+H52: וקטב מרירי ישרק לזבוב
+H53: ושרץ העוף
+H54: עיני האנשים ינקרו
+H55: יכום בעורון.
+H56: ובאו ונחו בקערה ובכוס
+H57: הרך והענוג יאמר כמלעיג
+H58: מה נכבד היום
+H59: מה רב טוב ליום
+H60: טרחתי בסעודה והפסדתיה⟦137⟧
+H61: מה יתרון.
+H62: שמני ושקויי לזבוב ולדבורה
+H63: לברות למו
+H64: גם בלילה בני פרעוש יגלגלוני על יצועי
+H65: כאלו נפלתי במורד בית חורין⟦138⟧
+H66: שמעתי כאלה רבות
+H67: מלינים על י"י.
+H68: ברחובות קריה איש אל רעהו
+H69: והאנשים ינחשו
+H70: לפרש בזה פירוש ופתרון.
+H71: והמתברך בזה מתברך באלהי עקרון
+H72: והשיבו אותו תעתועים ותנחומי נשים.
+H73: תבלה ותחדש זבובים ויתושים.
+H74: תחדש ותבלה כנים ופרעושים.
+H75: כעת חיה יחדיו יחזו פניך.
+H76: כתות יפות.
+H77: כצפרים עפות
+H78: כעב תעופנה
+H79: סביב לשלחניך
+H80: לתשובת השנה תרבה זרע וקציר.
+H81: ותשיג דיש ובציר.
+H82: הקשואים והבצלים והחציר.
+
+E1: On the New Year [*be-resh shatta*],
+E2: on it creatures are visited [the Additional Prayer of the New Year]
+E3: for good
+E4: and for ill,
+E5: on the Day
+E6: of Remembrance,
+E7: when the Lord comes out
+E8: of His place [Isa 26:21]
+E9: to judge peoples [Isa 3:13],
+E10: when the ark sets out [Num 10:35].
+E11: On the day
+E12: of the covered moon [Ps 81:4]
+E13: the Ancient
+E14: of Days sits [Dan 7:9]
+E15: and the books are opened [Dan 7:10],
+E16: for favour
+E17: or for wrath.
+E18: All the inhabitants
+E19: of the world [Ps 33:8]
+E20: (at the gate of the fold there are words{131}) pass
+E21: under the rod [Lev 27:32]
+E22: like a flock
+E23: of sheep [*ki-venei maron*]{132}.
+E24: And an angel,
+E25: an advocate [Job 33:23],
+E26: cries with a great voice,
+E27: aloud [Isa 58:1]:
+E28: "Return, O Israel [Hos 14:2]!
+E29: Who among you are those
+E30: who wait?
+E31: Prisoners of hope,
+E32: return to the stronghold [Zech 9:12]."
+E33: He who fears the word
+E34: of the Lord [Exod 9:20]
+E35: will make himself ready
+E36: for prayer,
+E37: for the war against the inclination,
+E38: and for a gift{133}:
+E39: the offering is his fat
+E40: and his blood,
+E41: which are made less [Berakhot 17a]
+E42: by fasting
+E43: and weeping [Joel 2:12],
+E44: and a broken heart [Ps 51:19],
+E45: a double breaking [Jer 17:18].
+E46: It is fitting
+E47: that a man should complain
+E48: of his wickedness,
+E49: a man
+E50: over his sins [Lam 3:39],
+E51: for fear
+E52: of the sword
+E53: of the Lord [Isa 34:6]
+E54: that takes vengeance [Lev 26:25],
+E55: and be full
+E56: of grief
+E57: and breaking [Ezek 23:33, where: "drunkenness (*shikkaron*) and grief"; here *shibbaron*, "breaking"].
+E58: Then I saw the people:
+E59: they sin more
+E60: and more [Hos 13:2];
+E61: their sword is whetted [Ps 7:13],
+E62: and their forehead is bronze [Isa 48:4].
+E63: They do not cry out
+E64: to God;
+E65: there is no outcry
+E66: to Michael
+E67: and none
+E68: to Gabriel [Yerushalmi Berakhot 9:1],
+E69: nor to Metatron.
+E70: The people has taken no warning [Ezek 33:5],
+E71: from great
+E72: to small [Esth 1:5],
+E73: when the shofar is blown [Amos 3:6]
+E74: to confound Satan [Rosh Hashanah 16b],
+E75: to send against him rebuke [Deut 28:20],
+E76: an arrow
+E77: in his eye{134},
+E78: to move their deeds
+E79: over to uprightness.
+E80: Or else he will dance
+E81: between their horns{135}.
+E82: They have put
+E83: on pride
+E84: and contempt [Ps 31:19],
+E85: and it has clothed them;
+E86: they wrap themselves
+E87: in a cloak
+E88: of jealousy [Isa 59:17]
+E89: and want.
+E90: All Israel had the custom,
+E91: in these nights,
+E92: to entreat the favour
+E93: of God [Mal 1:9],
+E94: to be up
+E95: before the night watches [Ps 119:148],
+E96: at dawn,
+E97: at first light [Dan 6:20];
+E98: they would seek Him early
+E99: with songs
+E100: and glad shouting.
+E101: But today the infant
+E102: and the old man [Isa 65:20]
+E103: rise up early [Ps 127:2]
+E104: to go
+E105: to the vineyards [Song 7:13],
+E106: to bring
+E107: to the wine vat a pressing [Hag 2:16],
+E108: by boat
+E109: or by wagon.
+E110: Much more
+E111: than this I have seen.
+E112: The season is a season
+E113: of heat;
+E114: at times the season
+E115: of Tammuz lasts{136}
+E116: until then.
+E117: It dries up the rose
+E118: of Sharon [Song 2:1],
+E119: and bitter destruction [Deut 32:24]
+E120: whistles for the fly [Isa 7:18]
+E121: and the winged swarming thing [Lev 11:20].
+E122: They gouge out the eyes
+E123: of men [Num 16:14];
+E124: they strike them
+E125: with blindness [Deut 28:28].
+E126: And they come
+E127: and settle [Isa 7:19]
+E128: in the bowl
+E129: and in the cup.
+E130: The tender
+E131: and delicate man [Deut 28:54]
+E132: says, as one
+E133: who mocks:
+E134: "How honoured is this day [2 Sam 6:20]!
+E135: How great is the goodness [Ps 31:20]
+E136: of the day!
+E137: I toiled
+E138: over a meal
+E139: and have lost it{137};
+E140: what profit is there [Eccl 1:3]?
+E141: My oil
+E142: and my drink [Hos 2:7]
+E143: are for the fly
+E144: and for the bee [Isa 7:18],
+E145: to be their food [Lam 4:10].
+E146: At night,
+E147: too, the sons
+E148: of the flea roll me about
+E149: on my bed,
+E150: as if I had fallen
+E151: on the descent
+E152: of Beth-horon{138} [Josh 10:11]."
+E153: I have heard many such things [Job 16:2]:
+E154: men who murmur against the Lord [Num 14:27]
+E155: in the streets
+E156: of the town,
+E157: each to his fellow.
+E158: And the men divine [1 Kgs 20:33],
+E159: to give
+E160: of this an explanation
+E161: and a solution.
+E162: And he
+E163: who blesses himself
+E164: in this blesses himself
+E165: by the god [Isa 65:16]
+E166: of Ekron [2 Kgs 1:2: Baal-zebub, "lord of the flies", in place of "the God of truth"].
+E167: And they answer him
+E168: with mockeries
+E169: and women's consolations:
+E170: "May you wear out
+E171: and renew [the wish said to one who puts on a new garment]
+E172: flies and mosquitoes;
+E173: may you renew
+E174: and wear out lice
+E175: and fleas.
+E176: At this time next year [Gen 18:10]
+E177: together they will see your face,
+E178: fine companies;
+E179: like birds
+E180: that fly [Isa 31:5],
+E181: like a cloud they will fly [Isa 60:8]
+E182: around your table [Ps 128:3].
+E183: At the return
+E184: of the year [2 Sam 11:1]
+E185: you will multiply seed
+E186: and harvest [Gen 8:22],
+E187: and threshing will reach
+E188: to vintage [Lev 26:5]:
+E189: the cucumbers
+E190: and the onions
+E191: and the leeks [Num 11:5]."
+
+======== u3  (47 H, 108 E)
+H1: ובעשרת הימים הספורים
+H2: בין ראש השנה ויום הכפורים.
+H3: שיביט האדם אל עושיו
+H4: ומעבירות שבידו יפשפש במעשיו.⟦139⟧
+H5: מיראת עושי המלאכה אשר למלך הכבוד
+H6: מפני נוגשיו
+H7: החפץ חיים מאן דבעי חיי
+H8: יחזק הבדק
+H9: פן כי ישקלוהו במאזני צדק.
+H10: ישתכח חסר טובו כחדק.
+H11: אז איש את אחיו עשר פעמים יכלימו.
+H12: ואגרוף רשע ירימו,
+H13: יחרפו זה את זה במאוס וסחי.
+H14: ועשר מכות על הלחי
+H15: זה את זה יונו
+H16: יחד אבות ובנים
+H17: במקח ובממכר עשרת מונים.
+H18: הצד השוה שבהם
+H19: מה שיתעסקו בישובו של עולם
+H20: בימים ההם.
+H21: יאספו כתות.
+H22: יכינו להם לשתות.
+H23: כי הימים ימי בכורי ענבים
+H24: נעוה ארתחו⟦140⟧
+H25: ודורכים גתות.
+H26: עשרת צמדי כרם
+H27: בקרן בן שמן
+H28: בנקיקי הסלעים בנחלי הבתות.
+H29: ינקו את בית האוצר בחורין ובסדקין
+H30: יביטו את גגו ואת קירותיו
+H31: ואושיא יחיטו.
+H32: שתי שורות על פני כל המרתף⟦141⟧
+H33: כלים רקים אל ימעיטו.
+H34: יינות חזקים וחדים.
+H35: מראיהם כגחלי אש כלפידים
+H36: בתוך הכדים.
+H37: ומלאו קנקנים יין הרקח
+H38: בשמים ראש
+H39: והשיקו היקבים תירוש.
+H40: אלה טרדות היהודים
+H41: מפרשנדתא ועד ויזתא.
+H42: עשרת בני המן בן המדתא.
+H43: אהה י"י הלזה
+H44: מראש מקדמי נתינת התורה התמימה.
+H45: יסדת יום הדין ויום חתימה.
+H46: ואם למען זאת מושיע וגואל.
+H47: תקנת בתוכה ימים עשרה לבית ישראל.
+
+E1: And in the ten days
+E2: that are counted
+E3: between the New Year
+E4: and the Day
+E5: of Atonement,
+E6: when a man should look
+E7: to his Maker [Isa 17:7]
+E8: and, because
+E9: of the transgressions
+E10: that are
+E11: in his hand,
+E12: examine his deeds{139},
+E13: for fear
+E14: of those
+E15: who do the work
+E16: of the King [Esth 9:3]
+E17: of glory [Ps 24:7],
+E18: because of His taskmasters [Exod 3:7]:
+E19: the man
+E20: who desires life [Ps 34:13],
+E21: whoever wants life [Avodah Zarah 19b],
+E22: should repair the breach [2 Kgs 12:6],
+E23: lest, when they weigh him
+E24: in a just balance [Job 31:6],
+E25: he be found wanting,
+E26: the best
+E27: of him
+E28: like a brier [Mic 7:4].
+E29: Then each man shames his brother ten times [Job 19:3],
+E30: and they raise a wicked fist [Isa 58:4];
+E31: they revile one another
+E32: as refuse
+E33: and filth [Lam 3:45],
+E34: with ten blows
+E35: on the cheek [Mic 4:14].
+E36: They wrong one another [Lev 25:14],
+E37: fathers and sons together [Jer 6:21],
+E38: in buying
+E39: and in selling,
+E40: ten times [Gen 31:7].
+E41: What is common
+E42: to them all [Bava Kamma 2a]
+E43: is that they busy themselves
+E44: in those days
+E45: with the settlement
+E46: of the world [Sanhedrin 24b].
+E47: Companies gather;
+E48: they prepare drink
+E49: for themselves.
+E50: For the days are the days
+E51: of the first ripe grapes [Num 13:20]:
+E52: "the winepress,
+E53: scald it"{140};
+E54: and they tread the winepresses [Neh 13:15].
+E55: Ten acres
+E56: of vineyard [Isa 5:10]
+E57: on a fertile hill [Isa 5:1],
+E58: in the clefts
+E59: of the rocks,
+E60: in the steep ravines [Isa 7:19].
+E61: They clean the storehouse [Mal 3:10],
+E62: in the holes
+E63: and in the cracks;
+E64: they look
+E65: at its roof
+E66: and its walls [Exod 30:3]
+E67: and repair the foundations [Ezra 4:12].
+E68: Two rows
+E69: over the whole face
+E70: of the cellar{141}:
+E71: empty vessels,
+E72: let them not be few [2 Kgs 4:3].
+E73: Strong and sharp wines;
+E74: their appearance is
+E75: like coals
+E76: of fire,
+E77: like torches [Ezek 1:13]
+E78: inside the jars [Judg 7:16].
+E79: And they fill flasks
+E80: with spiced wine [Song 8:2],
+E81: the finest spices [Exod 30:23],
+E82: and the vats overflow
+E83: with new wine [Joel 2:24].
+E84: These are the cares
+E85: of the Jews,
+E86: from Parshandatha
+E87: to Vaizatha,
+E88: the ten sons
+E89: of Haman son
+E90: of Hammedatha [Esth 9:7; Esth 9:10].
+E91: Alas, O Lord!
+E92: Was it
+E93: for this
+E94: that from the first,
+E95: before [Prov 8:23]
+E96: the giving
+E97: of the perfect Torah [Ps 19:8],
+E98: You founded the day
+E99: of judgment
+E100: and the day
+E101: of sealing?
+E102: And was it
+E103: for this,
+E104: Saviour and Redeemer [Isa 49:26],
+E105: that You fixed
+E106: in it ten days
+E107: for the house
+E108: of Israel?
+
+======== u4  (65 H, 156 E)
+H1: ביום הכפורים יום גדול וקדוש
+H2: לשבות בו ולנוח מהבלים ודברים
+H3: יום ענות אדם נפשו.
+H4: יתיפח יפרוש כפיו
+H5: מי שעיניו בראשו
+H6: פן מיד י"י יקח בחטאתו כפלים.
+H7: ומשלם לשונאיו אל פניו
+H8: ישלם שבעתים.
+H9: יום אל רשע ואל תום.
+H10: בטבעת המלך בעד משפטיהם יחתום.
+H11: אשר חטא לו ימחנו מספרו
+H12: ותפלתו יסתום.
+H13: יום בו נהגו החולפים בשמן
+H14: כמי שרוחו זרה מחברו
+H15: לבקש שלום זה מזה.
+H16: או מן המהדרין
+H17: אשר רוח רעה עליהן יערה.
+H18: במעלי יומא דכפורי.
+H19: יובדלו לעורר ריב ומדון
+H20: משפחות ומשפחות.
+H21: דקי הנפש גסי הרוח
+H22: בעיניהם המה האחשדרפנים והפחות.
+H23: אז יקרצו עינים.
+H24: יחרקו שינים.
+H25: ולז ללז ילחשו אל אזנים.
+H26: אז יחלק העם לשנים.
+H27: זה יתרומם ויתנשא.
+H28: שהוא יקום על הכסא.
+H29: וזה יתפאר ויתהלל.
+H30: שהוא יעמוד ויפלל.
+H31: וזה יאמר אם לשוני לא תמק
+H32: ואשורי לא תמעד.
+H33: בקרובי אקדש
+H34: ופלוני קרובי יכפר בעד.
+H35: וזה יאמר בעד המשחיתים.
+H36: אלו למפתים ומסיתים.
+H37: לא כי אריוך רב טבחיא.
+H38: נוקמיה רבא דמן חבריא.
+H39: בין כך ובין כך
+H40: ירבה החרום והתגר יגדל.
+H41: השלוה תסור והשלום ידל.
+H42: יבטל התמיד והעבודה תחדל.
+H43: מעשה היה לריב ולמצה בתפלת היוצר.
+H44: נשתברו כמה כלי קדש
+H45: כשבר נבל ככלי יוצר.
+H46: ובתפלת המוסף.
+H47: שמחה וגיל נאסף.
+H48: ובמנחה וערבה כל שמחה.
+H49: ובנעילה.
+H50: השחיתו התעיבו עלילה.
+H51: ובתפלת ערבית.
+H52: יאחזמו רעד אחזתם עוית.
+H53: וביום מחר איש לעברו תעו
+H54: על ימין או על שמאל.
+H55: לא זכרו קדושת יום שעבר
+H56: ולא יחושו ליום אתמול.
+H57: לא ועד ולא וידוי
+H58: לא תודה ולא תשובה
+H59: ההולכת למאכל
+H60: כאלו יום הכפורים כחנוכה ופורים.
+H61: ביומו תתן בפרסום הנס ובקריאת מגלה.
+H62: ומחרתו אין חשש בזכירתו
+H63: לגנות או לתהלה.
+H64: עד יעמוד לגורלו לקץ הימין
+H65: יחזרו חלילה.
+
+E1: On the Day
+E2: of Atonement,
+E3: a great
+E4: and holy day,
+E5: to rest
+E6: on it
+E7: and to be
+E8: at ease
+E9: from vanities
+E10: and words [Eccl 5:6],
+E11: a day
+E12: for a man
+E13: to afflict his soul [Isa 58:5]:
+E14: he who has his eyes
+E15: in his head [Eccl 2:14]
+E16: will gasp
+E17: and spread out his hands [Jer 4:31],
+E18: lest he receive
+E19: from the hand
+E20: of the Lord double
+E21: for his sin [Isa 40:2];
+E22: and He
+E23: who repays those
+E24: who hate Him
+E25: to their face [Deut 7:10]
+E26: will repay sevenfold [Ps 79:12].
+E27: A day when,
+E28: for the wicked
+E29: and for the blameless,
+E30: He seals up [Job 9:7]
+E31: their judgments
+E32: with the King's ring [Esth 8:8];
+E33: him who has sinned against Him He blots out
+E34: of His book [Exod 32:33],
+E35: and He shuts out his prayer [Lam 3:8].
+E36: A day
+E37: on which those
+E38: who are
+E39: at odds ⚠2,
+E40: such as one
+E41: whose spirit is estranged [Job 19:17]
+E42: from his fellow,
+E43: had the custom
+E44: to ask peace
+E45: of one another.
+E46: But there are some
+E47: of the scrupulous
+E48: on whom an evil spirit is poured out [against Isa 32:15]:
+E49: on the eve
+E50: of the Day
+E51: of Atonement they separate,
+E52: to stir up strife
+E53: and contention [Hab 1:3],
+E54: families and families [Zech 12:14, where the families mourn apart].
+E55: Mean of soul
+E56: and coarse
+E57: of spirit,
+E58: in their own eyes they are the satraps
+E59: and the governors [Esth 8:9].
+E60: Then they wink their eyes [Prov 10:10],
+E61: they gnash their teeth [Ps 37:12],
+E62: and one whispers
+E63: to another
+E64: in the ear.
+E65: Then the people is divided [1 Kgs 16:21]
+E66: in two.
+E67: One exalts himself
+E68: and lifts himself up:
+E69: he will be the one
+E70: to rise
+E71: to the seat.
+E72: And one boasts
+E73: and glories:
+E74: he will be the one
+E75: to stand
+E76: and pray [Ps 106:30].
+E77: And one says:
+E78: "As my tongue shall not rot [Zech 14:12]
+E79: and my steps shall not slip [Ps 37:31],
+E80: through my kinsmen I will be sanctified [Lev 10:3, "through those who are near Me"],
+E81: and So-and-so,
+E82: my kinsman,
+E83: will make atonement
+E84: for us [Lev 16:6]."
+E85: And one speaks
+E86: for the destroyers,
+E87: those who entice
+E88: and incite ⚠3:
+E89: "No, but Arioch,
+E90: the chief
+E91: of the executioners [Dan 2:14]:
+E92: let us set him up,
+E93: the greatest
+E94: of the company."
+E95: Meanwhile the strife grows
+E96: and the quarrel becomes great;
+E97: quiet departs
+E98: and peace dwindles;
+E99: the daily offering ceases [Ta'anit 26b]
+E100: and the service stops.
+E101: It has happened
+E102: that there was strife
+E103: and contention [Isa 58:4]
+E104: at the *yotzer* prayer:
+E105: many holy vessels were broken,
+E106: like the breaking
+E107: of a potter's [*yotzer*]
+E108: jar [Isa 30:14],
+E109: like a potter's vessel [Ps 2:9].
+E110: And at the additional [*musaf*]
+E111: prayer, joy
+E112: and gladness are taken away [*ne'esaf*; Isa 16:10].
+E113: And at the afternoon prayer,
+E114: all joy is darkened [Isa 24:11].
+E115: And at the closing prayer [*ne'ilah*],
+E116: they have acted corruptly
+E117: and abominably
+E118: in their deed [*alilah*; Ps 14:1].
+E119: And at the evening prayer [*arvit*],
+E120: trembling seizes them [Exod 15:15];
+E121: a convulsion [*avit*]
+E122: has taken hold
+E123: of them.
+E124: And on the morrow each wanders off his own way [Isa 47:15],
+E125: to the right
+E126: or to the left [Gen 24:49].
+E127: They do not remember the holiness
+E128: of the day
+E129: that has passed,
+E130: and they do not care
+E131: for yesterday [Ps 90:4].
+E132: No assembly
+E133: and no confession,
+E134: no thanksgiving
+E135: and no repentance:
+E136: it all goes
+E137: to the food ⚠4,
+E138: as if the Day
+E139: of Atonement were
+E140: like Hanukkah
+E141: and Purim.
+E142: On its day you give it [Deut 24:15]
+E143: with the publishing
+E144: of the miracle
+E145: and the reading
+E146: of the Scroll,
+E147: and on the day
+E148: after there is no concern
+E149: for remembering it,
+E150: for blame
+E151: or for praise,
+E152: until it stands
+E153: in its lot
+E154: at the end
+E155: of the days [Dan 12:13],
+E156: and they go round again.
+
+======== u5  (41 H, 116 E)
+H1: ובחג הסכות.
+H2: ראיתי קודחי אש מאזרי זיקות.
+H3: בשבעה דרכים יבצעו בצע מעשקות.
+H4: תכלית כל זריז ומאמין
+H5: לעטור הסוכה בקרמין.
+H6: ובסדינים מצויירין ומרוקמין.⟦142⟧
+H7: שלחן ערוך ועליו מכל מין ומין.
+H8: הבאים אל תוכה יסבו בכרים ובכסתות
+H9: אף שמיה יערפו יינות שמנים וסלתות⟦143⟧
+H10: מקלעת פקעים מזוזות פתחיה
+H11: וקלעי שש יציבו בדלתות.
+H12: אכן אם חס ושלום ירדו גשמים
+H13: אפילו טפה שלא כנגד טפה⟦144⟧
+H14: עוקרין את השלחן וכורכים הכל עם המפה.
+H15: ולא ימתינו שיפסד התבשיל
+H16: או שתסרח המקפה.⟦145⟧
+H17: ונענוע הלולב יערב להם מדבש וחלב.
+H18: שמים וארץ וארבע רוחות⟦146⟧ ככל הצריך.
+H19: חביט חביט ולא בריך.⟦147⟧
+H20: בכוון הלב ולב לתורה ותעודה.
+H21: אבל מצות אנשים מלומדה.
+H22: והלכות החג בחג⟦148⟧ אין קורא בהם.
+H23: אם לא אחד מעיר ושנים ממשפחותיהם
+H24: ובחול המועד הזריז בהם והעבד.
+H25: יתעסק במלאכת האבד.
+H26: מלאכה נמבזה ובזויה.
+H27: כלי מפציה הקלפים והקוביא.
+H28: כנקלה כנכבד הכל בערבוביא.
+H29: למקצועות כל משכן בירכתים.
+H30: ערך השלחן את כל לוחותים.
+H31: שם יתנו הטיילים בכל יום
+H32: אם דל ואם עשיר.
+H33: דבר גבורות קסניאתא ונרדשיר⟦149⟧
+H34: זה ילך צרור כספו בשקו.
+H35: וזה לחרדה נשף חשקו.
+H36: זה יקנה עולמו בשעה אחת
+H37: כשאול בן קיש.
+H38: וזה ילך אסתירא בלגינא קישקיש.⟦150⟧
+H39: ואולי ירגנו באהליהם.
+H40: עד קרוע מעיליהם.
+H41: ועד שפך דם עליהם.
+
+E1: And at the festival
+E2: of Sukkot I saw kindlers
+E3: of fire,
+E4: who gird
+E5: on firebrands [Isa 50:11];
+E6: in seven ways [Deut 28:7]
+E7: they gain the gain
+E8: of extortions [Ezek 22:27; Isa 33:15].
+E9: The utmost aim
+E10: of every zealous
+E11: and faithful man is
+E12: to adorn the sukkah
+E13: with crimson stuffs
+E14: and with sheets painted
+E15: and embroidered{142};
+E16: a table set,
+E17: and on it something
+E18: of every kind.
+E19: Those who come
+E20: into it recline
+E21: on cushions
+E22: and bolsters;
+E23: also its heavens drip [Deut 33:28]
+E24: wines, oils
+E25: and fine flour{143};
+E26: carved gourds [1 Kgs 6:18]
+E27: on the doorposts
+E28: of its entrances,
+E29: and hangings
+E30: of fine linen [Exod 38:9]
+E31: they set up
+E32: at the doors.
+E33: But if,
+E34: God forbid,
+E35: rain comes down,
+E36: even a drop not matching a drop{144},
+E37: they uproot the table
+E38: and roll up everything
+E39: with the tablecloth,
+E40: and they do not wait
+E41: until the cooked dish is spoiled
+E42: or the porridge turns foul{145}.
+E43: And the waving
+E44: of the lulav is sweeter
+E45: to them
+E46: than honey
+E47: and milk [Song 4:11]:
+E48: heaven and earth
+E49: and four directions{146},
+E50: all as is needed.
+E51: They beat
+E52: and beat,
+E53: and do not bless{147}.
+E54: With direction
+E55: of the heart,
+E56: and a heart
+E57: for the Torah
+E58: and the testimony [Isa 8:20]?
+E59: No, but a commandment
+E60: of men learned
+E61: by rote [Isa 29:13].
+E62: And the laws
+E63: of the festival
+E64: on the festival{148} ⚠5 no one reads,
+E65: except one
+E66: of a city
+E67: and two
+E68: of their families [Jer 3:14].
+E69: And on the intermediate days
+E70: of the festival the zealous
+E71: and the hard-working
+E72: among them busy themselves
+E73: with work
+E74: that is lost ⚠6:
+E75: a despised
+E76: and contemptible work,
+E77: his weapon
+E78: of shattering [Ezek 9:2],
+E79: the cards
+E80: and the dice;
+E81: the base
+E82: like the honourable [Isa 3:5],
+E83: everything in confusion.
+E84: At the corners
+E85: of every dwelling,
+E86: at the rear [Exod 26:23],
+E87: he has set the table [Isa 21:5]
+E88: with all its boards ⚠7.
+E89: There the idlers recount [Judg 5:11]
+E90: every day,
+E91: poor and rich alike,
+E92: a tale
+E93: of mighty deeds
+E94: of *ksaniyata*
+E95: and *nardeshir*{149}.
+E96: This one goes off
+E97: with the bundle
+E98: of his money
+E99: in his sack [Gen 42:35];
+E100: and for
+E101: that one the twilight
+E102: of his desire has turned
+E103: into trembling [Isa 21:4].
+E104: This one acquires his world
+E105: in one hour [Avodah Zarah 10b],
+E106: like Saul son
+E107: of Kish;
+E108: and that one goes off,
+E109: a coin
+E110: in a jar
+E111: that cries *kish kish*{150} [the name Kish is used for the sound of the rattling coin].
+E112: And perhaps they murmur
+E113: in their tents [Ps 106:25],
+E114: until they tear their robes,
+E115: and until blood is shed
+E116: over them.
+
+======== u6  (17 H, 43 E)
+H1: ובחדש התשיעי בכסלו.
+H2: קול המון שלו.
+H3: לכבוד מתתיה בן יוחנן לא לגנאי.
+H4: ולכבוד בן חשמונאי.
+H5: יאספו הנשים החשובות.
+H6: בקיאות לעשות הבריה וללבב הלביבות.
+H7: עגלות גדולות בהקף המרחשת.
+H8: ומראיהן טוב ייני וארגמני כמראה הקשת.
+H9: יאפו את הבצק
+H10: ומינים יעשו מטעמים מהעיסה.
+H11: חבוץ קדרה וכן דייסא⟦151⟧
+H12: ועל הכל יקחו סלת חיטין.
+H13: ויעשו ממנו הסופגנין והאסקריטין.⟦152⟧
+H14: והשתיה כדת בשמחות וגיל
+H15: על כל כוס וכוס.
+H16: להעביר רעת ניקנור ובגרים⟦153⟧
+H17: וצרת אנטיוכס.
+
+E1: And in the ninth month,
+E2: in Kislev [Zech 7:1],
+E3: the sound
+E4: of a multitude
+E5: at ease [Ezek 23:42],
+E6: in honour
+E7: of Mattathias son
+E8: of Johanan,
+E9: not to his discredit,
+E10: and in honour
+E11: of the son
+E12: of the Hasmonean.
+E13: The women
+E14: of standing gather,
+E15: skilled in making the food [2 Sam 13:5]
+E16: and shaping the cakes [2 Sam 13:6, 8]:
+E17: large rounds the size
+E18: of the pan [Lev 2:7],
+E19: and their look is good,
+E20: wine-red and purple,
+E21: like the appearance
+E22: of the bow [Ezek 1:28].
+E23: They bake the dough [Exod 12:39],
+E24: and from the dough they make kinds
+E25: of savoury food [Gen 27:4],
+E26: *ḥavitz* of the pot
+E27: and also porridge{151};
+E28: and on top
+E29: of everything they take fine wheat flour [Exod 29:2]
+E30: and make
+E31: of it the *sufganin*
+E32: and the *iskeritin*{152}.
+E33: And the drinking is according
+E34: to the law [Esth 1:8],
+E35: with joy
+E36: and gladness [Ps 45:16],
+E37: over each
+E38: and every cup,
+E39: to avert the evil [Esth 8:3]
+E40: of Nicanor
+E41: and Bagris{153}
+E42: and the trouble
+E43: of Antiochus.
+
+======== u7  (109 H, 257 E)
+H1: ובארבעה עשר לחדש אדר.
+H2: בחורי ישראל לכבוד ולהדר.
+H3: יתפארו ויתהללו.
+H4: כי ישתגעו וכי יתהוללו.
+H5: זה זכר יעשה לנפלאות ופרסום לנסים.
+H6: כי יעטו כמעיל תפארת העכסים.
+H7: וזה לכבוד מרדכי ואסתר.
+H8: סחיף דיקולא ארישיה⟦154⟧
+H9: וכופה עליו פסכתר.⟦155⟧
+H10: זה ילבש שמלת אשה.
+H11: ולגרגרותיו ענקים.
+H12: וזה יתחקה כאחד הרקים
+H13: תוף ומחול שמחה ושלישים.
+H14: אלו עם אלו אנשים.
+H15: ולעת ערב סעודת פורים.
+H16: איל וצבי ויחמור וברבורים.
+H17: משלוח מנות איש לרעהו משבעת המינים.
+H18: אבל מתנות לאביונים מתמעטות בכל השנים.
+H19: בלילה ההוא יתנו רוזנים לאין,
+H20: הבאים לחקור ממסך
+H21: השותים במזרקי יין.
+H22: או יתנו אוהבי אשישי ענבים.
+H23: יזהירו כזוהר הרקיע וככבים.
+H24: ונכרת את זכר
+H25: ביה בלילא יחופש בית היין בנרות.
+H26: ונשתו מים מן הבתים ומן החצרות.
+H27: גזרה היא מלפני חמת אלהי ספרוים.
+H28: בלילה ההוא אל תאמרו מים מים.⟦156⟧
+H29: השותה היין חי
+H30: אור כשלמה עוטה.
+H31: ואשר אחר המים נוטה.
+H32: כמדקרות חרב בוטה.
+H33: ראוי לברוח מהן
+H34: כמי שנשכו כלב שוטה⟦157⟧
+H35: הקרב אליה דמו בראשו,
+H36: הנוגע בם זה מתחייב כנפשו.
+H37: לכן התקינו הקדמונים.
+H38: ויועצו חכמים הראשונים
+H39: שמי שהניח לו אביו מעות.
+H40: ורוצה להרויח בם יותר מכל עסק וקרקעות.
+H41: וקנה מהם יין חשוב ומופלא.
+H42: באדר יעשה והצליח
+H43: דבריא מזליה.⟦158⟧
+H44: כל אותם מספרים כבוד יין ושכר.
+H45: ודורשים בהם דרוש וקבל שכר⟦159⟧
+H46: בעדנא ההיא קרבו פקדות
+H47: כל חמת וקנקן.
+H48: מלא וריקן.
+H49: והרק לחרפות מנוה יגורש.
+H50: והמלא יסיעו
+H51: וגם דמו הנה נדרש
+H52: ישתו וימצו.
+H53: אין אונס ומעכב
+H54: אבל לכשירצו.
+H55: אדומים שרוקים ולבנים.
+H56: חדשים גם ישנים
+H57: זה ישתה עד די זיו אפוהי ישתנה.
+H58: וזה עד דנפיק קיוהא מאוניה⟦160⟧
+H59: זה ישתה בגביע גדול יין חי ומלא.
+H60: עד שתחסר הצפחת והכד יכלה.
+H61: וזה למדת בטנו
+H62: עד דקפי טחליה⟦161⟧
+H63: כל פתי וכל חסר מוח.
+H64: שורה מעיו ביין⟦162⟧
+H65: עד אם יהיה ברזל ירך
+H66: ואם אבן הוא נמוח⟦163⟧
+H67: ואליהם ילוו בשרים וזנים משובחים.
+H68: ומגדלות מרקחים.
+H69: כללו של דבר.
+H70: הגבור גבור לשתות יין
+H71: ודאלים גבר.
+H72: המשתכר משתכר
+H73: עד שלא יכיר בין גבל לנבר.
+H74: ובין עתיד לעבר.
+H75: עד דלא ידע בין המן למהומן.
+H76: ובין ברוך מרדכי לארור המן⟦164⟧.
+H77: ואשר ישתכר בתוך אהלו
+H78: עד שלא ידע בין ימינו לשמאלו.
+H79: מה טוב חלקו
+H80: נעים גורלו
+H81: חק לישראל הוא
+H82: להשתכר מאדום כשנים
+H83: ומלבן כצמר צחר.
+H84: ליל ארבעה עשר באדר
+H85: עד שיעלה עמוד השחר.
+H86: ולהפיק רצון נורא ואיום
+H87: ינתן גם מחר ליהודים
+H88: לעשות כדת היום.
+H89: כי כדאי הוא החדש.
+H90: להוסיף מחול על הקדש.
+H91: אף כי טוב ביום ההוא
+H92: לזנק כאריה מן הבשן.
+H93: לכבוד היהודים אשר בשושן.
+H94: אשריך ישראל מי כמוך
+H95: ומי לך דומה.
+H96: לקיים מצות מחייב איניש לבסומי.
+H97: ובערב הפסח.
+H98: בני זמניו אבירי הלב וחזקי המצח.
+H99: ראיתם ביותר מדקדקים וזהירים.
+H100: לעשות סריקין המצוירין⟦165⟧
+H101: ומצה עשירה לחולים ונשברים.
+H102: וכדי שישאר כאב ויחבש.
+H103: כעיסה שנילושה ביין ושמן ודבש⟦166⟧
+H104: ואין איש מהם יתחזק ויתאמץ.
+H105: אם האשה שוהה עליהם עד שתחמץ.⟦166⟧
+H106: ומצות הגעלה.
+H107: מדלדלת יורדת ואינה עולה.
+H108: והלכות פסח בפסח.
+H109: כמעט נשכחו נצח.
+
+E1: And on the fourteenth
+E2: of the month
+E3: of Adar the young men
+E4: of Israel,
+E5: for honour
+E6: and for splendour,
+E7: glory and boast
+E8: that they go mad
+E9: and rave [Jer 50:38].
+E10: This one makes a memorial
+E11: of the wonders [Ps 111:4]
+E12: and a publishing
+E13: of the miracles,
+E14: in that they wrap themselves
+E15: as in a robe [Ps 109:29]
+E16: in the finery
+E17: of the anklets [Isa 3:18].
+E18: And that one,
+E19: in honour
+E20: of Mordecai
+E21: and Esther,
+E22: puts a basket
+E23: over his head{154}
+E24: and turns a *paskatar*
+E25: over it{155}.
+E26: This one puts
+E27: on a woman's garment [Deut 22:5],
+E28: and necklaces
+E29: on his throat [Prov 1:9];
+E30: and that one makes himself
+E31: like one
+E32: of the empty fellows [2 Sam 6:20],
+E33: with timbrel
+E34: and dance [Ps 150:4],
+E35: with joy
+E36: and with lutes [1 Sam 18:6]:
+E37: these with those,
+E38: men ⚠8.
+E39: And at evening time the Purim meal:
+E40: hart and gazelle
+E41: and roebuck [Deut 14:5]
+E42: and fatted fowl [1 Kgs 5:3];
+E43: sending portions
+E44: to one another [Esth 9:19]
+E45: of the seven kinds;
+E46: but gifts
+E47: to the poor [Esth 9:22]
+E48: grow fewer every year.
+E49: On that night they bring princes
+E50: to nothing [Isa 40:23],
+E51: those who come
+E52: to search out mixed wine [Prov 23:30],
+E53: who drink
+E54: from bowls
+E55: of wine [Amos 6:6];
+E56: or the lovers
+E57: of raisin cakes [Hos 3:1]
+E58: recount; they shine
+E59: like the brightness
+E60: of the firmament,
+E61: and like the stars [Dan 12:3].
+E62: And we will cut off the memory ⚠9:
+E63: on that same night the wine house is searched
+E64: with candles [Zeph 1:12; as the leaven is searched for before Passover],
+E65: and the waters dry up [Isa 19:5; *nashtu*, 'dry up', also sounds like 'we drink']
+E66: from the houses
+E67: and from the courtyards.
+E68: It is a decree
+E69: from before the god
+E70: of Hamath,
+E71: the god
+E72: of Sepharvaim [2 Kgs 18:34; *ḥamat*, Hamath, is read as *ḥemet*, a wineskin]:
+E73: on that night do not say,
+E74: "Water, water!"{156}
+E75: He who drinks the wine undiluted wraps himself
+E76: in light
+E77: as in a garment [Ps 104:2];
+E78: and he
+E79: who inclines
+E80: after the water,
+E81: it is
+E82: like the thrusts
+E83: of a sword
+E84: of one
+E85: who speaks rashly [Prov 12:18].
+E86: It is fitting
+E87: to flee
+E88: from them
+E89: like one
+E90: whom a mad dog has bitten{157}:
+E91: whoever comes near it,
+E92: his blood is
+E93: on his own head [Josh 2:19];
+E94: whoever touches them is liable
+E95: with his life [Avot 3:4].
+E96: Therefore the ancients instituted,
+E97: and the first sages gave counsel,
+E98: that one
+E99: whose father left him money [against Bava Metzia 29b, where he 'wants to lose it'],
+E100: and who wants
+E101: to profit
+E102: by it more
+E103: than by any business
+E104: or lands,
+E105: should buy
+E106: with it wine,
+E107: choice and exceptional:
+E108: let him do it
+E109: in Adar
+E110: and he will prosper [Ps 1:3],
+E111: for his luck is healthy{158}.
+E112: All of them tell the glory [Ps 19:2]
+E113: of wine
+E114: and strong drink,
+E115: and they expound
+E116: on them:
+E117: expound and receive reward{159}.
+E118: At that time every wineskin
+E119: and jar,
+E120: full and empty,
+E121: draws near
+E122: for punishment [Ezek 9:1].
+E123: The empty one is driven
+E124: from the dwelling
+E125: in reproaches;
+E126: and the full one they carry off,
+E127: and its blood too is required [Gen 42:22]:
+E128: they drink
+E129: and drain it [Ps 75:9].
+E130: There is no compulsion [Esth 1:8]
+E131: and no hindrance,
+E132: except as they wish.
+E133: Red, sorrel
+E134: and white [Zech 1:8],
+E135: new and old [Song 7:14]:
+E136: this one drinks
+E137: until the brightness
+E138: of his face is changed [Dan 5:6; Dan 3:19],
+E139: and that one
+E140: until the *kiyuha* comes out
+E141: of his ears{160}.
+E142: This one drinks
+E143: from a large cup undiluted wine,
+E144: and full,
+E145: until the cruse lacks
+E146: and the jar is used up [1 Kgs 17:14];
+E147: and that one according
+E148: to the measure
+E149: of his belly,
+E150: until his spleen floats{161}.
+E151: Every simpleton
+E152: and everyone
+E153: who lacks a brain [Prov 9:4]
+E154: soaks his bowels
+E155: in wine{162},
+E156: until, if he be iron,
+E157: he grows soft,
+E158: and if he is a stone,
+E159: he melts{163}.
+E160: And with them go meats
+E161: and choice kinds,
+E162: and towers
+E163: of spices [Song 5:13].
+E164: The sum
+E165: of the matter:
+E166: the mighty man is mighty
+E167: at drinking wine [Isa 5:22],
+E168: and the stronger prevails [Bava Batra 34b].
+E169: The drunkard gets drunk
+E170: until he cannot tell
+E171: between *gaval*
+E172: and *navar* ⚠10,
+E173: and between future
+E174: and past;
+E175: until he does not know
+E176: between Haman
+E177: and Mehuman [Esth 1:10],
+E178: and between "blessed be Mordecai"
+E179: and "cursed be Haman"{164}.
+E180: And he
+E181: who gets drunk inside his tent [Gen 9:21]
+E182: until he does not know his right hand
+E183: from his left [Jonah 4:11]:
+E184: how good is his portion,
+E185: how pleasant his lot [the morning prayer: 'how good is our portion, how pleasant our lot']!
+E186: It is a statute
+E187: for Israel [Ps 81:5]
+E188: to get drunk
+E189: on red
+E190: like scarlet
+E191: and on white
+E192: like wool [Isa 1:18]
+E193: of Zahar [Ezek 27:18],
+E194: on the night
+E195: of the fourteenth
+E196: of Adar
+E197: until the dawn rises [Berakhot 1:1].
+E198: And to obtain favour [Prov 8:35]
+E199: from the Terrible
+E200: and Dreadful [Hab 1:7],
+E201: let it be granted
+E202: to the Jews
+E203: to do according
+E204: to this day's law tomorrow too [Esth 9:13].
+E205: For the month is worthy
+E206: that one adds
+E207: of the profane
+E208: to the holy [Yoma 81b],
+E209: all the more
+E210: since it is good
+E211: on that day
+E212: to leap
+E213: like a lion
+E214: from Bashan [Deut 33:22]
+E215: in honour
+E216: of the Jews
+E217: who are
+E218: in Shushan [Esth 9:18].
+E219: Happy are you,
+E220: Israel, who is
+E221: like you [Deut 33:29],
+E222: and who is equal
+E223: to you,
+E224: in fulfilling the commandment "a man is obliged
+E225: to get drunk"!
+E226: And on the eve
+E227: of Passover the men
+E228: of its ⚠11 time,
+E229: stout of heart [Isa 46:12]
+E230: and hard
+E231: of forehead [Ezek 3:7]:
+E232: you have seen them most exacting
+E233: and careful
+E234: to make the decorated wafers{165},
+E235: and rich matzah
+E236: for the sick
+E237: and the broken,
+E238: so that pain may remain,
+E239: and He binds up [Job 5:18] ⚠12,
+E240: like dough kneaded
+E241: with wine
+E242: and oil
+E243: and honey{166}.
+E244: And not one
+E245: of them is strong
+E246: and of good courage [Deut 31:6]
+E247: if the woman delays
+E248: over them
+E249: until it leavens{166}.
+E250: And the commandment
+E251: of scalding [the vessels]
+E252: dwindles: it goes down
+E253: and does not come up.
+E254: And the laws
+E255: of Passover
+E256: on Passover are almost forgotten
+E257: for ever.
+
+======== u8  (80 H, 167 E)
+H1: ובארבעה עשר בין הערבים.
+H2: מועד צאתנו ממצרים
+H3: נערי בני ישראל
+H4: מערכה מול מערכה.
+H5: טחנו ברחים או דכו במדוכה
+H6: לעשות חרוסת מקובץ מכמה מינים.
+H7: זכר לטיט רעמסס ולחומר ולבנים.
+H8: כל אחד מצפה וחוכה
+H9: מתי ישלם תקונו
+H10: לקהויי ולסמוכיה⟦167⟧
+H11: יזרו עליו בשמים ראש
+H12: כדי שיהיה נערך
+H13: ותבלין שיקנו מתגרי חרך.⟦168⟧
+H14: ואחר אשר מזה נחו ושקטו
+H15: שטו העם ולקטו.
+H16: אל הגנות קרובות ורחוקות
+H17: העשבים וירקות.
+H18: זה יבקש אחזרת ועולשין יחפש.⟦169⟧
+H19: וזה יתור אחר הכרפס
+H20: זה יחפוץ קרא מעליותא.
+H21: וזה מהדר אמרירתא⟦170⟧
+H22: וזה יסתפק אם יחסר כתקון רבינא.
+H23: בתמכא ובחרחבינא.⟦171⟧
+H24: ביום ההוא כל איש שורר בביתו.
+H25: יתן קולו ממעונתו
+H26: ואמר אל אשתו.
+H27: זריזותך הרב כיום הראיני.
+H28: לבקש טלה חלב ומריא וצאן
+H29: השמאילי הימני
+H30: זיל לעזי טבחי דשמיני⟦172⟧
+H31: ואתה בני שמע בקולי
+H32: בנפש חפצה וברצון.
+H33: לך נא אל הצאן.
+H34: ובראת לנו שה לבית הכבשים.
+H35: וגדיי עזים טובים
+H36: ועשה לנו מטעמים.
+H37: צלי קדר⟦173⟧ שה
+H38: ובשל מבושל
+H39: שתין צעי⟦174⟧ כתקון חכמים.
+H40: ולעת ערב קורין את ההלל
+H41: בנגינה ונעימה.
+H42: אחר שקיעת חמה.
+H43: ליל שמורים הוא
+H44: משומר ובא מרעב וצמא.
+H45: ובני ישראל מחזיקים בבשר ובלחם
+H46: ביד רמה.
+H47: איש על תרנגולים ויוני שובך לא יחמול
+H48: אוכלים למעדנים
+H49: ושותים בהסבת שמאל.
+H50: כלם מסבין לאכול ולשבוע
+H51: שמחים ומתענגים.
+H52: אוכלים ושותים וחוגגים
+H53: יאכלו את הפסח
+H54: עצמותיו יגרמו
+H55: עד שישלחו במשמניו רזון
+H56: בשובה ונחת
+H57: מתון מתון
+H58: לא בבהילו ולא בחפזון.
+H59: ארבע כוסות גדולים
+H60: שותיהם ירוה וישבע.
+H61: ארבעה המה חובה
+H62: לבד כל מתנדב
+H63: ארבע דהוא עשרין וארבע⟦175⟧
+H64: ואנומלין יין דבש ופלפלין.⟦176⟧
+H65: אחר סעודה חקה ארושה.
+H66: להטיב עמל לחם עוני
+H67: ונהמא אקושא⟦177⟧
+H68: ובעה"ב כטוב לבו בסעודתו.
+H69: ידבר נחומים אל הכבודה צלעתי
+H70: לאמר את הגבירה.
+H71: כמה יגעת היום
+H72: נפשי ירעה לי
+H73: בראותי כמה תהמי ותהג
+H74: ועתה אחותי רני ושמחי
+H75: חגיך הגי
+H76: קומי אכולי בשר סגיא.
+H77: מהר לבשי בגדי תפארתך
+H78: עד כה אדרכמונים ריבוא.
+H79: זה היום עשה י"י
+H80: נגילה ונשמחה בו.
+
+E1: And on the fourteenth,
+E2: between the evenings [Exod 12:6],
+E3: the appointed time
+E4: of our going out
+E5: from Egypt,
+E6: the young men
+E7: of the children
+E8: of Israel [Exod 24:5],
+E9: battle line against battle line [1 Sam 17:21],
+E10: ground in mills
+E11: or beat
+E12: in a mortar [Num 11:8]
+E13: to make haroset gathered
+E14: from many kinds,
+E15: in memory
+E16: of the clay
+E17: of Raamses [Exod 1:11]
+E18: and of the mortar
+E19: and the bricks [Exod 1:14].
+E20: Every one looks out
+E21: and waits
+E22: for when its preparation will be finished,
+E23: to make it sharp
+E24: and to make it thick{167}.
+E25: They scatter
+E26: over it chief spices [Exod 30:23],
+E27: so that it may be well prepared,
+E28: and spice
+E29: that they buy
+E30: from the traders
+E31: of the lattice{168}.
+E32: And after they have rested
+E33: from this
+E34: and are quiet,
+E35: the people go about
+E36: and gather [Num 11:8],
+E37: in the gardens near
+E38: and far,
+E39: the herbs
+E40: and greens.
+E41: This one seeks lettuce
+E42: and searches
+E43: for endives{169};
+E44: and that one goes looking
+E45: for the celery [*karpas*];
+E46: this one desires the better verse,
+E47: and that one seeks out bitter herbs{170};
+E48: and that one doubts whether,
+E49: by the rule
+E50: of Ravina,
+E51: he will lack horseradish
+E52: and *ḥarḥavina*{171}.
+E53: On that day every man rules
+E54: in his house [Esth 1:22];
+E55: he gives his voice
+E56: from his den [Amos 3:4]
+E57: and says
+E58: to his wife:
+E59: "Your diligence,
+E60: show it
+E61: to me greatly today ⚠13:
+E62: seek a sucking lamb [1 Sam 7:9]
+E63: and a fatling [2 Sam 6:13]
+E64: and sheep,
+E65: to the left,
+E66: to the right [Gen 13:9].
+E67: Go to the fat goats
+E68: of the butchers{172}!
+E69: And you,
+E70: my son,
+E71: hearken to my voice [Gen 27:8]
+E72: with a willing soul [1 Chr 28:9]
+E73: and good will:
+E74: go now
+E75: to the flock [Gen 27:9],
+E76: and pick out ⚠14
+E77: for us a lamb
+E78: for the household [Exod 12:3]
+E79: from the sheepfold,
+E80: and good kids
+E81: of the goats,
+E82: and make us savoury food [Gen 27:9]:
+E83: roast in a pot{173},
+E84: a lamb,
+E85: and boiled [Exod 12:9],
+E86: sixty pots{174},
+E87: according to the rule
+E88: of the sages."
+E89: And at evening time they read the Hallel
+E90: with melody
+E91: and sweetness,
+E92: after sunset.
+E93: It is a night
+E94: of watching [Exod 12:42],
+E95: guarded and kept
+E96: from hunger
+E97: and thirst;
+E98: and the children
+E99: of Israel hold
+E100: on to meat
+E101: and bread
+E102: with a high hand [Exod 14:8].
+E103: No one spares chickens
+E104: or dovecote pigeons;
+E105: they eat delicacies
+E106: and drink,
+E107: leaning on the left.
+E108: All of them recline
+E109: to eat
+E110: and to be sated,
+E111: rejoicing and delighting,
+E112: eating and drinking
+E113: and dancing [1 Sam 30:16].
+E114: They eat the Passover lamb;
+E115: they crunch its bones [Num 24:8],
+E116: until leanness is sent
+E117: among its fat ones [Isa 10:16];
+E118: in quiet
+E119: and rest [Isa 30:15],
+E120: slowly, slowly,
+E121: not in a hurry
+E122: and not
+E123: in haste [Deut 16:3].
+E124: Four large cups:
+E125: each one
+E126: who drinks them is refreshed
+E127: and sated.
+E128: Four are they [Prov 30:24]
+E129: by obligation,
+E130: besides each one
+E131: who volunteers:
+E132: four, which is twenty-four{175},
+E133: and *anomalin*,
+E134: wine, honey
+E135: and pepper{176}.
+E136: After the meal the betrothed statute ⚠15:
+E137: to improve the toil ⚠16
+E138: of the bread
+E139: of affliction [Deut 16:3]
+E140: and hard bread{177}.
+E141: And the master
+E142: of the house,
+E143: when his heart is merry
+E144: at his meal [Esth 1:10],
+E145: speaks comforting words [Zech 1:13]
+E146: to the glorious one [Ps 45:14],
+E147: his rib,
+E148: saying to the lady:
+E149: "How much you have toiled today!
+E150: My soul is grieved
+E151: for me [Isa 15:4]
+E152: when I see how much you have bustled
+E153: and murmured ⚠17.
+E154: And now,
+E155: my sister,
+E156: sing and rejoice [Zech 2:14];
+E157: keep your feasts [Nah 2:1];
+E158: arise, eat much meat [Dan 7:5];
+E159: quickly put
+E160: on your beautiful garments [Isa 52:1];
+E161: so far,
+E162: ten thousand darics [1 Chr 29:7] ⚠18."
+E163: This is the day
+E164: that the Lord has made;
+E165: let us rejoice
+E166: and be glad
+E167: in it [Ps 118:24].
+
+======== u9  (115 H, 287 E)
+H1: בחדש השלישי לצאת בני ישראל
+H2: מעבודה קשה לחפשי
+H3: בהגלות מלכנו המלך י"י.
+H4: באותות ובמופתים על חורב וסיני.
+H5: מיום ברוא אלהים עולם
+H6: וישר בעיניו עשהו.
+H7: ויט צפון על תהו
+H8: לא היה כיום ההוא.
+H9: ולא יתאחר כמוהו.
+H10: יום המטיר השם עלינו הטובות והברכות.
+H11: נתנה תורה ונתחדשו הלכות⟦178⟧
+H12: משפטים צדיקים למכיריהם.
+H13: אשר יעשה אותם האדם וחי בהם
+H14: ולמתקם הרב המשילום צופים⟦179⟧
+H15: לחלב ונפת צופים.
+H16: ולזה בני ישראל הנמצאים.
+H17: יהמו ערב עצרת כדובים ולבאים.
+H18: יהגו אך נכאים
+H19: איש בחזקת היד
+H20: לאסוף דבש וחלב.
+H21: ואשר אין לו ממשכן את כליו.
+H22: בעד חריצי חלב.
+H23: וקמח סולת.
+H24: ולבנון אין די בער
+H25: לשרפה מאכלת.
+H26: עד אשר יאפו לחם משונה
+H27: מעשה רשת כעבין ולחמניות.⟦180⟧
+H28: ועליהן דבש והדברבניות.⟦181⟧
+H29: פת הבאה. בכסכין⟦182⟧
+H30: רקועי פחים מעשה עבות
+H31: וסלמות שאינן של עליה⟦183⟧
+H32: סלם מוצב ארצה
+H33: וראשו מגיע השמימה
+H34: לשאול תחתיה.
+H35: וטעמם בזה
+H36: שסלם כמו סיני בגימטריא.
+H37: גם אמרו בעלי משל וחידה.
+H38: שמספר תרי"ג רמז
+H39: אל דבש חלב קמחא דסמידא.
+H40: והאחד העודף יפרר
+H41: לאכול מהן שבוע והותר
+H42: כן היום מנהג בני אומתינו
+H43: ביום מתן תורתנו.
+H44: מלבד שאר מעדנים ומגדים.
+H45: המנהג כמנהג שאר המועדים
+H46: ההיתה כזאת אומה
+H47: נאין מעשיה כקטורת⟦184⟧
+H48: מדקדקים כשיש אם למקרא ולמסורת.
+H49: דקדוקים דלא להתענאה בהון.
+H50: שמחים בקיימם המצות
+H51: העוברות דרך הפה כעל כל הון.
+H52: ולזה החליפו
+H53: דברות אש וזיקוקין דנור.
+H54: כמנחת מרחשת מעשה חביתין
+H55: מאפה תנור.
+H56: הפכו דברי אלהים חיים.
+H57: בעד זבחי זוללים
+H58: מאכל לעם לציים.
+H59: והלכות עצרת בעצרת⟦185⟧
+H60: אחת מהנה אינה נזכרת.
+H61: זולתי קריאת האזהרות בבית התפלה.
+H62: כשנגמרו עמדו קוראיהן נעור ורק
+H63: כאשר בתחלה.
+H64: נפלאתי מאד
+H65: אם לצוות על אלה כוון אלהינו
+H66: בששה לחדש.
+H67: מדוע הופיע מהר פארן
+H68: ואתא מרבבות קדש.
+H69: אם להזהירנו לאכול ממתוק ומשמן.
+H70: נראה י"י באותו הפרק ובאותו הזמן.
+H71: מאי בעי בשעיר ומאי בעי בתימן.⟦186⟧
+H72: אלה מועדי י"י
+H73: בני ישראל הם החמירו על עצמם
+H74: לעבדם ולשמרם.
+H75: הרבה מדקדקין יותר ממה שנצטוו
+H76: בתורת משה בן עמרם.
+H77: מלבד שבתות י"י
+H78: כל האזרח בישראל יודע ותיק.
+H79: יכבדם כראוי
+H80: לאכול לשבעה ולמכסה עתיק.
+H81: מצות וקלי עד בלי די.
+H82: עוף כנף וחיתו שדי
+H83: וכל כבודה בנשים
+H84: לאשפר ואשישה.
+H85: מוכרת מפה של ראשה.
+H86: כי יחסר לה חמרא לקדושא⟦187⟧
+H87: אכולא סעודתא בליל התקדש חג
+H88: והיה כיום זה מחר.
+H89: אכולא שירותא מצוה מן המובחר.⟦188⟧
+H90: לשמח לב להצהיל פנים.
+H91: לתת עורם מעליהם
+H92: צח אדום שש בגוונים⟦189⟧
+H93: ואולם מצות עונה שוים בה
+H94: בין בחול בין בשבת.
+H95: כדי שלא יבטל הדמות ולא ישבת⟦190⟧
+H96: גם ביום יאפילו בטלית
+H97: בעד אור הצהר⟦191⟧
+H98: גם ביום אפלה מנודח
+H99: לא ערפלי טהר.
+H100: זה הכלל קבלו עליהם ישראל
+H101: כל חומרי טיילים במצות עונה⟦192⟧
+H102: וקולי תלמידי חכמים בקרוא בתורה
+H103: בתשעה באב וכל השנה.
+H104: כן דרך כל היהודים
+H105: מועד ושבת בכל מושבותיהם.
+H106: רובם מנהגים חדשים מקרוב באו
+H107: לא שערום אבותיהם
+H108: ככה יאכלו בני ישראל את לחמם
+H109: בחגים ובמועדים.
+H110: לחם עוני יבש נקודים.
+H111: על הר ציון ששמם
+H112: ממעטין בשמחה ולזכרו חרדים.
+H113: כמדומה לי לא נאמר על זה
+H114: מנהגן של ישראל תורה היא
+H115: ומשנת חסידים⟦193⟧
+
+E1: In the third month
+E2: after the children
+E3: of Israel went out [Exod 19:1]
+E4: from hard bondage [Exod 6:9]
+E5: to freedom,
+E6: when our King,
+E7: the King,
+E8: the Lord,
+E9: revealed Himself
+E10: with signs
+E11: and with wonders [Deut 4:34]
+E12: on Horeb
+E13: and Sinai.
+E14: Since the day God created [Deut 4:32]
+E15: the world,
+E16: and it was right
+E17: in His eyes
+E18: to make it,
+E19: and He stretched out the north
+E20: over the void [Job 26:7],
+E21: there was no day
+E22: like that day [Josh 10:14],
+E23: and none
+E24: like it will come after.
+E25: The day
+E26: on which the Name rained
+E27: upon us good things
+E28: and blessings:
+E29: the Torah was given,
+E30: and laws were renewed{178},
+E31: righteous judgments [Deut 4:8]
+E32: for those
+E33: who know them,
+E34: which a man shall do
+E35: and live
+E36: by them [Lev 18:5];
+E37: and to sweeten them greatly,
+E38: the seers{179} compared them
+E39: to milk
+E40: and to the drippings
+E41: of the honeycomb [Ps 19:11; the seers (*tzofim*) and the honeycomb (*nofet tzufim*) are one word].
+E42: Therefore the children
+E43: of Israel
+E44: who are found [there]
+E45: growl on the eve
+E46: of Atzeret
+E47: like bears [Isa 59:11]
+E48: and lions;
+E49: they moan,
+E50: utterly stricken [Isa 16:7],
+E51: each one
+E52: with a strong hand,
+E53: to gather honey
+E54: and milk.
+E55: And he
+E56: who has nothing pawns his vessels
+E57: for cheeses
+E58: of milk [1 Sam 17:18]
+E59: and fine flour [Gen 18:6];
+E60: and Lebanon is not enough
+E61: to burn [Isa 40:16]
+E62: as fuel
+E63: for the fire [Isa 9:4],
+E64: until they bake strange bread,
+E65: network work [Exod 27:4],
+E66: like cakes
+E67: and rolls{180},
+E68: and on them honey
+E69: and *davdevaniyyot*{181};
+E70: bread baked
+E71: in *kesanin*{182},
+E72: hammered plates [Num 17:3],
+E73: twisted work [Exod 28:14],
+E74: and ladders
+E75: that are not ladders
+E76: of an upper chamber{183}:
+E77: a ladder set
+E78: on the earth
+E79: with its top reaching
+E80: to heaven [Gen 28:12],
+E81: to the lowest Sheol [Ps 86:13].
+E82: And their reason
+E83: for this is
+E84: that *sullam* [ladder]
+E85: is like *Sinai*
+E86: in gematria [both are 130].
+E87: The masters
+E88: of parable
+E89: and riddle also said
+E90: that the number 613 hints
+E91: at honey,
+E92: milk, flour
+E93: of fine meal [*devash ḥalav qemḥa de-semida*, which make 614],
+E94: and the one
+E95: that is left
+E96: over [means]
+E97: to crumble [it],
+E98: to eat
+E99: of them a week,
+E100: and to leave
+E101: over [2 Kgs 4:43].
+E102: So is the custom
+E103: of the sons
+E104: of our nation today
+E105: on the day
+E106: of the giving
+E107: of our Torah,
+E108: besides other dainties
+E109: and sweet fruits:
+E110: the custom is
+E111: like the custom
+E112: of the other festivals.
+E113: Has there been such a nation,
+E114: whose deeds are
+E115: as pleasant
+E116: as incense{184},
+E117: meticulous as
+E118: though the reading
+E119: and the tradition were authoritative [a talmudic principle: Sanhedrin 4a]?
+E120: Meticulous rules,
+E121: so as not
+E122: to afflict themselves
+E123: by them ⚠19.
+E124: They rejoice
+E125: in fulfilling the commandments
+E126: that pass
+E127: by way
+E128: of the mouth
+E129: as over all riches [Ps 119:14].
+E130: And therefore they have exchanged the words
+E131: of fire
+E132: and the sparks
+E133: of fire [a talmudic phrase: Chullin 137b]
+E134: for an offering
+E135: of the pan [Lev 2:7],
+E136: the work
+E137: of the griddle cakes,
+E138: baked in the oven [Lev 2:4].
+E139: They have turned the words
+E140: of the living God [Jer 23:36]
+E141: into sacrifices
+E142: of gluttons,
+E143: food for the people
+E144: of the wilderness [Ps 74:14].
+E145: And of the laws
+E146: of Atzeret
+E147: on Atzeret{185} not one is mentioned,
+E148: except the reading
+E149: of the *Azharot*
+E150: in the house
+E151: of prayer.
+E152: When they are finished,
+E153: their readers stand up shaken out
+E154: and empty [Neh 5:13],
+E155: as at the beginning.
+E156: I wondered greatly:
+E157: if it was
+E158: to command these things
+E159: that our God intended
+E160: on the sixth
+E161: of the month,
+E162: why did He shine forth
+E163: from Mount Paran
+E164: and come
+E165: from the myriads
+E166: of holiness [Deut 33:2]?
+E167: If it was
+E168: to warn us
+E169: to eat
+E170: of the sweet
+E171: and of the fat, [why]
+E172: did the Lord appear
+E173: at that season
+E174: and at
+E175: that time?
+E176: What did He want
+E177: in Seir,
+E178: and what did He want
+E179: in Teman?{186}
+E180: These are the appointed festivals
+E181: of the Lord [Lev 23:4]:
+E182: the children
+E183: of Israel were stringent
+E184: with themselves [a talmudic phrase: Berakhot 31a]
+E185: to keep
+E186: and observe them;
+E187: many are more meticulous
+E188: than they were commanded
+E189: in the Torah
+E190: of Moses son
+E191: of Amram.
+E192: Besides the Sabbaths
+E193: of the Lord [Lev 23:38],
+E194: every native
+E195: in Israel [Lev 23:42],
+E196: knowing and practised,
+E197: honours them
+E198: as is fitting:
+E199: to eat
+E200: to satiety
+E201: and for stately clothing [Isa 23:18];
+E202: matzot and parched grain
+E203: without end;
+E204: winged fowl [Gen 1:21]
+E205: and beasts
+E206: of the field [Ps 104:11].
+E207: And every honourable woman [Ps 45:14]
+E208: among the women,
+E209: for a portion
+E210: of meat
+E211: and a cake
+E212: of raisins [2 Sam 6:19],
+E213: sells the kerchief
+E214: of her head
+E215: when she lacks wine
+E216: for kiddush{187}:
+E217: eating a meal
+E218: on the night
+E219: when a festival is hallowed [Isa 30:29],
+E220: and tomorrow shall be
+E221: like this day [Isa 56:12];
+E222: to eat a full meal is the choicest way
+E223: of the commandment{188}.
+E224: To gladden the heart,
+E225: to make the face shine [Ps 104:15];
+E226: to put
+E227: on them,
+E228: as their skin ⚠20,
+E229: white and ruddy [Song 5:10],
+E230: rejoicing in colours{189}.
+E231: But the commandment
+E232: of the conjugal duty:
+E233: they are equal
+E234: in it,
+E235: on weekday
+E236: and on Sabbath,
+E237: so that one will not diminish the image [of God]
+E238: and not cease{190}.
+E239: Even by day they darken
+E240: with a tallit against the light
+E241: of noon{191};
+E242: even on a day
+E243: of gloom [Joel 2:2],
+E244: banished ⚠21,
+E245: not clouds
+E246: of purity.
+E247: This is the rule
+E248: that Israel has taken
+E249: upon itself:
+E250: all the stringencies
+E251: of the idlers
+E252: in the commandment
+E253: of the conjugal duty{192},
+E254: and the leniencies
+E255: of the scholars
+E256: in reading
+E257: in the Torah,
+E258: on the Ninth
+E259: of Av
+E260: and all the year.
+E261: So is the way
+E262: of all the Jews,
+E263: festival and Sabbath,
+E264: in all their dwellings [Lev 23:3]:
+E265: most of them are new customs
+E266: that came lately,
+E267: which their fathers did not dread [Deut 32:17].
+E268: Thus should the children
+E269: of Israel eat their bread [Ezek 4:13]
+E270: on feasts
+E271: and festivals:
+E272: bread of affliction [Deut 16:3],
+E273: dry and crumbled [Josh 9:5],
+E274: for Mount Zion
+E275: that is desolate [Lam 5:18],
+E276: lessening joy
+E277: and trembling
+E278: at its memory.
+E279: It seems
+E280: to me
+E281: that it was not
+E282: of this
+E283: that it was said:
+E284: "The custom
+E285: of Israel is Torah",
+E286: and "the teaching
+E287: of the pious"{193}.

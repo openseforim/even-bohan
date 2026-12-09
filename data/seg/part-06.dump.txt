@@ -1,0 +1,1116 @@
+# Part 6: The men who boast (1)
+# Write the alignment to part-06.align.txt (see scripts/seg_align.py)
+
+======== u1  (67 H, 180 E)
+H1: כמה מעלות טובות מצאו בני זמננו אחרי האבות
+H2: כמה יתרונות מחוגנים.
+H3: חדשו האחרונים.
+H4: לא שמעום שכבר לא נודעו לפנים.
+H5: כתות כתות חלוקות במנהג ובמדה.
+H6: מדרגות מתחלפות שנין דא מן דא.
+H7: יש יתן קולו לפני חילו כי יקום חילו.
+H8: בבלי דעת מלין יכביר.
+H9: כי מצאה ידו כביר.
+H10: ראשו לעב יגיע
+H11: חוג שמים יתהלך.
+H12: וכל היום תדיר בחשבונות שלמה לך.⟦194⟧
+H13: וכי ייטב לבו בשבתו עם שכניו.
+H14: יספר להם את כבוד עשרו וקנינו.
+H15: קול שאון מעיר על נכסיו
+H16: שהם מצליחים קרובים לעיר
+H17: ואתו בבית כסף וזהב וכלי חמודות
+H18: בתי מדות
+H19: מגדלי עופל ומצודות.
+H20: נחלה בלא מצרים ושדות.
+H21: והיה האיש ההוא עני בדעת ובמרמה.
+H22: ידוש שכניו וידוק באף ובחמה.
+H23: בהתאסף ראשי עם
+H24: יענה עזות במקהלות ורבבות
+H25: יטיח דברים כנגד גברים.
+H26: ישיח רגזות.
+H27: יתחכם לבלע צדיק ממנו ולבזות.
+H28: ואמר אני ואפסי עוד
+H29: ההן והלאו אקבענו חובה.
+H30: בכח ידי עשיתי זאת העיר שנתישבה
+H31: אני שמרתי שלא נתקעקעה ורבה העזובה
+H32: אנא עבדי לה למתא דלא חרבה.⟦195⟧
+H33: בשעת הסכנה בעת צר
+H34: דאזילנא ופלחנא בי קסר⟦196⟧
+H35: כאבן חן בכסף אשקול.
+H36: והכסף יענה את הכל.
+H37: ומי זה בלעדי את לבו ערב.
+H38: פניו ילכו בקרב.
+H39: האשר אין לו כסף ידחה את הגזרה.
+H40: ואם אשר אין ידו משגת יכנס בעובי הקורה⟦197⟧
+H41: על כן יאמרו קדמונינו המפוארים.
+H42: פני הארץ אלו העשירים.⟦198⟧
+H43: משתבחים בכשרון המעשים.
+H44: אומרים הרבה ואפילו מעט אינם עושים⟦199⟧
+H45: הקשבתי ואשמע גוזמות ידברו.
+H46: ואם עיני עניים אליהם ישברו.
+H47: תכלינה ומנוס אבד מנהם.
+H48: יתום לא יעזרו וסעד אלמנה לא יבא אליהם.
+H49: המה ישבעו שובע שמחות.
+H50: והעניים והאביונים יגון ואנחות.
+H51: יתנדבו לגבאי צדקה מעט ועושים פחות.
+H52: לא יבאו בית מרזח
+H53: אבלים לא ינחמו.
+H54: אכזרי המה ולא ירחמו
+H55: כבדים לתת,
+H56: אבל לשלול ולגזול מנשרים קלו ומצבי⟦200⟧
+H57: משקל שקלי מיהב לא יהבי⟦201⟧
+H58: אין מכניס אורחים
+H59: ועניים מרודים יביא בית.
+H60: הכל סג
+H61: חרב בית הנדיבות ועלה שמיר ושית.
+H62: ואם לפרקים רחוקים.
+H63: או מפני מעשים ומציקים.
+H64: תסמכם רוח נדיבה.
+H65: לא יעשו לשם שמים רק להחזיק להם טובה.
+H66: עוד מעט ואיננה כעשן מארובה.
+H67: סוף דבר מתנתם מעוטה וחרפתם מרובה.⟦202⟧
+
+E1: How many good qualities the people
+E2: of our time have found
+E3: after the fathers!
+E4: How many pleasing advantages ⚠1 the latter ones have devised,
+E5: which they had not heard of,
+E6: which were not known before!
+E7: Groups upon groups,
+E8: divided in custom
+E9: and in manner;
+E10: ranks that differ,
+E11: diverse one
+E12: from another [Dan 7:3].
+E13: There is one
+E14: who utters his voice
+E15: before his host [Joel 2:11]
+E16: when his wealth rises [*ḥeilo* is both "his host" and "his wealth"];
+E17: without knowledge he multiplies words [Job 35:16],
+E18: because his hand has found much [Job 31:25].
+E19: His head reaches
+E20: to the clouds [Job 20:6];
+E21: he walks
+E22: on the circuit
+E23: of heaven [Job 22:14].
+E24: And all day continually [he is busy]
+E25: with accounts
+E26: of trifles{194} ⚠2.
+E27: And when his heart is merry [Ruth 3:7]
+E28: as he sits
+E29: with his neighbours,
+E30: he tells them
+E31: of the glory
+E32: of his riches [Esth 5:11]
+E33: and his possessions:
+E34: a sound
+E35: of tumult
+E36: from the city [Isa 66:6]
+E37: about his properties,
+E38: that they prosper,
+E39: near to the city;
+E40: and with him
+E41: in the house silver
+E42: and gold
+E43: and precious vessels,
+E44: houses of great size [Jer 22:14],
+E45: towers of Ophel [Mic 4:8]
+E46: and strongholds,
+E47: an inheritance
+E48: without bounds [Shabbat 118a],
+E49: and fields.
+E50: Yet that man is poor
+E51: in knowledge [cf. Nedarim 41a]
+E52: and in deceit.
+E53: He tramples his neighbours
+E54: and grinds them
+E55: in anger
+E56: and in wrath [Deut 29:27].
+E57: When the heads
+E58: of the people are gathered [Deut 33:5],
+E59: he answers roughly [Prov 18:23]
+E60: in the assemblies
+E61: and the myriads;
+E62: he hurls words against men;
+E63: he utters rage;
+E64: he schemes
+E65: to swallow one more righteous
+E66: than he [Hab 1:13]
+E67: and to despise him.
+E68: And he says:
+E69: I, and there is none beside me [Isa 47:8];
+E70: the yes
+E71: and the no I will fix
+E72: as a duty.
+E73: By the strength
+E74: of my hand I have made [Isa 10:13]
+E75: this city,
+E76: that it is settled;
+E77: I have kept it
+E78: so that it was not uprooted
+E79: and the desolation did not become great [Isa 6:12].
+E80: It is I
+E81: who serve the town,
+E82: that it is not destroyed{195};
+E83: in the hour
+E84: of danger,
+E85: in the time
+E86: of trouble,
+E87: it is I
+E88: who go
+E89: and serve
+E90: at the emperor's court{196}.
+E91: Like a precious stone [Prov 17:8]
+E92: I weigh out silver,
+E93: and money answers everything [Eccl 10:19].
+E94: And who is this,
+E95: apart from me,
+E96: who has pledged his heart [Jer 30:21],
+E97: whose face goes
+E98: into battle [2 Sam 17:11]?
+E99: Will he
+E100: who has no money avert the decree?
+E101: And if one
+E102: whose hand does not attain [it], [how will he]
+E103: enter the thickness
+E104: of the beam{197}?
+E105: Therefore our glorious ancients say:
+E106: "The face
+E107: of the earth:
+E108: these are the rich"{198}.
+E109: They pride themselves
+E110: on the skill
+E111: of deeds [Eccl 4:4];
+E112: they say much
+E113: and do not do even a little{199}.
+E114: I listened
+E115: and heard [Jer 8:6]:
+E116: they speak exaggerations.
+E117: And if the eyes
+E118: of the poor wait
+E119: upon them [Ps 145:15],
+E120: they will fail,
+E121: and refuge is lost
+E122: from them [Job 11:20].
+E123: They will not help the orphan [Job 29:12],
+E124: and the support
+E125: of the widow does not come
+E126: to them [Isa 1:23].
+E127: They are sated
+E128: with the fullness
+E129: of joys [Ps 16:11],
+E130: and the poor
+E131: and the needy
+E132: with sorrow
+E133: and sighs [Isa 35:10].
+E134: They donate
+E135: to the charity collectors a little,
+E136: and do less.
+E137: They do not come
+E138: into the house
+E139: of mourning [Jer 16:5];
+E140: the mourners they do not comfort.
+E141: They are cruel
+E142: and have no mercy [Jer 6:23];
+E143: heavy to give,
+E144: but to plunder
+E145: and to rob they are swifter
+E146: than eagles [2 Sam 1:23]
+E147: and gazelles{200} [*tzevi* is "gazelle" and, in Aramaic, "wish": they wish]
+E148: to take;
+E149: to give they do not give{201}.
+E150: No one brings
+E151: in guests,
+E152: and the poor
+E153: that are cast out
+E154: to his house [Isa 58:7].
+E155: All have turned aside [Ps 14:3; Ps 53:4];
+E156: the house
+E157: of generosity is ruined,
+E158: and briers
+E159: and thorns come up [Isa 5:6].
+E160: And if
+E161: at distant intervals,
+E162: or because
+E163: of those
+E164: who compel
+E165: and those
+E166: who press ⚠3,
+E167: a generous spirit upholds them [Ps 51:14],
+E168: they do not act
+E169: for the sake
+E170: of Heaven,
+E171: but to have it counted
+E172: to their credit.
+E173: A little while,
+E174: and it is gone [Ps 37:10],
+E175: like smoke
+E176: from a window [Hos 13:3].
+E177: The end
+E178: of the matter [Eccl 12:13]:
+E179: their gift is small
+E180: and their disgrace great{202} [the Grace after Meals, in some rites].
+
+======== u2  (96 H, 218 E)
+H1: ויש שיתפארו באבות וביחס.
+H2: ואולי משפחתו הצעירה
+H3: מנשים בציון ענו
+H4: ביום מר בעת הלחץ⟦203⟧
+H5: ולפי דעתו הוא מלך על כל בני שחץ.
+H6: ויש ששרשו בעמלק
+H7: והוא על כל פנים חולק.
+H8: שהוא ממשפחת כהונה ולויה.
+H9: אביו גד החוזה
+H10: ואמו מרים הנביאה.
+H11: ואם ישאלוהו על מקבת בור מחצבו.
+H12: אי מזה שבט ומאין יבא.
+H13: ימהר יחישה להשיב אמרים.
+H14: על בני משפחתו היקרים.
+H15: יחס מי כמוהו חסין.
+H16: עשר ידות לו על זולתו עשרה יוחסין.
+H17: יאמר בן חכמים אני בן מלכים
+H18: וקרובי מסביב ראשי בני ישראל הם
+H19: מנייהו הפרכי⟦204⟧
+H20: ואל מי תדמיוני ואשוה,
+H21: מבית השמונאי מלכא אתינא⟦205⟧
+H22: נגיד ומצוה
+H23: ממשפחות סופרים יצאתי
+H24: בעלי טהרה ופרישה.
+H25: מזרעא דיוסף קאתינא
+H26: דלא שלטא ביה עינא בישא⟦206⟧
+H27: אבינו הראשון הגלה מאגלים
+H28: אשר הגלה מירושלים.
+H29: והמולידו נחום המדי
+H30: ואדוני דודי.
+H31: ערי וארודי.
+H32: ואביו אדוני זקני.
+H33: אזן ממשפחת האזני.
+H34: ומצד אדונתי אמי.
+H35: שכם משפחת השכמי.
+H36: אחי אשכול בן כרמי.
+H37: אשר לקח לו מבנות פוטיאל.
+H38: בן פגעיאל.
+H39: מן המקום פניאל.
+H40: וגדולי משפחתי.
+H41: אשר ימצא זכרם אתי הגתי.
+H42: ועפרון החתי.
+H43: וארתחששתא בן ושתי.
+H44: מזרע ברע בן פלג.
+H45: אשר הכה הזבוב בתוך הבור ביום השלג.
+H46: מהשרש הזה יצא אסר חדון.
+H47: גד גדוד ודמון בן מגדון.
+H48: הגדול בענקים
+H49: מנהיג גדול ודבר.
+H50: אשר מצא את הימים במדבר.
+H51: גם במשפחתנו נשים באות.
+H52: היחס מאירות.
+H53: גברות יקרות.
+H54: מהן מרת סרח.
+H55: בת הרב ר' תרח.
+H56: שהיתה ממשפחה כפתור ופרח.
+H57: ומרת כזבי אשת ר' בקבוק הנביא.
+H58: ואיזבל היפיפיה.
+H59: אשת אחאב בן חוליה.
+H60: ומי כמוני בן מלכי קדם
+H61: אנשי השם שרש ועקר.
+H62: למי יאות לזמן יותר ממני⟦207⟧
+H63: לעשות יקר.
+H64: לי יאתה התהלה,
+H65: והתהלה היא נאה.
+H66: הלא איש אני בר אוריין ובר אבהן יאה ויאה⟦208⟧
+H67: הם רבים עתה באומתנו
+H68: נגועים בזה החולי מכמה שנים.
+H69: יותר משאר חוליים רעים ונאמנים.
+H70: זו כחם
+H71: כל אחד במקום אסופות מר צורח.
+H72: שכסא יחסו כשמש מאיר זורח.
+H73: גבוה מעל גבוה למעלה מגלגל הירח.
+H74: וזה ממעל לככבי אל ירימנו
+H75: את אשר ישנו כאן ואשר איננו.
+H76: כלם כאחד מרגלא בפומיהו
+H77: שומה בפיהם.
+H78: להכריז מעלת אבותיהם.
+H79: ועל האמת בלתי מעטי המנין.
+H80: ערו יסוד היחס והרסו הבנין.
+H81: לא נשארו להם מנימוסיו רושם וקנין.
+H82: בהם עושה כפי המוטל עליו.
+H83: כל אחד מתנכר במעלליו.
+H84: כדבעי למעבד לא עבד.⟦209⟧
+H85: לא נשאר להם כי אם השם לבד.
+H86: מלכותא קטיעא⟦210⟧
+H87: גוי כרתים.
+H88: נעורים ורקים ומעשיהם פחותים.
+H89: נפלה אדרתם וצניפם הוסר.
+H90: לא נמצא בם דבר טוב לא חכמה ולא מוסר.
+H91: לא ימצא בם יעצור בעמו
+H92: יגדור פרץ.
+H93: מתו החשובים ונשארו חרקים
+H94: שנחשבו לנבלי חרס
+H95: מרוחקים כנדה טמאים מן השרץ.
+H96: שתו בשמים פיהם ולשונם תהלך בארץ.
+
+E1: And there are those
+E2: who boast
+E3: of fathers
+E4: and lineage.
+E5: And perhaps his family is the least [1 Sam 9:21]
+E6: of the women ravished
+E7: in Zion [Lam 5:11]{203}
+E8: on a bitter day [Amos 8:10],
+E9: in the time
+E10: of oppression;
+E11: yet in his opinion he is king
+E12: over all the proud beasts [Job 41:26].
+E13: And there is one
+E14: whose root is
+E15: in Amalek [Judg 5:14],
+E16: and he insists
+E17: at all events
+E18: that he is
+E19: of a priestly
+E20: and Levitical family:
+E21: his father Gad the seer [1 Chr 29:29],
+E22: and his mother Miriam the prophetess [Exod 15:20].
+E23: And if they ask him about the hole
+E24: of the pit
+E25: from which he was hewn [Isa 51:1]:
+E26: of what tribe [2 Sam 15:2],
+E27: and whence does he come [Ps 121:1]? he hastens
+E28: and hurries [Isa 5:19]
+E29: to give answer [Prov 22:21]
+E30: about the members
+E31: of his precious family.
+E32: A lineage:
+E33: who is mighty
+E34: like it [Ps 89:9]?
+E35: He has ten parts [2 Sam 19:44]
+E36: more than another,
+E37: ten lineages [Kiddushin 69a].
+E38: He says:
+E39: I am the son
+E40: of the wise,
+E41: the son
+E42: of kings [Isa 19:11],
+E43: and my relatives round about are heads
+E44: of the children
+E45: of Israel [Num 13:3];
+E46: from them are the governors{204}.
+E47: To whom will you liken me,
+E48: that I should be equal [Isa 40:25]?
+E49: From the house
+E50: of the Hasmonean I come,
+E51: a king{205},
+E52: a leader
+E53: and commander [Isa 55:4].
+E54: From families
+E55: of scribes [1 Chr 2:55]
+E56: I came forth,
+E57: men of purity
+E58: and abstinence.
+E59: I come
+E60: of the seed
+E61: of Joseph,
+E62: over whom the evil eye has no power{206}.
+E63: Our first father was exiled
+E64: from Eglaim [Isa 15:8],
+E65: who was exiled
+E66: from Jerusalem [Esth 2:6; the place name is used for its sound: *hoglah* ... *Eglayim*];
+E67: and his begetter was Nahum the Mede [a sage of the Mishnah: Shabbat 20b];
+E68: and my lord uncle,
+E69: Eri and Arodi [Gen 46:16];
+E70: and his father,
+E71: my lord grandfather,
+E72: Ozni of the family
+E73: of the Oznites [Num 26:16];
+E74: and on the side
+E75: of my lady mother,
+E76: Shechem, the family
+E77: of the Shechemites [Num 26:31];
+E78: my brother Eshkol [Gen 14:13]
+E79: son of Carmi [Josh 7:1; *eshkol* is a cluster of grapes, *karmi* "my vineyard"],
+E80: who took a wife
+E81: of the daughters
+E82: of Putiel [Exod 6:25],
+E83: son of Pagiel [Num 1:13],
+E84: from the place Peniel [Gen 32:31].
+E85: And the great men
+E86: of my family,
+E87: whose memory will be found
+E88: with me:
+E89: Ittai the Gittite [2 Sam 15:19; the name is used for its sound: *itti*, "with me"],
+E90: and Ephron the Hittite [Gen 23:10],
+E91: and Artaxerxes [Ezra 4:7]
+E92: son of Vashti [Esth 1:9],
+E93: of the seed
+E94: of Bera [Gen 14:2]
+E95: son of Peleg [Gen 10:25],
+E96: who struck the fly inside the pit
+E97: on the day
+E98: of snow [1 Chr 11:22, where Benaiah strikes a lion].
+E99: From this root came forth Esarhaddon [Ezra 4:2],
+E100: Gad of the troop [Gen 49:19],
+E101: and Damon son
+E102: of Megiddon ⚠4,
+E103: the greatest
+E104: among the giants [Josh 14:15],
+E105: a great leader
+E106: and speaker,
+E107: who found the hot springs
+E108: in the wilderness [Gen 36:24].
+E109: Into our family,
+E110: too, came women
+E111: who make the lineage shine,
+E112: precious ladies:
+E113: among them Madam Serah,
+E114: daughter of the Rabbi R. Terah [Gen 46:17; Gen 11:26],
+E115: who was
+E116: of a family [like]
+E117: a knob
+E118: and a flower [Exod 25:33];
+E119: and Madam Cozbi [Num 25:15; *kozbi*, "my lie"],
+E120: wife of R. Bakbuk the prophet [Ezra 2:51; a play on Habakkuk; *bakbuk* is "bottle"];
+E121: and Jezebel the beauty,
+E122: wife of Ahab son
+E123: of Holiah [Jer 29:21, where: Ahab son of Kolaiah; *holiah* sounds like "sick"].
+E124: And who is
+E125: like me,
+E126: a son
+E127: of the kings
+E128: of old [Isa 19:11],
+E129: men of renown [Gen 6:4],
+E130: root and stock?
+E131: For whom is it more fitting
+E132: than me
+E133: to lead the grace{207},
+E134: to do honour [Esth 6:6]?
+E135: To me befits [Jer 10:7]
+E136: the praise,
+E137: and the praise is fitting [Ps 147:1].
+E138: Am I not a man
+E139: who is a son
+E140: of Torah
+E141: and a son
+E142: of fathers,
+E143: fitting and fitting{208}?
+E144: Many in our nation are smitten now
+E145: with this disease,
+E146: for some years,
+E147: more than other evil
+E148: and lasting sicknesses [Deut 28:59].
+E149: This is their strength [Hab 1:11]:
+E150: each one
+E151: in the place
+E152: of assemblies cries bitterly [Zeph 1:14]
+E153: that the throne
+E154: of his lineage is
+E155: like the sun [Ps 89:37],
+E156: shining and rising,
+E157: high above the high [Eccl 5:7],
+E158: above the sphere
+E159: of the moon;
+E160: and this one exalts it above the stars
+E161: of God [Isa 14:13].
+E162: Those who are here
+E163: and those
+E164: who are not [Deut 29:14]:
+E165: all of them alike have it
+E166: as a frequent saying
+E167: in their mouth [a talmudic phrase: Berakhot 17a],
+E168: put in their mouths [Deut 31:19],
+E169: to proclaim the merit
+E170: of their fathers.
+E171: But in truth,
+E172: except for a few
+E173: in number,
+E174: they have laid bare the foundation [Ps 137:7]
+E175: of lineage
+E176: and destroyed the building.
+E177: Neither trace
+E178: nor possession
+E179: of its ways remained
+E180: to them ⚠5; [none]
+E181: among them does
+E182: as is incumbent
+E183: upon him;
+E184: each one makes himself known
+E185: by his deeds [Prov 20:11]:
+E186: as he ought
+E187: to do,
+E188: he did not do{209}.
+E189: Nothing remained
+E190: to them
+E191: but the name alone:
+E192: a kingdom cut off{210},
+E193: a nation
+E194: of Cherethites [Zeph 2:5; *kerettim* sounds like "cut off"].
+E195: Shaken out
+E196: and empty [Neh 5:13],
+E197: and their deeds are base.
+E198: Their mantle has fallen
+E199: and their turban is removed.
+E200: No good thing is found
+E201: in them [1 Kgs 14:13],
+E202: neither wisdom
+E203: nor instruction.
+E204: None is found
+E205: among them
+E206: who would rule
+E207: over his people [1 Sam 9:17],
+E208: who would repair the breach [Isa 58:12].
+E209: The worthy have died,
+E210: and the empty ones ⚠6 remain,
+E211: who are reckoned
+E212: as earthen pitchers [Lam 4:2],
+E213: kept far off
+E214: like a menstruous woman,
+E215: more unclean
+E216: than the creeping things [Lev 11:31].
+E217: They have set their mouth against the heavens,
+E218: and their tongue walks through the earth [Ps 73:9].
+
+======== u3  (82 H, 206 E)
+H1: ויש שיתפאר בעמק שכלו.
+H2: ואל בינתו ישען להשתרר בתוך אהלו.
+H3: כי חלק לו השם בינה
+H4: רק היא יחידה לו.
+H5: חלקו מכל עמלו.
+H6: ינופף ידו במעט תחבולות
+H7: יקנה להגדיל בארץ חבלו.
+H8: ואמנם בדבר גבורות חכמות ותורות.
+H9: לא נתפתחו עיניו⟦211⟧
+H10: ולא ראה מאורות
+H11: בספר וספור וספר⟦212⟧
+H12: לא בנה בנין
+H13: ובארות לא חפר
+H14: לא הטריד נפשו בהם
+H15: ולא חלה בם ידים.
+H16: לתורה ולתעודה כעוללים לא ראו אור
+H17: כנפל אשת
+H18: כאישות בריאה שאין לה עינים⟦213⟧
+H19: והיה בראותו כי לפי סברתו.
+H20: דעת ותבונה סובבים אותו.
+H21: יסתכל בדבריו הנעימים כהסתכל הטווס בנוצתו.
+H22: יעיר על עצמו פקחות גדולה מאגור ואתיאל.
+H23: ושהוא חכם מדניאל.
+H24: אולי ירצה להחריב הנושב ולישב ארצות.
+H25: לא יבצר דבר מכל אשר יזם לעשות.
+H26: מבינתו יאבר נצים שבים.
+H27: ועצי השדה כתם פרח יתנו פרים.
+H28: יאמר ששכלו הדק בהערה מעטה.
+H29: עייל בקופא דמחטא⟦214⟧
+H30: מציץ מן החרכים.
+H31: מה שלא יראה חבירו בחלונות רחבים וארוכים.
+H32: לא יבוש להשתבח בתוך קהל ועדה.
+H33: לאמר מי יועידני להבין משל וחידה
+H34: הנה אתי שכל קולע אל השערה ולא יחטיא.
+H35: הנה נא לי משער חזק
+H36: יגה שביבו.
+H37: וכל אשר אדבר בא יבא.
+H38: לשאוב מים איני צריך להתבונן.
+H39: מבור שמימיו עמוקים וצונן.
+H40: ואצלי דבר נקל והבל.
+H41: לספק משיחה במשיחה וחבל בחבל⟦215⟧.
+H42: דעתי הצלולה.
+H43: צוללת כמו אבן במעמקים במצולה.
+H44: ומעלה מקרקע הים פנינים
+H45: מגעת ומשגת תכלית הענינים.
+H46: וכאשר תאבד עצה מבנים.
+H47: הנני בלא ספק ושמא ואולי
+H48: מהדרנא לה מפלפולא⟦216⟧
+H49: בתתי לקרות כי תקראנה מגמתי ועשתונתי.
+H50: מחיונא חריפותי⟦217⟧
+H51: כשלבי יחפוץ ויאבה.
+H52: לא ינוס לי נס בכל פעל נאוה.
+H53: מצודתי פרושה⟦218⟧
+H54: ועבידנא נשבי⟦219⟧
+H55: על דרך נכון אגורהו בחרמי
+H56: וציידנא טבי⟦220⟧
+H57: ועתה מה לי פה לחכמי העיון המתנשאים.
+H58: ומה חפצי לחבל נביאים.
+H59: ותנאים ואמוראים.
+H60: רובם ככלם יתרונים מגרעת.
+H61: מזוהמים וחסרי הדעת.
+H62: ולכלכל מחלה ומבוכה
+H63: אין עצה ואין תבונה.
+H64: יקראו בחנם.
+H65: ביום צר סר כחם
+H66: עזרם ומגנם
+H67: לתת עצה לדבר כאבן ידמו.
+H68: נמשלו כבהמות נדמו.
+H69: רבו כמו רבו בזמנינו.
+H70: חכמים בעיניהם כאלה ישמיעו באזננו.
+H71: לא יחושו לילה ויום.
+H72: להגיד כמה המה חכמים בערמה.
+H73: והאיר שכלם כגחלי אש וכלהב.
+H74: ובתבונתם מחצו רהב.
+H75: והדעת גורלם מנת מדם.
+H76: וכן תמיד יורו חצי סכלותם נגדם.
+H77: נמנו וגמרו כי להם לבדם.
+H78: נתנה הארץ למשלה ולשמרה.
+H79: ובלעדיהם למוקש בקרבה
+H80: כחזרא. בגבבא דעמרא.⟦221⟧
+H81: והאמת על זה בדברי שלמה מבקשו ימצאנו.
+H82: ראית איש חכם בעיניו תקוה לכסיל ממנו.
+
+E1: And there is one
+E2: who boasts
+E3: of the depth
+E4: of his intellect,
+E5: and leans
+E6: on his understanding [Prov 3:5]
+E7: to lord it within his tent.
+E8: For God has allotted him understanding [Job 39:17];
+E9: it alone is his;
+E10: it is his portion
+E11: from all his toil [Eccl 2:10].
+E12: He waves his hand [Isa 10:32]
+E13: with a few devices;
+E14: he acquires,
+E15: to enlarge his territory
+E16: in the land.
+E17: But in the matter
+E18: of mighty deeds,
+E19: wisdoms and teachings,
+E20: his eyes were not opened{211},
+E21: and he did not see lights
+E22: in book
+E23: and story
+E24: and number{212}.
+E25: He did not build a building,
+E26: and wells he did not dig;
+E27: he did not trouble his soul
+E28: with them,
+E29: and no hands were laid
+E30: on them [Lam 4:6].
+E31: To the Torah
+E32: and to the testimony [Isa 8:20]
+E33: he is
+E34: like infants
+E35: who never saw light [Job 3:16],
+E36: like a woman's untimely birth [Ps 58:9],
+E37: like the *ishut*,
+E38: a creature
+E39: that has no eyes{213}.
+E40: And when he sees that,
+E41: in his opinion,
+E42: knowledge and understanding surround him,
+E43: he gazes
+E44: at his pleasant words
+E45: as the peacock gazes
+E46: at its feathers.
+E47: He claims
+E48: for himself a cleverness greater
+E49: than that
+E50: of Agur
+E51: and Ithiel [Prov 30:1],
+E52: and that he is wiser
+E53: than Daniel [Ezek 28:3].
+E54: Perhaps he wishes
+E55: to lay waste the inhabited
+E56: and to settle lands:
+E57: nothing will be withheld
+E58: from him
+E59: of all
+E60: that he plans
+E61: to do [Gen 11:6].
+E62: By his understanding the hawks
+E63: that return soar [Job 39:26],
+E64: and the trees
+E65: of the field,
+E66: when the blossom is
+E67: over [Isa 18:5],
+E68: give fruit.
+E69: He says
+E70: that his fine intellect,
+E71: with a little attention,
+E72: goes in through the eye
+E73: of a needle{214};
+E74: he peers through the lattices [Song 2:9]
+E75: at what his fellow will not see through wide
+E76: and long windows.
+E77: He is not ashamed
+E78: to praise himself
+E79: in the midst
+E80: of the assembly
+E81: and congregation [Prov 5:14],
+E82: saying: "Who will summon me [Jer 49:19]
+E83: to understand a proverb
+E84: and a riddle [Prov 1:6]?
+E85: See, I have an intellect
+E86: that slings
+E87: at a hair
+E88: and does not miss [Judg 20:16].
+E89: Behold now,
+E90: I have a strong power
+E91: of estimation ⚠7;
+E92: its spark shines [Job 18:5],
+E93: and all
+E94: that I say surely comes
+E95: to pass [1 Sam 9:6].
+E96: To draw water
+E97: from a pit
+E98: whose waters are deep
+E99: and cold I need no consideration,
+E100: and to me it is an easy thing,
+E101: a breath,
+E102: to join line
+E103: to line
+E104: and rope
+E105: to rope{215}.
+E106: My clear mind sinks
+E107: like a stone
+E108: in the depths,
+E109: in the deep [Exod 15:5],
+E110: and brings up pearls
+E111: from the bottom
+E112: of the sea,
+E113: reaching and attaining the end
+E114: of matters.
+E115: And when counsel has perished
+E116: from the sons [Jer 49:7],
+E117: here I am,
+E118: without 'doubt',
+E119: 'perhaps' or 'maybe':
+E120: I go round it
+E121: by dialectic{216},
+E122: when I set myself
+E123: to read,
+E124: when my aims
+E125: and my thoughts befall [Exod 1:10] ⚠8.
+E126: I show my sharpness{217}
+E127: as my heart desires
+E128: and wills.
+E129: Not one fugitive will flee
+E130: from me [Amos 9:1]
+E131: in any fair work.
+E132: My net is spread{218},
+E133: and I make nets{219};
+E134: on the right way I drag it
+E135: in my dragnet [Hab 1:15],
+E136: and I hunt gazelles{220}.
+E137: And now,
+E138: what have I here [Isa 52:5]
+E139: with the exalted scholars
+E140: of speculation?
+E141: And what do I want
+E142: with a band
+E143: of prophets [1 Sam 10:5],
+E144: and Tannaim
+E145: and Amoraim?
+E146: Most of them,
+E147: nearly all,
+E148: are superfluity
+E149: and deficiency ⚠9,
+E150: filthy and lacking knowledge.
+E151: And to bear a sickness [Prov 18:14]
+E152: and a perplexity they have no counsel
+E153: and no understanding [Prov 21:30];
+E154: they are called [wise]
+E155: for nothing ⚠10.
+E156: In the day
+E157: of distress their strength departs [Num 14:9],
+E158: their help
+E159: and their shield [Ps 115:9];
+E160: to give counsel
+E161: on a matter they are
+E162: as still
+E163: as a stone [Exod 15:16];
+E164: they are
+E165: like the beasts
+E166: that perish [Ps 49:13].
+E167: They have multiplied
+E168: as they multiplied [Zech 10:8]
+E169: in our time,
+E170: wise in their own eyes [Isa 5:21];
+E171: such things they make heard
+E172: in our ears.
+E173: They do not keep silent night
+E174: and day [Isa 62:6],
+E175: telling how wise they are
+E176: in craftiness [Job 5:13],
+E177: and how their intellect shines
+E178: like coals
+E179: of fire [Ezek 1:13]
+E180: and like a flame,
+E181: and with their understanding they smote Rahab [Job 26:12],
+E182: and knowledge is their lot,
+E183: the portion
+E184: of their measure [Jer 13:25].
+E185: And so they always shoot the arrows
+E186: of their folly against them.
+E187: They voted
+E188: and concluded [a talmudic phrase]
+E189: that to them alone the land was given [Job 15:19]
+E190: to rule
+E191: and to keep [Gen 2:15],
+E192: and that
+E193: without them it is a snare
+E194: in its midst [Exod 34:12],
+E195: like a thorn
+E196: in a tuft
+E197: of wool{221}.
+E198: And the truth about this is
+E199: in the words
+E200: of Solomon;
+E201: he who seeks it will find it:
+E202: "Do you see a man wise
+E203: in his own eyes?
+E204: There is more hope
+E205: for a fool
+E206: than for him" [Prov 26:12].
+
+======== u4  (76 H, 177 E)
+H1: ויש שיתפאר שהוא איש אמונים.
+H2: ירא אלקים וסר מרע בכל הענינים
+H3: ואם יחליפו משכרתו עשרת מונים.
+H4: בצדקתו אחז לא ירפינה
+H5: יחזיק בתמתו.
+H6: מפני שוטים שקלקלו לא יאבד⟦222⟧ אמונתו.
+H7: באזני בני חלדו יקרא איש חסדו.
+H8: שלא חמד ממון חברו את שורו ואת שדהו.
+H9: ולא שלח ידו במלאכת רעהו.
+H10: מעולם לא עלה על דעתו.
+H11: לנגוע בפקדון אשר הפקד אתו.
+H12: כל יודעו ומכירו יאמת ויודה
+H13: דיהבינן ליה עסקא⟦223⟧
+H14: המפקיד בידו אצלו לאין.
+H15: לדקדק אם הוא מדוד או מנוי
+H16: או דבר הסמוי מן העין.⟦224⟧
+H17: לא ילך רכיל ולא יכחש.
+H18: ולקחת שחד לא יטה לקול מלחש.
+H19: בשכניו לא יתן דופי
+H20: ולא כי תחת יופי.
+H21: האיש הזה לא תשמע אליו
+H22: כי אין בו אמונה.
+H23: נהפך הוא לא ישבע כסף
+H24: אפילו מגזא דרחמנא.⟦225⟧
+H25: המתחסד בגזל אצבע קטנה לא יושיט.
+H26: בגדי ערומים יפשיט.
+H27: ואשר תקוה ממנו עשות משפט
+H28: בעת הדין יחתך.
+H29: כולו עושה שקר
+H30: ועביד תוך תוך⟦226⟧
+H31: והמתנצל על הפקדון.
+H32: שלא נגע בו בשגגה או בזדון.
+H33: לא יעצור ממון חברו ולא יעשה לו אשם.
+H34: ציד בפיו
+H35: אין בעל הבית יכול להוציא כליו משם.⟦227⟧
+H36: אשר מתמוך בשחד נוער כפיו.
+H37: אוטם אזנו ועוצם עפעפיו.
+H38: בחנהו נא בזאת
+H39: אם תאמר מדוד והבא.⟦228⟧
+H40: חדר בחדר להחבא.
+H41: אז יטה כלפי חסד
+H42: יכריע מאזניך לכף זכות.
+H43: ובעל ריבך יקבר באלון בכות.
+H44: וקצת מאלו הצבעים במעשה רמיות.
+H45: גונבים דעת הבריות.
+H46: מתפללים ביחידות או ביחד.
+H47: ברתת בזיע באימה ופחד.
+H48: ואולי יניח תפילין בתפלתו⟦229⟧
+H49: וגדילים על כנפי כסותו.
+H50: ומזוזות על פתחי ביתו.
+H51: התרחק מאלה הרחקה יתירה.
+H52: אל יפתוך בתחנון ועתירה.
+H53: הבוטח בם סופו ימס וימק.
+H54: מעשיהם מעשה און
+H55: תחת בשם מק.
+H56: יש מתפלל בענוה
+H57: תפלתו תועבה.
+H58: יש שיעתר אל י"י מתוך כובד ראש.
+H59: מרורות פתנים בקרבו
+H60: לענה ורוש.
+H61: יש זרוע רשעת
+H62: תפלין בזרועו.
+H63: וקרקפתא דמנח תפלין⟦230⟧
+H64: בראשו נגעו.
+H65: ויש שמניח מזוזה בפתחו
+H66: ולפתח חטאת רובץ.
+H67: מרבה לא לו
+H68: ועל יד קובץ.
+H69: ויש מניח ציצית בכנפות עדי עדים.
+H70: בכנפיו נמצאו דם נפשות אביונים נקיים.
+H71: ויש שילך שחוח
+H72: ועינוהי בארעא מטייפי⟦231⟧
+H73: וכל חוליות השדרה יתפקקו⟦232⟧
+H74: מכיף כיפי⟦233⟧
+H75: בקרבו ישים ארבו.
+H76: ושבע תועבות בלבו.
+
+E1: And there is one
+E2: who boasts
+E3: that he is a man
+E4: of faithfulness,
+E5: who fears God
+E6: and turns away
+E7: from evil [Job 1:1]
+E8: in all matters;
+E9: and though they change his wages ten times [Gen 31:7],
+E10: he holds fast
+E11: to his righteousness
+E12: and will not let it go [Job 27:6];
+E13: he holds fast
+E14: to his integrity [Job 2:3].
+E15: Because of fools
+E16: who have acted corruptly he will not lose{222} his faith.
+E17: In the ears
+E18: of the children
+E19: of the world he is called a man
+E20: of kindness [Prov 20:6],
+E21: who did not covet his fellow's money,
+E22: his ox
+E23: or his field [Deut 5:18],
+E24: and did not put his hand
+E25: to his neighbour's goods [Exod 22:7].
+E26: Never did it enter his mind
+E27: to touch the deposit
+E28: that was entrusted
+E29: to him [Lev 5:23].
+E30: All who know him
+E31: and recognize him confirm
+E32: and admit
+E33: that one may give him merchandise [to trade with]{223};
+E34: he who deposits
+E35: in his hand counts it,
+E36: with him,
+E37: as nothing
+E38: to examine whether it is measured
+E39: or counted,
+E40: or a thing hidden
+E41: from the eye{224} ⚠11.
+E42: He does not go about
+E43: as a talebearer [Lev 19:16],
+E44: and does not deny;
+E45: and to take a bribe he does not turn aside [1 Sam 8:3],
+E46: to the voice
+E47: of a charmer [Ps 58:6].
+E48: Against his neighbours he does not put a blemish [Ps 50:20],
+E49: and no branding
+E50: in place
+E51: of beauty [Isa 3:24].
+E52: This man,
+E53: do not listen
+E54: to him [Deut 13:9],
+E55: for there is no faithfulness
+E56: in him.
+E57: On the contrary [Esth 9:1]:
+E58: he is not sated
+E59: with silver [Eccl 5:9],
+E60: even from the treasury
+E61: of the Merciful One{225}.
+E62: He who acts the pious man will not put out his little finger
+E63: in robbery ⚠12,
+E64: yet he strips the naked
+E65: of their clothing [Job 22:6].
+E66: And what you hope
+E67: from him,
+E68: to do justice,
+E69: will be cut off
+E70: in the time
+E71: of judgment.
+E72: He is wholly a doer
+E73: of falsehood [Hos 7:1],
+E74: and he does "inside,
+E75: inside"{226}. And he
+E76: who excuses himself about the deposit,
+E77: that he did not touch it
+E78: in error
+E79: or in wilfulness,
+E80: will not keep back his fellow's money
+E81: and will not wrong him;
+E82: game is
+E83: in his mouth [Gen 25:28]:
+E84: the householder cannot take his vessels out
+E85: from there{227}.
+E86: He who keeps his hands
+E87: from holding a bribe,
+E88: stops his ear
+E89: and shuts his eyelids [Isa 33:15]:
+E90: test him
+E91: with this.
+E92: If you say "measure
+E93: and bring"{228}, [he goes]
+E94: into an inner chamber
+E95: to hide [1 Kgs 22:25] ⚠13.
+E96: Then he will incline toward kindness;
+E97: he will tip your scales
+E98: to the side
+E99: of merit,
+E100: and your adversary will be buried
+E101: under the oak
+E102: of weeping [Gen 35:8].
+E103: And some
+E104: of these hypocrites,
+E105: with deceitful practice,
+E106: steal the mind
+E107: of people [Shevuot 39a];
+E108: they pray alone
+E109: or together,
+E110: with trembling
+E111: and quaking [Berakhot 22a],
+E112: with awe
+E113: and fear.
+E114: And perhaps he puts
+E115: on tefillin
+E116: at his prayer{229},
+E117: and fringes
+E118: on the corners
+E119: of his garment [Deut 22:12],
+E120: and mezuzot
+E121: on the doorways
+E122: of his house [Deut 6:9].
+E123: Keep far away
+E124: from these,
+E125: an extra distance;
+E126: let him not entice you
+E127: with supplication
+E128: and entreaty.
+E129: He who trusts
+E130: in them will
+E131: in the end melt
+E132: and rot away.
+E133: Their deeds are deeds
+E134: of iniquity [Isa 59:6];
+E135: instead of perfume there is rottenness [Isa 3:24].
+E136: There is one
+E137: who prays
+E138: in humility,
+E139: and his prayer is an abomination [Prov 28:9].
+E140: There is one
+E141: who entreats the Lord out
+E142: of solemnity [Berakhot 30b],
+E143: and the gall
+E144: of asps is within him [Job 20:14],
+E145: wormwood and gall [Deut 29:17].
+E146: There is an arm
+E147: of wickedness [Ps 10:15],
+E148: with tefillin
+E149: on his arm,
+E150: and the scalp
+E151: that puts
+E152: on tefillin{230}:
+E153: on his head is his plague [Lev 13:44].
+E154: And there is one
+E155: who puts a mezuzah
+E156: on his doorway,
+E157: and at the door sin crouches [Gen 4:7];
+E158: he increases what is not his [Hab 2:6],
+E159: and gathers little
+E160: by little [Prov 13:11].
+E161: And there is one
+E162: who puts fringes
+E163: on the corners
+E164: of filthy rags [Isa 64:5];
+E165: on his skirts is found the blood
+E166: of the souls
+E167: of the innocent poor [Jer 2:34].
+E168: And there is one
+E169: who walks bowed,
+E170: and his eyes look about
+E171: on the ground{231},
+E172: and all the vertebrae
+E173: of the spine are loosened{232},
+E174: bending low{233};
+E175: within him he lays his ambush [Jer 9:7],
+E176: and there are seven abominations
+E177: in his heart [Prov 26:25].

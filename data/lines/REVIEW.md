@@ -1,4 +1,4 @@
-# Even Boḥan: uncertain places in the division into lines (parts 1–4)
+# Even Boḥan: uncertain places in the division into lines (parts 1–6)
 
 One file for the owner: the review notes of the four parts, as the subagents wrote them (09-Dec-2026).
 The notes of part 2 are from the first pass, which also punctuated the Hebrew. The page does not show that
@@ -133,3 +133,34 @@ punctuation now, so in part 2 only the entries that move a line break still matt
   only follows the two verses (Esth 9:29, Jer 32:11).
 - **u5** `עוד מעט ונשאר הדור נעור ורק` / `שליח וערטיל[123]`. Other division: `ורק` at the start of the next line. נעור ורק
   is Neh 5:13 and the English has "shaken out and empty", so ורק stays with נעור.
+
+---
+
+# Part 05: uncertain line divisions
+
+- **u2** `לא יצעקו לאל` / `לא צוחי למיכאל ולא לגבריאל.` / `ולא למטטרון.` Other division: `ולא למטטרון` on the line
+  before. The print has a stop after לגבריאל, and the rhyme run of the row (-רון: לחרון / בצרון / שברון / מטטרון) ends on
+  מטטרון, so I gave it its own short line; the English joins it to "none to Gabriel".
+- **u2** `זמנין דמשכא תקופת תמוז[136] עד התם` / `מיבשת חבצלת השרון,`. Other division: `עד התם` at the start of the next
+  line. The English ends the sentence after "until then", so עד התם stays with the Aramaic clause.
+- **u4** `לא תודה ולא תשובה` / `ההולכת למאכל` / `כאלו יום הכפורים כחנוכה ופורים.` Other division: `ההולכת למאכל` on the line
+  before. The sense of ההולכת is uncertain (the English marks it ⚠4: "it all goes to the food").
+- **u7** `ונכרת את זכר` / `ביה בלילא יחופש בית היין בנרות.` Other division: `ונכרת את זכר ביה בלילא` on one line. The
+  English (⚠9) takes ונכרת את זכר alone and ביה בלילא ("on that same night") with what follows; the phrase is obscure.
+- **u8** `ידבר נחומים אל הכבודה צלעתי` / `לאמר את הגבירה.` Other division: break after `הכבודה`, with `צלעתי לאמר את
+  הגבירה` on the next line. No clear rhyme; the English reads "to the glorious one, his rib, saying to the lady".
+- **u9** `פת הבאה. בכסכין[182]` on one line, against the print's stop. The English reads "bread baked in *kesanin*", so the
+  stop cuts the phrase.
+- **u9** `והאחד העודף יפרר` / `לאכול מהן שבוע והותר` / `כן היום מנהג בני אומתינו`. The print has no stop after והותר; the
+  English ends the sentence there (2 Kgs 4:43 אכול והותר), so I broke there.
+
+---
+
+# Part 06: uncertain line divisions
+
+- **u1**: `כמה מעלות טובות מצאו בני זמננו אחרי האבות` / `כמה יתרונות מחוגנים.` / `חדשו האחרונים.` Other division: `כמה יתרונות מחוגנים. חדשו האחרונים.` on one line. The rhyme (מחוגנים / האחרונים / לפנים) gives three short members; the English makes them one clause.
+- **u1**: `אכזרי המה ולא ירחמו` / `כבדים לתת,` / `אבל לשלול ולגזול מנשרים קלו ומצבי[200]`. Other division: `כבדים לתת, אבל לשלול ולגזול...` on one line. The print's comma joins them; I cut at the contrast.
+- **u2**: `לא נשארו להם מנימוסיו רושם וקנין.` / `בהם עושה כפי המוטל עליו.` The word `בהם` can end the line before (no rhyme there either way); the English reads it as "[none] among them does", so it stays with the next line.
+- **u3**: `ובלעדיהם למוקש בקרבה` / `כחזרא. בגבבא דעמרא.[221]` The print's stop after כחזרא cuts the Aramaic phrase; kept on one line as the Aramaic rule says.
+- **u3**: `בתתי לקרות כי תקראנה מגמתי ועשתונתי.` Kept as one line; `בתתי לקרות` could also stand alone (it echoes the rhyme of the line before less than the line after). The English ("when I set myself to read, when my aims ... befall") is unsure here.
+- **u4**: `מפני שוטים שקלקלו לא יאבד[222] אמונתו.` The footnote call is inside the line, after its word, as printed.
