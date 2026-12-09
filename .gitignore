@@ -1,0 +1,7 @@
+# page images, crops and experiments (large or reproducible)
+data/pages/
+data/work/pilot/*.png
+data/work/pilot/verses_out.txt
+data/work/u*/
+logs/
+__pycache__/

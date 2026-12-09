@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this edition, please cite it as below."
+title: "Kalonymus ben Kalonymus, Even Boḥan: reading edition with English translation"
+type: dataset
+authors:
+  - family-names: Brand
+    given-names: Ezra
+abstract: "A moral satire in rhymed prose on the Jewish society of Provence and Catalonia, written in 1322, with an English translation paragraph by paragraph. Paragraph-aligned Hebrew and English; Hebrew from Kraken OCR checked against the scan."
+license: CC-BY-SA-4.0
+url: "https://openseforim.org/even-bohan/"
+repository-code: "https://github.com/openseforim/even-bohan"
+keywords:
+  - "Judaica"
+  - "Hebrew"
+  - "digital humanities"
+  - "translation"
+  - "digital edition"

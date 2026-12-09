@@ -1,0 +1,86 @@
+"""Settings of the Even Boḥan reader, used by build_site.py and make_scans.py."""
+
+SHORT = "Kalonymus, Even Boḥan"
+TITLE_HE = "אבן בחן"
+TITLE_HTML = "Kalonymus ben Kalonymus, <i>Even Boḥan</i>"
+SUBTITLE = "The Touchstone (1322), with an English translation paragraph by paragraph"
+EDITION = "Lemberg 1865"
+SCAN_NAME = "the archive.org scan"
+NOTES_HEAD = "<i>Avnei Milluim</i>: the source notes of the 1865 edition, by Joseph Kohen-Zedek"
+REST = "The rest of the book (pp. 7–105 of the Lemberg edition) and the editors' front matter"
+
+# Page files are the images of the archive.org item evenboankalonymu01qalo (file pNNN = image NNNN of the item's jp2
+# set). The text begins on file p017 = printed page 1, so printed page = file number - 16.
+PAGES_DIR = "data/pages"
+ITEM = "evenboankalonymu01qalo"
+
+
+def scan_url(stem):
+    """The archive.org book reader counts leaves from 0, as the image files do."""
+    return f"https://archive.org/details/{ITEM}/page/n{int(stem[1:])}/mode/1up"
+
+
+def _pages(a, b):
+    return [f"p{i:03d}" for i in range(a, b + 1)]
+
+
+# number: (title, subtitle, page files). 'p023-1' = the page up to its 1st paragraph break; 'p023+1' = from it.
+PARTS = {
+    1: ("The opening: the author's apology and his quarrel with his heart",
+        "The call to hear; why he dares to rebuke; he turns the rebuke on himself; the lament over his time; "
+        "the soul and the heart, sister and brother",
+        _pages(17, 22) + ["p023-1"]),
+}
+
+ABOUT = """Kalonymus ben Kalonymus ben Meir (born at Arles in 1286, died after 1328), called Maestro Calo, was a
+translator of Arabic science and philosophy into Hebrew and Latin and a writer of satire. He wrote <i>Even Boḥan</i>
+("The Touchstone") in 1322: a moral satire in rhymed prose on the Jewish society of Provence and Catalonia, on its
+scholars, its rich men and himself, which ends in a lament for the sufferings of the Jews in his time. The book is
+known now above all for the passage in which the author wishes that he had been born a woman. No complete English
+translation is known."""
+
+BACKGROUND_BLURB = ""
+
+INDEX_BODY = """<h2>The Hebrew text</h2>
+<ul>
+<li><b>Base text:</b> the edition of Michael Wolf, Lemberg 1865, which reprints the Cremona edition of 1558. Scan:
+<a href="https://archive.org/details/evenboankalonymu01qalo">archive.org, evenboankalonymu01qalo</a> (public domain).</li>
+<li><b>Notes:</b> the Lemberg edition has source notes at the foot of the page, <i>Avnei Milluim</i>, by Joseph
+Kohen-Zedek: the places in the Talmud and the Midrash that the author's phrases come from. They are given here after
+the text, with their numbers as printed.</li>
+<li><b>OCR:</b> Kraken, line by line, then checked against the scan by eye. Spelling and abbreviations are as printed.
+The type confuses ה and ח: where the word is certain it is given in its intended form.</li>
+<li><b>Not used as a source:</b> the critical edition of A. M. Habermann (Tel Aviv 1956) is in copyright.</li>
+</ul>
+
+<h2>Method</h2>
+<ul>
+<li><b>Rows.</b> One row is one paragraph of the print.</li>
+<li><b>English.</b> Close to the Hebrew, in plain prose; the rhyme is not kept. The text is a mosaic of biblical and
+rabbinic phrases: the verses are identified in gray brackets, and a play on a word is explained there too.</li>
+<li><b>Uncertain renderings</b> have the mark ⚠ and a note at the end of the page.</li>
+<li><b>Translator.</b> The translation is by Claude (Anthropic), directed and reviewed by Ezra Brand.</li>
+</ul>
+
+<h2>Translations that exist</h2>
+<ul>
+<li><b>English:</b> excerpts only. "Admonitions to His Heart" in B. Halper, <i>Post-Biblical Hebrew Literature</i>
+(Philadelphia 1921); the prayer to be a woman, in several anthologies.</li>
+<li><b>German:</b> Sulzbach 1705; W. Meisel, <i>Der Prüfstein</i> (Budapest 1878).</li>
+</ul>"""
+
+WORK = {"schema": 1, "slug": "even-bohan", "order": 27, "kind": "translation",
+        "title": "Kalonymus ben Kalonymus, *Even Boḥan*", "short_title": "*Even Boḥan*", "title_he": TITLE_HE,
+        "author": "Kalonymus ben Kalonymus (1286 – after 1328)",
+        "source_lang": "Hebrew",
+        "status_label": "In progress · the opening, pp. 1–7 of 105",
+        "start": "part-01.html", "start_label": "The opening",
+        "summary": "A moral satire in rhymed prose on the Jewish society of Provence and Catalonia, written in 1322, "
+                   "with an English translation paragraph by paragraph.",
+        "base_edition": {"label": "Lemberg 1865 (ed. M. Wolf); archive.org scan",
+                         "scan_url": "https://archive.org/details/evenboankalonymu01qalo",
+                         "scan_rights": {"name": "public domain"}},
+        "method": "Paragraph-aligned Hebrew and English; Hebrew from Kraken OCR checked against the scan.",
+        "cite": "Kalonymus ben Kalonymus, *Even Boḥan*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
+        "url": "https://openseforim.org/even-bohan/", "repo": "https://github.com/openseforim/even-bohan",
+        "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
