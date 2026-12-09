@@ -7,7 +7,7 @@ SUBTITLE = "The Touchstone (1322), with an English translation paragraph by para
 EDITION = "Lemberg 1865"
 SCAN_NAME = "the archive.org scan"
 NOTES_HEAD = "<i>Avnei Milluim</i>: the source notes of the 1865 edition, by Joseph Kohen-Zedek"
-REST = "The lament on the persecutions (pp. 102–104), the end of the text and the author's closing note"
+REST = ""  # the edition is complete in its scope: the rhymed half and the end of the book
 
 # Page files are the images of the archive.org item evenboankalonymu01qalo (file pNNN = image NNNN of the item's jp2
 # set). The text begins on file p017 = printed page 1, so printed page = file number - 16.
@@ -60,6 +60,15 @@ PARTS = {
         "The chief blemishes of the time; the strong man and the man of the sharp tongue; the days to come. "
         "Here the author leaves rhyme for plain prose",
         ["p074+1"] + _pages(75, 77) + ["p078-1"]),
+    10: ("From the end of the book: the lament over the persecutions, the confession and the prayer",
+         "Plain prose, pp. 102–105. The expulsion of seventeen years before (France, 1306); the Shepherds (1320); "
+         "the charge of the year after (1321) and the burning of the Torah; the confession and the closing prayer. "
+         "Pp. 62–102 of the book are not translated here",
+         ["p118+1"] + _pages(119, 121)),
+    11: ("The author's closing note",
+         "Why the book is called a touchstone; the dedication to ten men of Catalonia; the colophon, Tevet 5083 "
+         "(winter 1322–23), and the signature",
+         _pages(122, 123)),
 }
 
 ABOUT = """Kalonymus ben Kalonymus ben Meir (born at Arles in 1286, died after 1328), called Maestro Calo, was a
@@ -90,7 +99,12 @@ ancestors).</li>
 
 <h2>Method</h2>
 <ul>
-<li><b>Rows.</b> One row is one paragraph of the print.</li>
+<li><b>Extent.</b> The rhymed first half of the book (pp. 1–62 of the Lemberg edition, Parts 1–9), and from the
+prose second half only its end: the lament over the persecutions of 1306–1321, the confession and the prayer
+(pp. 102–105, Part 10), and the author's closing note with the date (Part 11). Pp. 62–102 are not translated; the
+<a href="background.html">background page</a> describes them.</li>
+<li><b>Rows.</b> One row is one paragraph of the print. In the rhymed half, <b>Display → Rows: Sentences</b> shows the
+Hebrew line by line, each line ending on its rhyme word, beside the English of that line.</li>
 <li><b>English.</b> Close to the Hebrew, in plain prose; the rhyme is not kept. The text is a mosaic of biblical and
 rabbinic phrases: the verses are identified in gray brackets, and a play on a word is explained there too.</li>
 <li><b>Uncertain renderings</b> have the mark ⚠ and a note at the end of the page.</li>
@@ -108,7 +122,7 @@ WORK = {"schema": 1, "slug": "even-bohan", "order": 27, "kind": "translation",
         "title": "Kalonymus ben Kalonymus, *Even Boḥan*", "short_title": "*Even Boḥan*", "title_he": TITLE_HE,
         "author": "Kalonymus ben Kalonymus (1286 – after 1328)",
         "source_lang": "Hebrew",
-        "status_label": "In progress · the rhymed half (pp. 1–62)",
+        "status_label": "Complete · the rhymed half (pp. 1–62), with the lament and the closing note",
         "start": "part-01.html", "start_label": "The opening",
         "summary": "A moral satire in rhymed prose on the Jewish society of Provence and Catalonia, written in 1322, "
                    "with an English translation paragraph by paragraph.",

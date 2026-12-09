@@ -1,0 +1,30 @@
+# Part 11: oversized pairs. Answer in part-11.refine.txt, one line per job:
+#   J1: E1 > first 4-6 Hebrew words | E2-3 > first 4-6 Hebrew words of the next group | ...
+
+======== J1  (u1, 2 E)
+Hebrew:
+אמר המיסד הנני יסדתי בהכרת העולם ובחינתי אבן בוחן פנת יקרתו יריתי ולכן קראתי שם האגרת הזאת אבן בחן כאלו היא אבן סגולתה וטבעה לבחון בה מומי העולם וחסרונותיו חמסיו ובגידותיו. 
+
+E1: The Founder says: Behold, I have founded, in my recognition and my testing of the world, a tested stone; its precious corner [Isa 28:16] I have laid [Job 38:6].
+E2: And therefore I called the name of this epistle *Even Boḥan* ["the Touchstone"], as if it were a stone whose property and nature is to test by it the blemishes of the world and its defects, its violences and its treacheries.
+
+======== J2  (u1, 2 E)
+Hebrew:
+ואני הנני יוסיף להתנצל כי לא מחכמה עמלתי על זה ולא מהיותי ראוי לכיוצא בזה ולא מפני שלום העולם ושלותו כי זה ימים רבים הפך י"י לישראל לבקר צלמות ליהודים היתה תוגה ויגון חשך אפלה בכל מושבותם ויתהלכו באשר התהלכו לבכי ולמספד ממורד בית חורון למעלה עקרבים שק ואפר יצע לרבים. 
+
+E1: And I, behold, I add [Isa 29:14] to excuse myself: that not out of wisdom did I labour at this, nor because I am fit for such a thing, nor because of the peace of the world and its tranquillity; for many days now the Lord has turned for Israel the morning into the shadow of death [Amos 5:8; the verse has the reverse].
+E2: For the Jews there was [Esth 8:16; the verse has "light"] sorrow and grief, thick darkness [Exod 10:22] in all their dwellings; and wherever they went they went for weeping and lamentation [Isa 22:12], from the descent of Beth-horon [Josh 10:11] to the ascent of Akrabbim [Josh 15:3]; many lay in sackcloth and ashes [Esth 4:3].
+
+======== J3  (u1, 2 E)
+Hebrew:
+גם לא ממעוררים העירוני מבעלי מלאכת השיר כי בעונותינו מרוב הצרות זאת המלאכה כבר אבדה ממגורות וחתחתים כתתו העטים לאתים וקסתות מחתות תרטשנה, מתו בני הצחות והמליצה וישחו כל בנות השיר והנותר פגול הוא לא ירצה לקרבן אשה לבני העולם כי לא ישורו שירים על לב רע. 
+
+E1: Nor did rousers among the masters of the craft of poetry rouse me; for, through our iniquities, from the multitude of troubles, this craft has already perished: the granaries are broken down [Joel 1:17] and terrors [are on the way] [Eccl 12:5] ⚠1; the pens are beaten into ploughshares [Isa 2:4], and the inkhorns [Ezek 9:2], shattered, are dashed to pieces [Isa 13:18; inkhorns (*kesatot*) for bows (*keshatot*)] ⚠2.
+E2: The masters of elegance and rhetoric have died, and all the daughters of song are brought low [Eccl 12:4]; and what remains is an abomination, it will not be accepted [Lev 19:7] as an offering by fire for the people of the world, for one does not sing songs to a heavy heart [Prov 25:20].
+
+======== J4  (u1, 2 E)
+Hebrew:
+אבל אמנה עשיתי זה לשתי סבות הראשונה לכבוד אלהי ישראל לקרב לבי לעבודתו בטרם אמות להעיר את נפשי תמיד שיהיו פי ולבי שוים.
+
+E1: But in truth I did this for two reasons.
+E2: The first, for the honour of the God of Israel: to bring my heart near to His service before I die, to rouse my soul continually that my mouth and my heart be alike [Pesachim 63a].

@@ -1,0 +1,137 @@
+# Part 10: oversized pairs. Answer in part-10.refine.txt, one line per job:
+#   J1: E1 > first 4-6 Hebrew words | E2-3 > first 4-6 Hebrew words of the next group | ...
+
+======== J1  (u1, 13 E)
+Hebrew:
+שית ממני עד ארגיעה ואבליגה מעט ממצוקות חזקות כתרוני לתמורות זמני, מנעורי ועד עתה סבוני יתר על התלאות הטבעיות השווה לכל אישי המין והעתים אשר עברו עלי, אשר לא ראו אבותי ואבות אבותי בהם לרעה, ימים אשר בחרתי בהם מות מחיים, לא בקש ממני אלהי שאל מה אתן לך, אז אמרתי: בשאול תצפינני! מה מתוק מדבש כלות הרוח והנה טוב מות אין כמוה תנה לי, כמה פעמים מפחד נסיון הצרות המתרגשות שמעתי אומרים להרים כסונו גבעות נפלו עלינו, נעויתי משמוע ברעה אשר ימצא את עמי, נבהלתי מראות באבדן מולדתי, ותקצר נפשי בעמל ישראל בעלות עלינו רוח המושל זה שבע עשרה שנה להגלות עמי בראש גולים, על צאן קדשים נטה קו תהו הפכם באפו וביד חזקה יגרשם מארצו לדראון עולם, העביר אותם לערים בערום ובחוסר כל, האוצרים זהב לרב בארמנותיהם שמו בחוצות השוכנים כמלך בגדוד בחצריהם ובטירותם חבקו אשפתות, לתהפוכות הימים בחרות אפם בנו להשמיד ולאבד זקני הדור ושריו לתופשי התורה תבלעמו ארץ, נקטה נפשי בחיי. 
+
+E1: Leave me alone, that I may find rest and take a little comfort [Job 10:20] from the strong distresses that have surrounded me [Ps 22:13] through the changes of my time.
+E2: From my youth until now they have encircled me, beyond the natural troubles that are common to all individuals of the species, and the times that have passed over me, which my fathers and my fathers' fathers did not see [Exod 10:6] for evil: days in which I chose death rather than life [Jer 8:3].
+E3: My God did not ask of me, "Ask what I shall give you" [1 Kgs 3:5]; then I said: "Hide me in Sheol!"
+E4: [Job 14:13]. What is sweeter than honey [Judg 14:18] than the expiring of the spirit?
+E5: Behold, death is good; there is none like it, give it to me [1 Sam 21:10].
+E6: How many times, from fear of the trial of the troubles that come upon us, have I heard men say to the mountains, "Cover us," and to the hills, "Fall on us" [Hos 10:8].
+E7: I was bowed down so that I could not hear, I was dismayed so that I could not see [Isa 21:3] the evil that befalls my people and the destruction of my kindred [Esth 8:6]; and my soul was grieved for the misery of Israel [Judg 10:16], when the spirit of the ruler rose up against us [Eccl 10:4], seventeen years ago now, to exile my people at the head of the exiles [Amos 6:7].
+E8: Over the holy flock he stretched the line of confusion [Isa 34:11]; he overturned them in his anger [Job 9:5], and with a strong hand he drove them out of his land [Exod 6:1] to everlasting abhorrence [Dan 12:2].
+E9: He removed them to the cities [Gen 47:21] in nakedness and in want of all things [Deut 28:48].
+E10: Those who had stored up gold in abundance in their palaces [Amos 3:10] are desolate in the streets ⚠1; those who dwelt like a king among his troops [Job 29:25] in their villages and their encampments [Gen 25:16] embraced dunghills [Lam 4:5].
+E11: In the reversals of the days, when their anger was kindled against us [Ps 124:3] to destroy and to make perish [Esth 3:13] the elders of the generation and its princes
+E12: — as for those who handle the Torah [Jer 2:8], the earth swallowed them [Exod 15:12]
+E13: — my soul is weary of my life [Job 10:1].
+
+======== J2  (u1, 2 E)
+Hebrew:
+חסידי אלהים כורתי בריתי שכבר מתו המסו את לבבי כדונג מפני האש, בהתחדש אחריהם דור חנף ומרע, תרבות אנשים חטאים, ירדוף אויב אחרי עושי משפט וצדקה בארץ, רשע מכתיר את הצדיק לא נותרה בי נשמה.
+
+E1: The pious ones of God, who made my covenant [Ps 50:5], who have already died, have melted my heart [Deut 1:28] like wax before the fire [Ps 68:3], as there arises anew after them a generation of hypocrites and evildoers, a brood of sinful men [Num 32:14].
+E2: The enemy pursues [Ps 7:6] those who do justice and righteousness in the land [Jer 23:5]; the wicked surround the righteous [Hab 1:4]: no breath is left in me [Dan 10:17].
+
+======== J3  (u2, 4 E)
+Hebrew:
+יוסף מכאוב על מכאובי בקום עלינו פעמים צרה ליעקב, זה שנתים הרעב בקרב הארץ, ראשונה בפרוח רשעים עמדו עלינו לכלותינו עם נבל אשר יקרא עליו מלא רועים על זרע קדש ידו גורל באפם הרגו בנו זקן ועולל בחור ובתולה יונק עם איש שיבה, וימת עם רב מישראל. 
+
+E1: Pain was added to my pain [Jer 45:3] when trouble rose up against us a second time [Nah 1:9], a time of trouble for Jacob [Jer 30:7].
+E2: Two years ago now [Gen 45:6]
+E3: — the first: when the wicked sprang up [Ps 92:8], they rose up against us to destroy us [the Passover Haggadah], a base people [Deut 32:6], against whom a multitude of shepherds is called out [Isa 31:4] ⚠2; over the holy seed [Ezra 9:2] they cast lots [Joel 4:3].
+E4: In their anger they slew [Gen 49:6] among us old man and infant, young man and virgin, the suckling with the man of gray hairs [Deut 32:25], and many people of Israel died [Num 21:6].
+
+======== J4  (u2, 7 E)
+Hebrew:
+ביום כרות רועים חילנו, מאת י"י היתה זאת כי עזבנו תורתו, צדיק הוא כי פיהו מרינו, אם הורגנו כל היום בשכן ישראל בארץ ההיא להחריב אנשיה וינצלו יושביה אהבי הבו רצוח וגנוב דמי"ם בדמי"ם נגעו, תחת היותנו גוי צדיק שומר אמונים, ולא אבה י"י לסלוח אלה אבלה הארץ מרעת יושבי בה, חמס בארץ עושק רש גזלת העני ואונאת העשיר בבתיהם. 
+
+E1: On the day when the shepherds cut down ⚠3 we trembled.
+E2: This was from the Lord [Ps 118:23], for we forsook His Torah [Jer 9:12]; He is righteous, for we rebelled against His word [Lam 1:18].
+E3: For we are killed all the day [Ps 44:23] while Israel dwells in that land [Gen 35:22], to destroy its men; and its inhabitants were spared ⚠4, lovers of "Give!"
+E4: [Hos 4:18], of murder and stealing; blood touches blood [Hos 4:2] ⚠5
+E5: — instead of our being a righteous nation that keeps faith [Isa 26:2].
+E6: And the Lord would not pardon [Deut 29:19].
+E7: Because of these the land mourns [Jer 23:10], for the wickedness of those who dwell in it [Ps 107:34]: violence in the land [Jer 51:46], oppression of the poor [Eccl 5:7], the spoil of the poor in their houses [Isa 3:14] and the overreaching of the rich.
+
+======== J5  (u2, 3 E)
+Hebrew:
+חלחלה בכל מתנים כשמענו אז לקוחים למות ומטים להרג להקדיש את קדוש יעקב למען ספר שמו, נחשבו כצאן טבחה ביום הרג רב. לא פחדו ולא זעו בהרג הרג מר לי מר ביום ענן וערפל אל יחד בימי שנה. 
+
+E1: Anguish was in all loins [Nah 2:11] when we heard then of those taken to death and tottering to the slaughter [Prov 24:11], to sanctify the Holy One of Jacob [Isa 29:23], so that His name be declared [Exod 9:16].
+E2: They were counted as sheep for the slaughter [Ps 44:23] on the day of the great slaughter [Isa 30:25]; they did not fear and did not tremble [Esth 5:9] at the killing.
+E3: Bitter, bitter is it for me [Isa 38:17], on a day of cloud and thick darkness [Joel 2:2]; let it not rejoice among the days of the year [Job 3:6]!
+
+======== J6  (u2, 3 E)
+Hebrew:
+ביום ההוא חלק עמי ימיר, יבחר אלהים חדשים לא יכול להתאפק בהוציא אל הורג בניו, נמוגו כי אכלה חרב סביבם ומלאו פני תבל מטועני חרב, יזובו מדוקרים זוב דמם. 
+
+E1: On that day the portion of my people was changed [Mic 2:4]: they chose new gods [Judg 5:8].
+E2: One could not restrain himself [Gen 45:1] when his sons were brought out to the slayer.
+E3: They melted away, for the sword devoured round about them [Jer 46:14], and the face of the world was filled [Isa 27:6] with those pierced by the sword [Isa 14:19]; those stabbed flow away [Lam 4:9] with the flow of their blood.
+
+======== J7  (u3, 8 E)
+Hebrew:
+וזאת שנית הוה על הוה, מצפון תפתח מושל הקשיב עלינו לתומו הולך רכיל עדת בני ישראל ושם לה עלילות דברים, חס ליה לזרעיה דאברהם יעשה דברים כאלה, אויבינו כי רבו קנאנו במלך ואכלו קורציהון דיהודאי ויאמרו לו מצאנו מים רעים והארץ משכלת בפשע יעקב, כל זאת הנה עם בני ישראל נועצו לב יחדיו להמית נפשות אשר לא תמותנה, ואתם בקרב אחינו כל צרוע וכל זב, אלה דברי לשון מדברת גדולות ידע לאשתעויי לישנא בישא כהמן, ויהי כדברם אליו יום יום והקול נשמע הולך וחזק מאד, ויאמן העם דברי מלך שלטון יצא מפיו לבקש האמת למראה עיניו ישפוט למשמע אזניו יוכיח כי אין יכולת במלכי בשר ודם ביותר מזה גויי הארץ חיים בלעונו לשנאת חנם והמלך וכסאו נקי. 
+
+E1: And this is the second, calamity upon calamity [Ezek 7:26]: from the north it broke forth [Jer 1:14].
+E2: A ruler gave ear [Prov 29:12] against us to a talebearer [Lev 19:16] going in his simplicity ⚠6 against the congregation of the children of Israel, and he laid wanton charges against her [Deut 22:14].
+E3: Far be it from the seed of Abraham [a talmudic phrase] to do such things!
+E4: Our enemies, for they are many [Ps 25:19], were jealous of us [Ps 106:16] before the king, and accused the Jews [Dan 3:8, Aramaic], and said to him: "We have found the water bad and the land miscarrying [2 Kgs 2:19] through the transgression of Jacob [Mic 1:5].
+E5: All this — behold, the people of the children of Israel have taken counsel together with one heart [Ps 83:6] to slay souls that should not die [Ezek 13:19], and you [have placed] among our brothers every leper and everyone with a discharge [Num 5:2]" ⚠7.
+E6: These are the words of a tongue that speaks great things [Ps 12:4], that knows how to tell slander like Haman [Megillah 13b].
+E7: And as they spoke to him day by day [Esth 3:4], and the report was heard [Gen 45:16], growing louder and louder [Exod 19:19], the people believed [Exod 4:31] the words of a king, an authority [Eccl 8:4], that went out of his mouth to seek the truth: he judges by the sight of his eyes, he decides by the hearing of his ears [Isa 11:3; the verse says "not by the sight ... not by the hearing"], for the kings of flesh and blood have no power beyond this.
+E8: The nations of the earth swallowed us alive [Ps 124:3] in groundless hatred, and the king and his throne are guiltless [2 Sam 14:9].
+
+======== J8  (u3, 2 E)
+Hebrew:
+האלהים מצא את עון ישראל לשפוך בהם כאש חמתו בערה בם אש י"י קדושי עליון בלבת אש איש וביתו באו כחתן יוצא מחופתו יצאו מבית הסורים לקדש אביהם שבשמים. 
+
+E1: God has found out the iniquity [Gen 44:16] of Israel, to pour out on them His wrath like fire [Lam 2:4].
+E2: The fire of the Lord burned among them [Num 11:3], the saints of the Most High [Dan 7:18], in a flame of fire [Exod 3:2]; each man came with his household [Exod 1:1]; like a bridegroom coming out of his chamber [Ps 19:6] they came out of the prison house [Eccl 4:14] to sanctify their Father in heaven.
+
+======== J9  (u3, 2 E)
+Hebrew:
+ראה י"י והביטה הצרות האלה להם נמכרו אני ועמי, פקח עיניך וראה את שוממותי אלה הטבעיים והמקריים מעת עושתי בסתר רוקמתי בתחתיות לא שקטתי ולא נחתי. 
+
+E1: See, O Lord, and behold [Lam 1:11] these troubles; to them we were sold, I and my people [Esth 7:4].
+E2: Open Your eyes and see [Dan 9:18] these desolations of mine, the natural and the accidental, from the time I was made in secret, woven in the depths [Ps 139:15]: I have had no quiet and no rest [Job 3:26].
+
+======== J10  (u5, 4 E)
+Hebrew:
+לא יועיל התנצלות לכסות קלון ולא אוכל להסיר אשמתי ממני גדלו תלאותי עד לשמים ומעל שמים חסדך, וחמלתך היא סמכתני, על כן ידעתי כי חטאתי חטאים גדולים ברחמיך הרבים אתה תכפרם אנא שא נא לעונות ולפשעים ולחטאים שעויתי ושפשעתי כגודל חסדך. 
+
+E1: Excuse will not avail to cover shame, and I cannot remove my guilt from me.
+E2: My troubles have grown up to the heavens [Ezra 9:6], and above the heavens is Your kindness [Ps 108:5], and Your compassion, it upheld me [Isa 63:5; "Your compassion" (*ḥemlatkha*) for "My wrath" (*ḥamati*)].
+E3: Therefore I know that I have sinned great sins; in Your abundant mercies [Dan 9:18] You will atone for them.
+E4: I beseech You, forgive, I pray, the iniquities and the transgressions and the sins that I have committed and transgressed [Yoma 3:8], according to the greatness of Your kindness [Num 14:19].
+
+======== J11  (u5, 2 E)
+Hebrew:
+ואיך אומר לפניך מוחל וסולח כי חסיד אני לא עון לי או כי אצדיק אני ולא חטאתי אבל חטאתי חטאה גדולה וישר העוותי. 
+
+E1: And how shall I say before You, who pardon and forgive, that I am pious and have no iniquity, or that I justify myself and have not sinned [Jer 2:35]?
+E2: But I have sinned a great sin [Exod 32:31] and perverted what was right [Job 33:27].
+
+======== J12  (u5, 3 E)
+Hebrew:
+נתתי כתף סוררת. סבותי אני ליאש את לבי מעבוד אלהי, עברתי ממצותי. ושכחתי. פציתי פי לחרף מערכות אלהים חי. 
+
+E1: I turned a stubborn shoulder [Zech 7:11].
+E2: I turned about to make my heart despair [Eccl 2:20] of serving my God; I transgressed my commandments and forgot [Deut 26:13; the verse says "I have not transgressed ... nor forgotten"].
+E3: I opened my mouth [Judg 11:35] to defy the armies of the living God [1 Sam 17:26].
+
+======== J13  (u6, 4 E)
+Hebrew:
+כי יפגעו בך אנשים מרי נפש כמוני אני עבדך תבין לבם תקשיב אזנך לשועתם תשמע וסלחת, אלהים נקני מכל עון ואשמה ואל תתן את פי לחטיא את בשרי, ומה שחטאתי תשלך במצולות ים ולא יעמדו עליו דייגים. 
+
+E1: When men bitter of soul like me entreat You [Judg 18:25]
+E2: — I am Your servant
+E3: — direct their heart, let Your ear attend [Ps 10:17] to their cry; hear and forgive [1 Kgs 8:30].
+E4: O God, clear me [Ps 19:13] of all iniquity and guilt, and do not let my mouth cause my flesh to sin [Eccl 5:5]; and what I have sinned, cast into the depths of the sea [Mic 7:19], and let no fishermen stand over it ⚠12.
+
+======== J14  (u6, 8 E)
+Hebrew:
+זכר טוב כחותם על זרועך העיר הקדש וההיכל לפני תבנה בנין עדי עד ובזרועי אקבץ אבנים לבצר החומה ובחיקי אשא נפוצות יהודה וישראל, אסוף תאסוף יעקב כלו אל מעון קדשך נוה צדק הר הקדש, בעוד נשמתי בי אראה בירושלם מלך בתוכה מגזע ישי כנפי בכנף מעילו נוגעות כנף על כנף, עיני יחזו לציון גואל קרוב ממני תשפך רוחך על בשר אדם מבני ישראל המה, ונחה עלי רוח השם ואתנבא בתוכם, כי רבות בשנים יקרו דבריך אין חזון נפרץ. 
+
+E1: Remember for good, as a seal upon Your arm [Song 8:6], the holy city and the Temple; build it before me as an everlasting building [Ketubot 8a, the wedding blessings]; and with my arm I shall gather [Isa 40:11] stones to fortify the wall [Isa 22:10], and in my bosom I shall carry [Isa 40:11] the dispersed of Judah [Isa 11:12] and Israel.
+E2: Surely gather Jacob, all of him [Mic 2:12], to Your holy habitation [Deut 26:15], abode of righteousness, holy mountain [Jer 31:23].
+E3: While my breath is yet in me [Job 27:3] may I see in Jerusalem a king in her midst from the stock of Jesse [Isa 11:1], the wings of my [garment] on the skirt of his robe [1 Sam 15:27], wing touching wing.
+E4: My eyes will behold Zion [Mic 4:11]; a redeemer [Isa 59:20] is near me.
+E5: Pour out Your spirit upon [Joel 3:1] the flesh of men
+E6: — they are of the children of Israel
+E7: — and the spirit of the Lord will rest upon me [Isa 11:2], and I shall prophesy among them.
+E8: For many years Your words have been rare; there is no frequent vision [1 Sam 3:1].

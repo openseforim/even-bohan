@@ -7,8 +7,9 @@ need: who the author was, how the book is built, the events behind it, and how t
 
 *Written 09-Dec-2026 with Claude (Anthropic). The facts of the author's life follow the reference works listed at the
 end, which do not always agree; where they differ, this note says so. The description of the book follows the Hebrew
-text of the Lemberg edition of 1865, of which only the first seven pages are proofread and translated on this site so
-far: for the rest it rests on a reading of the uncorrected text, and details may change as the translation goes on.
+text of the Lemberg edition of 1865. This site gives the rhymed first half (pp. 1–62) and the end of the book (the
+lament over the persecutions, the closing prayer and the author's closing note, pp. 102–107), proofread and
+translated. For the prose pages between them (pp. 62–102) this note rests on a reading of the uncorrected text.
 Corrections are welcome on [GitHub](https://github.com/openseforim/even-bohan/issues).*
 
 ---
@@ -42,7 +43,7 @@ nature is "to test the blemishes of the world and its defects". In the Lemberg e
 has no chapters and no headings, but it has a clear order, and it falls into two halves of different style.
 
 **The first half is rhymed prose** (pp. 1–62 of the edition). The author asks why he, of all men, should rebuke others,
-and turns the rebuke on himself (the part translated on this site so far). He then addresses his own heart: death is
+and turns the rebuke on himself. He then addresses his own heart: death is
 certain, and the heart has led him after food, clothes, women, money and honour. Next comes the passage for which the
 book is now best known. He regrets that he was born male, lists the burdens of a Jewish man (613 commandments, the
 whole Talmud and its commentaries, and the sciences besides), describes the easier life he would have as a woman, and
