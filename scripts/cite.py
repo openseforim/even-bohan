@@ -33,6 +33,14 @@ BIBLE = {
     "Esther": "Esther", "Daniel": "Daniel", "Ezra": "Ezra", "Nehemiah": "Nehemiah",
     "1 Chronicles": "I Chronicles", "I Chronicles": "I Chronicles", "2 Chronicles": "II Chronicles",
     "II Chronicles": "II Chronicles",
+    # short forms, as in the translator's [brackets]: also linked where they stand outside a bracket (the notes)
+    "Gen": "Genesis", "Exod": "Exodus", "Lev": "Leviticus", "Num": "Numbers", "Deut": "Deuteronomy",
+    "Josh": "Joshua", "Judg": "Judges", "1 Sam": "I Samuel", "2 Sam": "II Samuel", "1 Kgs": "I Kings",
+    "2 Kgs": "II Kings", "Isa": "Isaiah", "Jer": "Jeremiah", "Ezek": "Ezekiel", "Hos": "Hosea", "Obad": "Obadiah",
+    "Mic": "Micah", "Nah": "Nahum", "Hab": "Habakkuk", "Zeph": "Zephaniah", "Hag": "Haggai", "Zech": "Zechariah",
+    "Mal": "Malachi", "Ps": "Psalms", "Prov": "Proverbs", "Song": "Song of Songs", "Lam": "Lamentations",
+    "Eccl": "Ecclesiastes", "Esth": "Esther", "Dan": "Daniel", "Neh": "Nehemiah", "1 Chr": "I Chronicles",
+    "2 Chr": "II Chronicles",
 }
 TRACT = {
     "Berakhot": "Berakhot", "Pe'ah": "Peah", "Peah": "Peah", "Demai": "Demai", "Kilayim": "Kilayim",
