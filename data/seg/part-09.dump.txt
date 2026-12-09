@@ -1,0 +1,574 @@
+# Part 9: The end of the rhymed half
+# Write the alignment to part-09.align.txt (see scripts/seg_align.py)
+
+======== u1  (18 H, 48 E)
+H1: אלה ראשי מומי הזמן הזה החסר.
+H2: כל היום יחרוש לזרוע שוא ועולתה קוצר
+H3: דרכו ישרה בעיניו ומלכיה ישפר.
+H4: נגעים הללו על ראשו ועל זקנו
+H5: לא יבוש ולא יחפר.
+H6: זולתי חסרונות אחרים פרטיים אתם אין מספר.⟦355⟧
+H7: כי מהם שיתפאר באוהביו ומיודעיו
+H8: מליציו ורעיו
+H9: נגידיו ושועיו
+H10: נשוא חן אני בעיני הנוצרים
+H11: מדרגתי נחשבת בבתי החצרים.
+H12: יכול אני להנקם ממוני ומוגי.
+H13: יד ושם יש לי בחצר המלך
+H14: עם אבלט ומבגאי.⟦356⟧
+H15: ושעשגז והגי.
+H16: ובבית אדוננו ההגמון
+H17: יעשו לי הדור גדולי הבית עקב וטלמון
+H18: ושלמה ושלמון.
+
+E1: These are the chief blemishes
+E2: of this deficient time.
+E3: All day he ploughs
+E4: to sow [Isa 28:24]
+E5: vanity, and reaps its iniquity [Hos 10:13];
+E6: his way is right
+E7: in his own eyes [Prov 12:15],
+E8: and his counsel is pleasing
+E9: to him [Dan 4:24; Aramaic, "let my counsel be pleasing to you"] ⚠1.
+E10: These plagues
+E11: on his head
+E12: and on his beard [Lev 13:29]:
+E13: he is not ashamed
+E14: and does not blush [Job 6:20].
+E15: Besides other,
+E16: particular defects
+E17: with them,
+E18: without number{355}.
+E19: For among them is one
+E20: who boasts
+E21: of his lovers
+E22: and his acquaintances,
+E23: his spokesmen
+E24: and his friends,
+E25: his nobles
+E26: and his princes:
+E27: "I find favour
+E28: in the eyes [Esth 2:15]
+E29: of the Christians (*ha-notzrim*);
+E30: my rank is esteemed
+E31: in the houses
+E32: of the courts.
+E33: I can avenge myself
+E34: on my oppressors [Isa 49:26]
+E35: and my tormentors [Isa 51:23].
+E36: I have a hand
+E37: and a name [Isa 56:5]
+E38: in the king's court,
+E39: with Avlet
+E40: and Mabgai{356},
+E41: Shaashgaz [Esth 2:14]
+E42: and Hegai [Esth 2:3].
+E43: And in the house
+E44: of our lord the bishop the great ones
+E45: of the house,
+E46: Akkub and Talmon [Neh 11:19],
+E47: Salmah and Salmon [Ruth 4:20; Ruth 4:21; names used for their sound],
+E48: show me honour ⚠2."
+
+======== u2  (21 H, 62 E)
+H1: ויש שיתהלל בגבורתו.
+H2: אמיץ לבו בגבורים
+H3: לא יתיצב איש לקראתו.
+H4: שבח ותהלה יתן לאלהא דברייה.
+H5: כי עשאו בן חיל ולבו כלב האריה.
+H6: ויש שיתפאר ביופי תמונתו.
+H7: אין כמוהו בעיניו באנשי מדינתו.
+H8: מדעתו כל רואיו יתמהו.
+H9: וצבי עדיו לגאון שמו
+H10: יאמר שאין כמהו
+H11: יפה המראה ומצבו לפני מלכים יתיצב.
+H12: ישמח לאורך צלו.
+H13: ויסתכל בבבואה שלו.⟦357⟧
+H14: מסלסל בשערו⟦358⟧
+H15: וממשמש בעקבוי⟦359⟧
+H16: ואם גבהה קומתו למעלה מעשרים
+H17: לא תפסל כסכה וכמבוי⟦360⟧
+H18: ומסכלות האיש הזה ודפיו
+H19: יחשוב שכל שלמות לא ידמה אליו ביופיו.
+H20: בעיניו לא יחסר כל כאלו הוא שלם.
+H21: משום דאשתייר משפירי דירושלם.⟦361⟧
+
+E1: And there is one
+E2: who glories
+E3: in his might.
+E4: He is stout
+E5: of heart
+E6: among the mighty [Amos 2:16];
+E7: no man will stand up [Deut 7:24]
+E8: to meet him.
+E9: He gives praise
+E10: and glory
+E11: to the God
+E12: who created him (*le-elaha di-varyeh*),
+E13: for He made him a valiant man,
+E14: and his heart
+E15: like the heart
+E16: of a lion [2 Sam 17:10].
+E17: And there is one
+E18: who boasts
+E19: of the beauty
+E20: of his form.
+E21: There is none
+E22: like him,
+E23: in his own eyes,
+E24: among the men
+E25: of his province;
+E26: in his opinion all
+E27: who see him are astonished.
+E28: And the beauty
+E29: of his ornament he has set
+E30: for pride [Ezek 7:20];
+E31: he says
+E32: that there is none
+E33: as handsome
+E34: of appearance [Gen 39:6]
+E35: as he,
+E36: and that his post is
+E37: to stand
+E38: before kings [Prov 22:29].
+E39: He rejoices
+E40: at the length
+E41: of his shadow,
+E42: and gazes
+E43: at his reflection{357},
+E44: curls his hair{358}
+E45: and fingers his heels{359}.
+E46: And if his stature is higher
+E47: than twenty [cubits],
+E48: he is not invalid,
+E49: like a sukkah
+E50: or an alley{360} [their beam or roof is invalid above twenty cubits].
+E51: And from the folly
+E52: of this man
+E53: and his flaws [Ps 50:20]
+E54: he thinks
+E55: that no perfection compares
+E56: with him
+E57: in his beauty.
+E58: In his eyes he lacks nothing [Deut 8:9],
+E59: as if he were perfect,
+E60: because he is left
+E61: over from the beautiful men
+E62: of Jerusalem{361}.
+
+======== u3  (48 H, 116 E)
+H1: ויש שישתבח בחתוך לשונו
+H2: ומריצת ניבו והגיונו.
+H3: לפניו כל מליץ ירוטש.
+H4: ולשונו כתער מלוטש.
+H5: כשהוא מדבר
+H6: נובע אמרי צחות כמעיין המתגבר.
+H7: כשהוא דורש במלין דחכמתא או במדרשים.
+H8: יתקבצו לשמעו אנשים ונשים.
+H9: ובשעה שפותח נעשו הכל כחרשים.⟦362⟧
+H10: כאלה וכאלה ירבו החסרונות;
+H11: בעיני כל משכיל מגרעות המה לא יתרונות.
+H12: בפאות הגלות הזה הרחוק והקרוב.
+H13: לא יספרו מרוב.
+H14: לכן אמרתי פרטיהם לא יכלו והזמן יכלה.
+H15: הריני מכלה מדברותי מקצה ועולה
+H16: ואם כל היום חצי צדם אורה
+H17: לרדוף כאשר ירדוף הקורא
+H18: אחרי מומי הסכלים.
+H19: חצי כלים והם אינם כלים⟦363⟧
+H20: אין די במליצים לות דמחוו.
+H21: אם יאמר החכם לכלול בתכלית הקצור
+H22: ארבע מאה פרקי הוו.⟦364⟧
+H23: הנני חותם מעין פתיחתי.
+H24: לקלקול הדור לא נסתרה אנחתי
+H25: לתמורת הימים כל היום היא שיחתי
+H26: בזכרי דור נעורי
+H27: אנשי אמנה על זהב ועל כסף
+H28: על שה על שלמה.
+H29: השם מסכים על ידיהם
+H30: אי בעו ברו עלמא⟦365⟧
+H31: קדושים היו לגוי
+H32: אשרי תמימי דרך
+H33: יחם לבבו לקנות כבוד ועוז
+H34: ועתה נתקרר
+H35: אשתפוך חמימיא⟦366⟧
+H36: מיום למחרתו הולך אל האבוד
+H37: אזיל ושפיל⟦367⟧
+H38: כגדר הדחויה נופל מאליו
+H39: כדוויא דמנפשיה נפיל⟦368⟧
+H40: אותותיו אותות מות נכרו מבין ריסי עיניו⟦369⟧
+H41: הולך למות כנפל שלא גמרו סימניו.
+H42: כמה רע הדור ההוא
+H43: ויתר ממנו העתיד לבא
+H44: אין אלהים כל מזימותיו
+H45: לא ינהו אל י"י ואל טובו
+H46: ירעו מאבות
+H47: על כן רצון מי"י לא נפיק,
+H48: מכלבא בישא גוריא טבא לא נפיק⟦370⟧
+
+E1: And there is one
+E2: who praises himself
+E3: for the sharpness
+E4: of his tongue
+E5: and the fluency ⚠3
+E6: of his speech
+E7: and his utterance.
+E8: Before him every orator is dashed
+E9: to pieces [Hos 10:14],
+E10: and his tongue is
+E11: like a sharpened razor [Ps 52:4].
+E12: When he speaks,
+E13: elegant sayings pour forth
+E14: like a welling spring [Avot 2:8].
+E15: When he expounds
+E16: in words
+E17: of wisdom (*be-millin de-ḥokhmeta*)
+E18: or in midrashim,
+E19: men and women gather
+E20: to hear him;
+E21: and at the moment he opens,
+E22: all become
+E23: as if deaf{362}.
+E24: Such and such defects multiply ⚠4;
+E25: in the eyes
+E26: of every wise man they are deficiencies,
+E27: not advantages.
+E28: In the corners
+E29: of this exile,
+E30: far and near,
+E31: they cannot be counted
+E32: for multitude [1 Kgs 3:8].
+E33: Therefore I said:
+E34: their particulars will not come
+E35: to an end,
+E36: but time will end.
+E37: So I am finishing my words
+E38: from here
+E39: on ⚠5.
+E40: And even
+E41: if all day I shoot my arrows
+E42: at their side [1 Sam 20:20],
+E43: to pursue,
+E44: as one pursues a partridge [1 Sam 26:20],
+E45: after the blemishes
+E46: of the fools,
+E47: my arrows are spent,
+E48: but they are not spent{363}.
+E49: There is not enough
+E50: in the orators ... ⚠6,
+E51: even if the wise man should say he will include them
+E52: with the utmost brevity:
+E53: there were four hundred chapters{364}.
+E54: Here I close
+E55: in the manner
+E56: of my opening [as a blessing closes in the manner of its opening].
+E57: For the ruin
+E58: of the generation my sighing is not hidden [Ps 38:10];
+E59: the change
+E60: of the times is my talk all day [Ps 119:97],
+E61: when I remember the generation
+E62: of my youth,
+E63: men of trust
+E64: in the matter
+E65: of gold
+E66: and silver,
+E67: of sheep
+E68: and of garment [Exod 22:8; that is, honest in every matter of property].
+E69: God assented through them;
+E70: if they had wished,
+E71: they could have created a world{365}.
+E72: They were holy
+E73: to the nation;
+E74: happy were the perfect
+E75: of way [Ps 119:1];
+E76: their heart grew hot [Deut 19:6]
+E77: to acquire honour
+E78: and strength.
+E79: And now it has grown cold;
+E80: the hot water has been spilled{366}.
+E81: From one day
+E82: to the next it goes
+E83: to ruin;
+E84: it goes lower
+E85: and lower{367},
+E86: like a tottering fence [Ps 62:4]
+E87: that falls
+E88: of itself,
+E89: like a shaky wall
+E90: that falls
+E91: by itself{368}.
+E92: Its signs are signs
+E93: of death,
+E94: recognised from
+E95: between the lashes
+E96: of its eyes{369}.
+E97: It goes
+E98: to death
+E99: like a stillborn
+E100: whose signs are not complete [a talmudic phrase].
+E101: How evil is
+E102: that generation,
+E103: and worse
+E104: than it the one
+E105: that is
+E106: to come!
+E107: "There is no God" is all its scheming [Ps 10:4];
+E108: they do not stream ⚠7
+E109: to the Lord
+E110: and to His goodness [Hos 3:5; Jer 31:12];
+E111: they do worse
+E112: than the fathers [Jer 7:26].
+E113: Therefore no favour
+E114: from the Lord [Prov 8:35]
+E115: comes forth:
+E116: from a bad dog no good pup comes forth{370}.
+
+======== u4  (72 H, 175 E)
+H1: בימים ההם יראו עינים
+H2: דאבון נפשות ולבבות:
+H3: תפוצנה הצאן מאין רועה
+H4: כשועלים בחרבות.
+H5: איש כלבבו לבשת יגזר.
+H6: וכשל עזור ונפל עוזר
+H7: מאן דחמי חמי.⟦371⟧
+H8: ימים באים לא אחי ולא מרחמי.⟦372⟧
+H9: קרובה המהומה לבא
+H10: והחרפה להגלות.
+H11: המשאת החלה לעלות.
+H12: על אלה אני בוכיה.
+H13: ונפשי כיוני הגאיות שואגת והומיה
+H14: אמרתי מי יתנני במדבר
+H15: במלונה קטנה עצור וכלוא.
+H16: טוב בדד לי שבת אלמנות חיות
+H17: טב למיתב ארמלו.⟦373⟧
+H18: דבר אין לי עם אדם
+H19: כל שארית חיתי עד תומה.
+H20: יחידי אוכל פתי לבדי
+H21: טבלא דחד פומא⟦374⟧
+H22: כי ידעתי הזמן הרע הזה.
+H23: עצב נבזה.
+H24: מחליים אלי לא יתרפא ואין לו מפלט.
+H25: תוחלתו נכזבה כמצורע מוחלט.
+H26: כי נשתרשה בכל קצותיו כל המחלה
+H27: הלואי דלא לוסיף עלה.
+H28: היום כל נראהו הולך לאחר ולא לפנים,
+H29: הולך ומפסיד מדי השתדלותו מאבות לבנים.
+H30: כללו של דבר
+H31: כאשר הסתכלתי במעשיו הנכבדים.
+H32: וחזרתי על כל הצדדים.
+H33: לא מצאתי לו רק דרך אחת
+H34: להציל לו מרעתו.
+H35: בה לבדה יתרפא לשעתו.
+H36: יסור החלי מעקרו ויחדל חדול.
+H37: אם יעמוד מיכאל השר הגדול.
+H38: ומשיח צדקנו יקבץ נפוצינו מבין לאומים.
+H39: ויעמוד הכהן לאורים ולתומים.
+H40: ושב מטה ישענו מציץ ופורח.
+H41: ורב שלום עד בלי ירח.
+H42: באלה באמת מעוותינו יתקון
+H43: וסדר ענינו כירח יכון
+H44: עם המלוכה והחירות.
+H45: יתחדשו ימינו כקדם בלי קנאה ותחרות
+H46: ובנבואה יתחזקו שרשי המצות והחקות
+H47: ויסתלקו כל הספקות.
+H48: ולא תקח עוד התורה בשנה.
+H49: והוכן בחסד כסאה תחזור ליושנה.
+H50: אם כן עלינו לשאת רנה ותפלה.
+H51: שתבנה ותכונן ממשלתנו כבתחלה.
+H52: תשוב העבודה למקומה
+H53: ונבנתה העיר על תלה
+H54: ותחזור נבואה לאכסניא שלה⟦375⟧
+H55: והיינו לי"י אלהינו לשם ולתהלה.
+H56: אנא י"י שומר הברית
+H57: בך בטחו אבותינו
+H58: שא נס לקבץ גליותינו
+H59: ברחוק להם תשא נס.
+H60: ונדחי ישראל תכנס.
+H61: כל עמת חורשים על גבו יחרושו.
+H62: אליו גוי ידרושו.
+H63: עוד בשיבה ינובון.
+H64: ופדויי י"י ישובון.
+H65: יזכנו השם ותראינה עיני.
+H66: ומאחרי תשמענה אזני.
+H67: ישראל יהיה ברכה
+H68: רואיהם יכירום כי הם זרע ברך י"י.
+H69: גוים יבאו מאפסי ארץ
+H70: לקרא כלם בשם י"י המקודש והמיוחד.
+H71: והיה י"י למלך על כל הארץ
+H72: ביום ההוא והיה י"י אחד ושמו אחד.
+
+E1: In those days eyes will see a languishing
+E2: of souls [Deut 28:65]
+E3: and of hearts.
+E4: The sheep will be scattered
+E5: for lack
+E6: of a shepherd [Ezek 34:5],
+E7: like foxes
+E8: among ruins [Ezek 13:4].
+E9: Each man,
+E10: as his heart desires,
+E11: decrees for shame ⚠8.
+E12: And the helper will stumble
+E13: and the one helped will fall [Isa 31:3];
+E14: whoever sees,
+E15: sees{371}. Days are coming
+E16: with neither brothers
+E17: nor merciful ones{372}.
+E18: The tumult is near
+E19: to come [Ezek 7:7]
+E20: and the disgrace
+E21: to be revealed;
+E22: the signal smoke has begun
+E23: to rise [Judg 20:40].
+E24: For these things I weep [Lam 1:16],
+E25: and my soul,
+E26: like the doves
+E27: of the valleys [Ezek 7:16],
+E28: roars and moans.
+E29: I said:
+E30: O that I were
+E31: in the wilderness [Jer 9:1],
+E32: in a small lodge [Isa 1:8],
+E33: shut up
+E34: and confined!
+E35: It is good
+E36: for me
+E37: to sit alone
+E38: in living widowhood [2 Sam 20:3];
+E39: it is better
+E40: to dwell
+E41: in widowhood{373}.
+E42: I have no dealings
+E43: with any man [Judg 18:7],
+E44: all the rest
+E45: of my life
+E46: to its end.
+E47: Alone I eat my morsel
+E48: by myself [Job 31:17],
+E49: a drum
+E50: with one mouth{374},
+E51: for I know this evil time:
+E52: a despised,
+E53: broken vessel [Jer 22:28].
+E54: From sicknesses ⚠9
+E55: that come
+E56: to me it will not be healed,
+E57: and it has no escape.
+E58: Its hope is disappointed [Job 41:1],
+E59: like a confirmed leper [Megillah 1:7].
+E60: For every disease has taken root
+E61: in all its ends;
+E62: would that it add no more
+E63: to it [Shevuot 48b].
+E64: Today all
+E65: that we see
+E66: of it goes backward
+E67: and not forward [Jer 7:24];
+E68: it goes
+E69: on losing,
+E70: as much
+E71: as it strives,
+E72: from fathers
+E73: to sons.
+E74: The sum
+E75: of the matter:
+E76: when I looked
+E77: at its honoured deeds
+E78: and went round all the sides,
+E79: I found only one way
+E80: to deliver it
+E81: from its evil [Jonah 4:6];
+E82: by that alone will it be healed
+E83: at once,
+E84: the sickness will depart
+E85: from its root
+E86: and cease altogether:
+E87: if Michael the great prince stands up [Dan 12:1],
+E88: and our righteous Messiah gathers our scattered ones
+E89: from among the nations,
+E90: and a priest stands up
+E91: for Urim
+E92: and Thummim [Ezra 2:63],
+E93: and the staff
+E94: of our salvation again buds
+E95: and blossoms [Num 17:23],
+E96: and abundance
+E97: of peace,
+E98: till the moon is no more [Ps 72:7].
+E99: By these,
+E100: in truth,
+E101: our crookedness will be set straight [Eccl 1:15],
+E102: and the order
+E103: of our affairs will be established
+E104: like the moon [Ps 89:38],
+E105: with the kingship
+E106: and the freedom.
+E107: Our days will be renewed
+E108: as of old [Lam 5:21],
+E109: without envy
+E110: and rivalry.
+E111: And by prophecy the roots
+E112: of the commandments
+E113: and the statutes will be strengthened,
+E114: and all the doubts will be removed.
+E115: And the Torah will no longer be taken
+E116: in sleep ⚠10;
+E117: and, her throne established
+E118: in mercy [Isa 16:5],
+E119: she will return
+E120: to her former state.
+E121: If so,
+E122: it is
+E123: for us
+E124: to lift up cry
+E125: and prayer [Jer 7:16]
+E126: that our dominion be built
+E127: and established
+E128: as at the beginning [Isa 1:26],
+E129: that the service return
+E130: to its place,
+E131: and the city be rebuilt
+E132: on its mound [Jer 30:18],
+E133: and prophecy return
+E134: to its lodging{375}.
+E135: And we shall be
+E136: to the Lord our God
+E137: for a name
+E138: and for praise [Zeph 3:20].
+E139: Please, Lord,
+E140: keeper of the covenant [Neh 1:5],
+E141: in You our fathers trusted [Ps 22:5]:
+E142: lift up a banner
+E143: to gather our exiles [the Amidah];
+E144: to those far off lift up a banner [Isa 5:26],
+E145: and gather
+E146: in the outcasts
+E147: of Israel [Ps 147:2].
+E148: All ⚠11 the ploughers
+E149: who plough
+E150: on his back [Ps 129:3],
+E151: to him the nations will seek [Isa 11:10].
+E152: They will still bring forth fruit
+E153: in old age [Ps 92:15],
+E154: and the ransomed
+E155: of the Lord will return [Isa 35:10].
+E156: May God grant us
+E157: that our eyes see,
+E158: and our ears hear
+E159: from behind us [Isa 30:21].
+E160: Israel will be a blessing [Isa 19:24];
+E161: all who see them will recognise
+E162: that they are the seed the Lord has blessed [Isa 61:9].
+E163: Nations will come
+E164: from the ends
+E165: of the earth [Jer 16:19]
+E166: to call,
+E167: all of them,
+E168: on the name
+E169: of the Lord [Zeph 3:9],
+E170: the hallowed
+E171: and the One.
+E172: And the Lord will be king
+E173: over all the earth;
+E174: on that day the Lord will be one
+E175: and His name one [Zech 14:9].

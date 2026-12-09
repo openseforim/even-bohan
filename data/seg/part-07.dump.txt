@@ -1,0 +1,1747 @@
+# Part 7: The men who boast (2)
+# Write the alignment to part-07.align.txt (see scripts/seg_align.py)
+
+======== u1  (127 H, 323 E)
+H1: ויש שיתפאר שהשגתו גדולה ועצומה
+H2: לבו ראה הרבה חכמה
+H3: בה יאיר כאור נוגה
+H4: ופניו כפני חמה.
+H5: כי השיגה ידו מספרי העיון לקטף מלילות.
+H6: כנקף זית בעוללות.
+H7: יחשב שיבנה עליהם עיר ומגדלות.
+H8: וקבע תחומין ויצב גבולות
+H9: בהביטו בדילוג לעתות הפנאי
+H10: שטה אחת הנה ואחת הנה.
+H11: יזיח דעתו עליו
+H12: יתן כל בשר תחתנה.
+H13: יתפלא בעצמו וישתאה.
+H14: לאמר כמה בזמן קרוב חכמתי אני
+H15: נעשיתי חכימא דיהודאי⟦234⟧
+H16: בפישתא ופלגא⟦235⟧
+H17: יחליט בלבבו כל רז לא אנס ליה
+H18: וכל תעלומה
+H19: יש לו עסק בנסתרות⟦236⟧
+H20: בכל פרשה סתומה.
+H21: יודע פשר דבר
+H22: אי בעי מיניה כל חללי עלמא⟦237⟧
+H23: כמעט כללים מחכמת המספר
+H24: בלי ידיעת שרשיהם ופרים
+H25: למנות עפר הארץ אצלו שריר וקים.
+H26: ולשער כמה טפין יש בים⟦238⟧
+H27: ואם בחכמת השיעור יקרא יום או יומים
+H28: בעצמו ישער למדוד בשעלו מים.
+H29: וכל בשליש רחבי ארץ
+H30: ובזרת יתכן שמים
+H31: ואם בחכמת ההגיון.
+H32: ילמד דף אחד עם מה שבגליון.
+H33: ישמיע בחוץ קולו באזני העמים.
+H34: דרכי הדבור למדתי כאחד החכמים.
+H35: הבנתי אופני ההטעה ומחשבות ערומים.
+H36: אאמץ על לאו הן ועל הן לאו כמה פעמים.
+H37: אדע לטהר את השרץ משלש מאות טעמים⟦239⟧
+H38: ובהקשים מכוונים.
+H39: אומר על טמא טהור⟦240⟧
+H40: ואסביר לו פנים.
+H41: ואם בחכמת הטבע ארוכה מארץ מדה.
+H42: יתקרב מעט לצדה.
+H43: בטפה הסמוך לפתח.⟦241⟧
+H44: יחשוב שלקח לעצמו מנה יפה
+H45: ירך וכתף וכל נתח.
+H46: לא יבצר ממנו מזמה.
+H47: להכיר טבעי החי וצמח האדמה.
+H48: יאמר כאן מקום שמיר ושית.
+H49: מלא קנה זה לזית.⟦242⟧
+H50: ומזכות נפשו הנקיה.
+H51: ידבר על הבהמה והחיה.
+H52: ולפי שנקה אותה מן הסיגים.
+H53: ידבר על העוף ועל הרמש ועל הדגים.
+H54: ולא נעלמו ממנו חידות ומשלים.
+H55: בשיחת שדים ושיחת דקלים⟦243⟧
+H56: ואם בחכמת האלהות יקח מעט פנאי ושהות.
+H57: יתן ערבון ויד ישית
+H58: שהוא יודע שעורו של יוצר בראשית⟦244⟧
+H59: ספר שעור קומה וספר יצירה.
+H60: נקל אצלו כספר בן סירא.
+H61: יאמר שיבין בחשמל⟦245⟧
+H62: אם הוא כגוב גובי או כחנמל.
+H63: או שעורו כשעור גמל.
+H64: לא יירא שישרפהו בלהב אש אוכלה.⟦246⟧
+H65: או תאכלהו אשו הגדולה
+H66: ידרוש בשרפים ואראלים קלים.
+H67: יגיד נוראות.
+H68: על אלהי הצבאות.
+H69: ועל אל אלים ידבר נפלאות.
+H70: יש לו סודות צפונים.
+H71: במה למעלה ומה למטה ומה לפנים⟦247⟧
+H72: יאמץ שדבריו על קדש וצבא
+H73: אמרות טהורות
+H74: הן הן המרכבה.
+H75: ראיתי כאלה בקבצו הספרים
+H76: צוח ככרוכיא וקולו ירים.
+H77: צוהל וצוח כקול הסירים.
+H78: נוער כאחד החמורים
+H79: נבח ככלבי העדרים.
+H80: כמה מרבה ספרים שלא הרבה חכמה
+H81: מוסיף חבורים.
+H82: הוסיף מכאוב הבשת והכלימה.
+H83: ויותר רע מכל זה בראותי כמה אנשים.
+H84: תועים ומשבשים.
+H85: בטרם יבינו סירותיהם נזיד עדשים
+H86: עד שישכילו בדברים החלושים.
+H87: יחברו חבורים ופרושים.
+H88: בדברים יקרים עמוקים וקשים.
+H89: ומאלו שעם כל אלו המינים המשונים.
+H90: מעשיו מכוערים ומגונים
+H91: בדם ענב פעמיו ירחץ.
+H92: מהקריב המדינית לעיני אחיו
+H93: על כבוד קונו לא חס⟦248⟧
+H94: עושה מעשה זמרי ומבקש שכר כפנחס⟦249⟧
+H95: אלה הם ממקרי החולי הנאמן.
+H96: אין אחריו בקרבנו חולי ממית כמהו בזמן.
+H97: השחית אמתנו והרחיב ביתנו.⟦250⟧
+H98: נתפשט בגלות מאלה.
+H99: נפצה הארץ נזדעזעה ונזולה.
+H100: שדה תיכלה בכלה⟦251⟧
+H101: מזה נתחדשו בקרבנו
+H102: בלבול הדעת והאמונות הרעות.
+H103: תעלולים קוצצים בנטיעות⟦252⟧
+H104: נתנו סביב לבית החכמה מגרעות.
+H105: עד כי כל מחוז ומחוז.
+H106: דעת בפני עצמו יאחוז
+H107: זה תמים עם אלהיו באמונה פשוטה
+H108: מבלי עמק וחריפות
+H109: זה יגשום בתומו
+H110: וזה יטפל בקבלה וזה בפילוסופיא.
+H111: וכל אחד אומר על חבירו דרך שמצה וגנות.
+H112: חוששני לו מחטאת⟦253⟧
+H113: שמא נזרקה בו מינות⟦254⟧
+H114: לא כצורי צורו ולא חלקי כחלקו
+H115: בכפירותיו מעמיד ועמו נמוקו.
+H116: וכמה ספרי מינים נושרים מחיקו.⟦255⟧
+H117: כללו של דבר מרוב עונינו.
+H118: כמספר ערינו היו אלהינו.
+H119: ולא באנו הלום ולא הגענו לכאן.
+H120: אלא מפני פורצים והורסים
+H121: שלא שמשו כל צרכן⟦256⟧
+H122: העמיקו חפרו שיחין⟦257⟧
+H123: שוחות בארות חמר.
+H124: ואני ירא פן ימשך הענין כן
+H125: בתליה ובמשמר.
+H126: איש באלהיו יתהלל ויתאמר.
+H127: עד שיבא אליהו ויאמר⟦258⟧
+
+E1: And there is one
+E2: who boasts
+E3: that his attainment is great
+E4: and mighty;
+E5: his heart has seen much wisdom [Eccl 1:16];
+E6: by it ⚠1 he shines
+E7: like the light
+E8: of brightness [Prov 4:18],
+E9: and his face is
+E10: like the face
+E11: of the sun [Bava Batra 75a].
+E12: For his hand has reached,
+E13: from the books
+E14: of speculation,
+E15: to pluck ears [Deut 23:26],
+E16: like the beating
+E17: of an olive tree,
+E18: the gleanings [Isa 17:6; Isa 24:13];
+E19: he thinks
+E20: that he will build
+E21: on them a city
+E22: and towers [Gen 11:4],
+E23: and fix Sabbath limits
+E24: and set boundaries [Deut 32:8],
+E25: when he looks,
+E26: skipping, in his times
+E27: of leisure,
+E28: at one line here
+E29: and one line there.
+E30: His mind grows haughty;
+E31: he would set all flesh beneath it ⚠2.
+E32: He wonders
+E33: at himself
+E34: and is astonished [Gen 24:21],
+E35: saying: "How
+E36: in a short time I have grown wise [Eccl 2:15]!
+E37: I have become the wise man
+E38: of the Jews{234}
+E39: in a *pishta*
+E40: and a half{235} ⚠3."
+E41: He decides
+E42: in his heart
+E43: that no secret is too hard
+E44: for him [Dan 4:6],
+E45: nor any hidden thing;
+E46: he has dealings
+E47: with hidden things{236}
+E48: in every closed section.
+E49: He knows the interpretation
+E50: of a thing [Eccl 8:1],
+E51: if all the void
+E52: of the world were
+E53: to ask him{237}.
+E54: With hardly a few rules
+E55: of the science
+E56: of number,
+E57: without knowledge
+E58: of their roots
+E59: and fruits,
+E60: to count the dust
+E61: of the earth [Gen 13:16]
+E62: is for him firm
+E63: and established,
+E64: and to estimate how many drops there are
+E65: in the sea{238}.
+E66: And if he reads a day
+E67: or two
+E68: in the science
+E69: of measurement,
+E70: he presumes
+E71: of himself
+E72: to measure the waters
+E73: in the hollow
+E74: of his hand,
+E75: and to contain
+E76: in a measure the breadths
+E77: of the earth [Job 38:18],
+E78: and to mete out the heavens
+E79: with a span [Isa 40:12].
+E80: And if
+E81: in the science
+E82: of logic he learns one page,
+E83: with what is
+E84: in the margin,
+E85: he makes his voice heard outside [Isa 42:2]
+E86: in the ears
+E87: of the peoples:
+E88: "I have learned the ways
+E89: of speech
+E90: like one
+E91: of the wise;
+E92: I have understood the modes
+E93: of deceiving
+E94: and the thoughts
+E95: of the crafty [Job 5:12].
+E96: I can make a 'no'
+E97: into a 'yes'
+E98: and a 'yes'
+E99: into a 'no' many times.
+E100: I know how
+E101: to declare the creeping thing clean
+E102: with three hundred reasons{239},
+E103: and with well-aimed syllogisms I say
+E104: of the unclean,
+E105: 'clean'{240}, and I show him a friendly face."
+E106: And if,
+E107: in natural science,
+E108: whose measure is longer
+E109: than the earth [Job 11:9],
+E110: he comes a little near
+E111: to its side,
+E112: with a drop near the opening{241},
+E113: he thinks
+E114: that he has taken
+E115: for himself a fine portion,
+E116: thigh and shoulder
+E117: and every piece [Ezek 24:4].
+E118: No purpose is withheld
+E119: from him [Job 42:2],
+E120: to know the natures
+E121: of the living creature
+E122: and of the plant
+E123: of the ground.
+E124: He says:
+E125: "Here is a place
+E126: of briers
+E127: and thorns [Isa 5:6];
+E128: this reed-measure is full
+E129: of olives"{242}.
+E130: And from the merit
+E131: of his pure soul he speaks
+E132: of the beasts
+E133: and the wild animals,
+E134: and because he has cleansed it
+E135: of the dross ⚠4,
+E136: he speaks
+E137: of the birds
+E138: and the creeping things
+E139: and the fishes [1 Kgs 5:13].
+E140: And riddles
+E141: and parables are not hidden
+E142: from him,
+E143: the talk
+E144: of demons
+E145: and the talk
+E146: of palm trees{243}.
+E147: And if
+E148: in the science
+E149: of divinity he takes a little leisure
+E150: and time,
+E151: he gives a pledge
+E152: and puts his hand [to it]
+E153: that he knows the measure
+E154: of the Maker
+E155: of creation{244};
+E156: the book *Shi'ur Komah*
+E157: and *Sefer Yetzirah* are
+E158: as easy
+E159: for him
+E160: as the book
+E161: of Ben Sira.
+E162: He says
+E163: that he understands the *ḥashmal*{245}:
+E164: whether it is
+E165: like swarms
+E166: of locusts [Nah 3:17]
+E167: or like frost [Ps 78:47],
+E168: or whether its measure is the measure
+E169: of a camel.
+E170: He does not fear
+E171: that the flame
+E172: of a devouring fire [Isa 29:6]
+E173: will burn him{246},
+E174: or that its great fire [Deut 18:16]
+E175: will consume him.
+E176: He expounds
+E177: on the seraphim
+E178: and the swift Erelim [Isa 33:7];
+E179: he tells awesome things about the God
+E180: of hosts,
+E181: and about the God
+E182: of gods he speaks wonders [Dan 11:36].
+E183: He has hidden secrets:
+E184: what is above
+E185: and what is below,
+E186: what is before{247}.
+E187: He asserts
+E188: that his words
+E189: on the holy place
+E190: and the host [Dan 8:13]
+E191: are pure words [Ps 12:7];
+E192: they are the very Chariot.
+E193: I have seen such
+E194: as these:
+E195: when they gather the books,
+E196: they scream
+E197: like a crane [Kiddushin 44a]
+E198: and raise their voice,
+E199: neighing and shouting
+E200: like the crackling
+E201: of thorns [Eccl 7:6],
+E202: braying like one
+E203: of the asses,
+E204: barking like the dogs
+E205: of the flocks [Job 30:1].
+E206: How many there are
+E207: who multiply books
+E208: and do not multiply wisdom!
+E209: He who adds compositions adds pain [Eccl 1:18],
+E210: shame and disgrace.
+E211: And worse
+E212: than all this is
+E213: when I see how many people,
+E214: straying and confused,
+E215: before their pots can feel [Ps 58:10]
+E216: the pottage
+E217: of lentils [Gen 25:34],
+E218: before they have understanding
+E219: in weak matters,
+E220: compose compositions
+E221: and commentaries
+E222: on precious,
+E223: deep and difficult matters.
+E224: And of these there is one who,
+E225: with all these strange kinds,
+E226: has ugly
+E227: and shameful deeds:
+E228: he washes his feet
+E229: in the blood
+E230: of grapes [Gen 49:11; Ps 58:11];
+E231: he brings the Midianite woman near
+E232: before the eyes
+E233: of his brothers [Num 25:6];
+E234: for the honour
+E235: of his Maker he has no regard{248};
+E236: he does the deed
+E237: of Zimri
+E238: and seeks a reward
+E239: like Phinehas{249}.
+E240: These are
+E241: among the symptoms
+E242: of the lasting sickness [Deut 28:59];
+E243: there is no deadly sickness
+E244: among us
+E245: after it
+E246: like it
+E247: in [our]
+E248: time. It has destroyed our nation
+E249: and widened our house{250} ⚠5.
+E250: It has spread
+E251: in the exile;
+E252: from these the land was scattered [Gen 9:19] ⚠6,
+E253: shaken and melting.
+E254: A blight
+E255: on the whole field{251}:
+E256: from this there arose
+E257: among us confusion
+E258: of knowledge
+E259: and evil beliefs;
+E260: wanton boys [Isa 3:4],
+E261: cutting down the plantings{252},
+E262: have set rebates round the house
+E263: of wisdom [1 Kgs 6:6; *migra'ot*, the rebates of the Temple wall, read as "deficiencies"],
+E264: until every district
+E265: and district holds an opinion
+E266: of its own.
+E267: This one is wholehearted
+E268: with his God [Deut 18:13]
+E269: in simple faith,
+E270: without depth
+E271: or sharpness;
+E272: this one makes [God]
+E273: corporeal in his innocence;
+E274: this one busies himself
+E275: with Kabbalah,
+E276: and this one
+E277: with philosophy.
+E278: And each one speaks
+E279: of his fellow
+E280: in a way
+E281: of ill repute
+E282: and disgrace:
+E283: "I fear he is liable
+E284: to a sin-offering{253};
+E285: perhaps heresy has been sprinkled
+E286: on him{254}."
+E287: Their rock is not
+E288: like our Rock [Deut 32:31],
+E289: and my portion is not
+E290: like his portion;
+E291: in his heresies he sets up [his view],
+E292: and with him are his reasons ⚠7,
+E293: and how many books
+E294: of heretics drop
+E295: from his bosom{255}!
+E296: The sum
+E297: of the matter:
+E298: because of our many sins,
+E299: according to the number
+E300: of our cities were our gods [Jer 2:28].
+E301: And we did not come hither,
+E302: and did not reach this point,
+E303: except because
+E304: of those
+E305: who break through
+E306: and tear down,
+E307: who did not serve [their masters]
+E308: as much
+E309: as was needed{256} [Sanhedrin 88b].
+E310: They dug deep,
+E311: they dug pits{257},
+E312: ditches, wells
+E313: of bitumen [Gen 14:10].
+E314: And I fear
+E315: lest the matter go
+E316: on so,
+E317: in suspense
+E318: and in custody ⚠8,
+E319: each man praising himself
+E320: in his god
+E321: and boasting,
+E322: until Elijah comes
+E323: and says{258} [a talmudic phrase].
+
+======== u2  (182 H, 415 E)
+H1: ויש שיתפאר בחכמת הרפואות.
+H2: ספר על עצמו לעשות נפלאות.
+H3: וכי עמו סודות בקירות לבו חרותים.
+H4: להחזיר נשמות לפגרים מתים.
+H5: ואמר יש לי ספר רפואות הגנוז⟦259⟧
+H6: אפוקראט וגאלינוס.
+H7: וספרי שאר החכמים וסודותיהם הבאים אחריה.
+H8: הכל בחדרי הכינותי
+H9: והכל קראתי והבינותי.
+H10: כמה מלאכות נערכות עשיתי בזמן.
+H11: ימה וקדמה צפון ותימן.
+H12: רפאתי אנשים משחין חזקיה וצרעת נעמן.
+H13: ואותו המזוייף מכל אלה יתום ואלמן.
+H14: והמון הסכלים בראותם טבעתו בידו.
+H15: ועליו בגד ארגמן.
+H16: יחשבוהו רופא מומחה ונאמן.
+H17: יאמרו שארבע עשרה שנה נטמן.
+H18: בבית עבר⟦260⟧ הגלעדי
+H19: ראש רפאי גלעד.
+H20: מפרי שפתיו לבב אנוש יסעד.
+H21: הרבה למד מרבותיו⟦261⟧
+H22: וחכמה גדולה קנה.
+H23: מפליא לעשות אחר היאוש
+H24: במה שאין בו תקנה.
+H25: אף כי אותו החולה נוטה למות
+H26: חולה שיש בו סכנה.
+H27: סכנת ערוקה
+H28: הב הב דינרי זהב.
+H29: תנה את המנה
+H30: שמעו עמים כמה יתנהג זה באמונה במלאכתו.
+H31: כשיקרב לחולה ביום מפלתו.
+H32: יאמר שהוא מסוכן
+H33: מורסא גדולה במוח תחת גלגלתו.
+H34: בינותי יפה ענינו מתוך דפקי הידים.
+H35: ועביט של מימי רגלים.
+H36: אותותינו אותות ידועים
+H37: לא מאתמול ומאמש.
+H38: ברור לי הדבר כשמש.
+H39: ועתה הבו לי שכרי חמשים כסף
+H40: אם לא ואדעה מה חדל אני.
+H41: מה אני בשכר⟦262⟧ אתם גם אתם
+H42: כי לא בחנם מלמדי הורני
+H43: עשו אתם ראשונה פרעון חשוב
+H44: והנשאר אחר אשר לבריאותו ישוב.
+H45: בזאת אאות לכם להתעסק בו
+H46: אשיבנו רענן כאבו.
+H47: והסירותי מחלה מקרבו.
+H48: כללו של דבר אין לו בשת⟦263⟧
+H49: לבקש שכר גדול על המשקה ועל התחבושת
+H50: בחלקלקות יבטיח לעשות מרקחת.
+H51: להתיך המורסא ולהסיר הקדחת.
+H52: והעניים גואלי החולה אשר ברפואתו ירצו
+H53: זהב לא יחפצו.
+H54: ככל היוצא מפיו יעשו.
+H55: מה שגמר אומר.
+H56: ימודו בעומר
+H57: והרופא אחר שמעות משך
+H58: והכל בכיסו שם.
+H59: יקרא אל הבשם.
+H60: לאמר כתוב זאת זכרון בספר
+H61: קח לך סמים נטף ושחלת
+H62: הבאים מארץ חפר.
+H63: ושחקת הדק כעפר ואפר.
+H64: תערב עמהם קמוש וחוח.
+H65: ועפר תיחוח.
+H66: שרף ערלה ושרש רתמים.
+H67: עלי זית ודם צפורת כרמים.
+H68: קליפות צנונות.
+H69: ומיץ חלב מעשר אתונות.
+H70: פרח שושן וזרע מרעים
+H71: ואבק לשון הרע.
+H72: לא תוסיף על אלה ולא תגרע.
+H73: תרדין לרפואה זרע וירק.
+H74: ותשים הכל במזרק
+H75: יתחבר אליהם שבוש הסברא.
+H76: ומעט קול הברה.
+H77: ותעביר הכל בכברה.
+H78: בד בבד יהיה,
+H79: בטחוני בקוני בזאת ההרכבה
+H80: מחולי זה חיה יחיה
+H81: עשה ממנו טריה.
+H82: והניחה לו כנגד הלב
+H83: מקום שהנשמה תלויה.
+H84: מיד יסור כאבו
+H85: ועין בעין תחזה.
+H86: למחר יהיה האות הזה.
+H87: והמרקחת שעשיתי לצירו
+H88: מלבי יסדתיו
+H89: אני היום ילדתיו.
+H90: זה תארו קח אזוב יון ואזוב כחלי⟦264⟧
+H91: שיש בו סגולה לכל חולי.
+H92: שרוך המנעול ושן של שועל⟦265⟧
+H93: יתידות האהל.
+H94: וסכתא בגדא.⟦266⟧
+H95: מכל אחד אגודה.
+H96: מיץ אבן שיש.
+H97: צרפני ליש⟦267⟧
+H98: ראש שבולת.
+H99: וחלב תרנגולת.
+H100: עצי הכלוב.
+H101: ודדלוז ודדלוב⟦268⟧
+H102: ומסמר הצלוב⟦269⟧
+H103: אבוב רעיא.⟦270⟧
+H104: זרקא תביר וגעיא.
+H105: כמו שכתוב בספר שגנז חזקיה.
+H106: מכל אחד אוקיא
+H107: קלופי רמונים.
+H108: ועוקצי תאנים.
+H109: אבן תקומה.⟦271⟧
+H110: ודמדומי חמה.⟦272⟧
+H111: בדק חבית
+H112: וסלע שעל גבי הצנית⟦273⟧
+H113: קנה וכמון.
+H114: ומי דימון.
+H115: מכל מכל אחד דרכמון.
+H116: קלוף חיור די על חוטרא.⟦274⟧
+H117: צל דפנות ענן בקר
+H118: זיקא דבתר מטרא.⟦275⟧
+H119: מכל אחד חצי ליטרא.
+H120: הדק היטב הסמנים הקשים מפה ומפה.
+H121: וערב בהם דבש צירעה שהוסר קצפו.
+H122: עשה ממנו מרקחת מופלא כמו שתוכל.
+H123: והבאת לחולה ואכל.
+H124: ואיש אשר ירקח כמוהו לאכלה.
+H125: לא ידע שכול ולא מליף תיכלא⟦276⟧
+H126: ואולם המשקה.
+H127: אשר בו מכל רע ינקה.
+H128: גרוגרות וצמוקים
+H129: מחרצניהם מנוקים.
+H130: עסים רמוני בדן וקלפותיו
+H131: ועלי כרוב
+H132: ורביא כדי שירבו זכיותיו⟦277⟧
+H133: חלב המנעול ודמו.
+H134: ודגים קטנים שבים שעשה שלמה.
+H135: לגלונות הבאות מארץ תימא.
+H136: יותרת הכבד ומוריגי בהמה.
+H137: אלה חלק בחלק.
+H138: ושוה בשוה.
+H139: ותבשל הכל בד שיהיה מעט עבה.
+H140: ישתה אותו בערב מזוג במי אפסים
+H141: מי שחו.
+H142: מריחים יפריח שדה
+H143: ישגה אחו.
+H144: ויתן אחריו שינה לעינו.
+H145: וישוב לפנות בקר לאיתנו.
+H146: והיה ככלות הרופא דבריו
+H147: ותחבולותיו ושקריו
+H148: ישוב לביתו שמח ישתה ויאכל.
+H149: והאנשים קרובי החולה ימהרו אל בית הרוכל.
+H150: להביא הרפואות.
+H151: וכל אותן הנוסחאות.
+H152: ולתועלת אשר יקוו.
+H153: בלב יחשבו.
+H154: ביד יקחו
+H155: לא יעברו ממצותיו ולא ישכחו.
+H156: כל אחד ואחד בזריזות יעבדנו.
+H157: ועם כל זה בחצי הלילה המות יחפשנו.
+H158: רוח עברה בו ואיננו.
+H159: והרופא על זה לא יקפיד
+H160: מאחר שנפרע
+H161: לא יבכה לו וקרע לא יקרע.
+H162: לא יעטה על שפם וראשו לא יפרע.
+H163: אבלו כל שבעה ולא שלשים.
+H164: אף על פי שלקח ממונו קודם כל היורשים.
+H165: כן דרך רופאי זמננו עיניהם בממון
+H166: ולא יחושו למה שיהיה
+H167: אם ימות גבר היחיה.
+H168: לא יחושו אם בלא עתם ימותו כמה עניים.
+H169: ואם תהיה נפשם צרורה בצרור נקוב
+H170: או בצרור החיים.
+H171: ורעה מזאת יצעק חמס זה המזוייף
+H172: על הקרובים והידידים.
+H173: לאמר אתם המיתם את האיש בדברים מתנגדים.
+H174: אותו בידכם שויתי.
+H175: ואתם מריתם פי בכל אשר צויתי.
+H176: כלכם פשעתם בו בשומכם מצותי לאין.
+H177: ותשקו את החולה יין.
+H178: סוף דבר כלם טופלי שקר רופאי אליל,
+H179: י"י לא יראו.
+H180: ידיהם דמים מלאו.
+H181: על כן אמרתי רבותינו הקדושים לא אמרו בחנם.
+H182: טוב שברופאים לגיהנם⟦278⟧.
+
+E1: And there is one
+E2: who boasts
+E3: of the science
+E4: of medicine.
+E5: He tells
+E6: of himself
+E7: that he does wonders,
+E8: and that he has secrets engraved [Exod 32:16]
+E9: on the walls
+E10: of his heart [Jer 4:19],
+E11: to bring back souls
+E12: to dead corpses [Isa 37:36].
+E13: And he said:
+E14: "I have the hidden book
+E15: of remedies{259},
+E16: Hippocrates and Galen,
+E17: and the books
+E18: of the other wise men
+E19: and their secrets
+E20: that came
+E21: after it;
+E22: all of it I have prepared
+E23: in my chambers,
+E24: and all
+E25: of it I have read
+E26: and understood.
+E27: How many ordered works I have done
+E28: in [my]
+E29: time, to the west
+E30: and to the east [Gen 28:14],
+E31: north and south!
+E32: I have healed people
+E33: of the boil
+E34: of Hezekiah [2 Kgs 20:7]
+E35: and the leprosy
+E36: of Naaman [2 Kgs 5:27]."
+E37: And that forger is orphaned
+E38: and widowed
+E39: of all these ⚠9.
+E40: And the crowd
+E41: of fools,
+E42: when they see his ring
+E43: on his hand [Gen 41:42]
+E44: and upon him a purple garment [Num 4:13],
+E45: think him an expert
+E46: and trustworthy physician.
+E47: They say
+E48: that for fourteen years he was hidden
+E49: in the house
+E50: of Eber{260} the Gileadite,
+E51: the chief
+E52: of the healers
+E53: of Gilead [Jer 8:22] ⚠10;
+E54: from the fruit
+E55: of his lips he sustains the heart
+E56: of man [Ps 104:15].
+E57: He learned much
+E58: from his masters{261}
+E59: and acquired great wisdom;
+E60: he does wonders [Judg 13:19]
+E61: after despair,
+E62: in what has no remedy,
+E63: even if
+E64: that sick man is inclined
+E65: to death,
+E66: a sick man
+E67: in danger.
+E68: The danger is
+E69: that of the leech:
+E70: "Give, give" [Prov 30:15]
+E71: gold denarii;
+E72: "give the portion" [1 Sam 9:23] ⚠11.
+E73: Hear, you peoples [Mic 1:2],
+E74: how faithfully this man conducts himself
+E75: in his craft.
+E76: When he comes near the sick man
+E77: on the day
+E78: of his fall,
+E79: he says
+E80: that he is
+E81: in danger,
+E82: a great abscess
+E83: in the brain
+E84: under his skull:
+E85: "I have well understood his case
+E86: from the pulses
+E87: of the hands
+E88: and the vessel
+E89: of urine.
+E90: Our signs [Ps 74:9]
+E91: are known signs,
+E92: not from yesterday
+E93: and the day before;
+E94: the matter is clear
+E95: to me
+E96: as the sun.
+E97: And now,
+E98: give me my wages [Zech 11:12],
+E99: fifty silver pieces;
+E100: and if not,
+E101: I will know [Gen 18:21]
+E102: how frail I am [Ps 39:5].
+E103: As I am
+E104: for a fee,
+E105: so you too{262};
+E106: for not
+E107: for nothing did my teachers instruct me.
+E108: You make first [1 Kgs 18:25]
+E109: a substantial payment,
+E110: and the remainder
+E111: after he returns
+E112: to his health.
+E113: Only on this condition will I consent
+E114: to you [Gen 34:15]
+E115: to busy myself
+E116: with him:
+E117: I will bring him back fresh
+E118: from his pain,
+E119: and I will take sickness away
+E120: from his midst [Exod 23:25]."
+E121: The sum
+E122: of the matter:
+E123: he has no shame{263}
+E124: in asking a great fee
+E125: for the potion
+E126: and for the bandage.
+E127: With smooth words [Dan 11:21]
+E128: he promises
+E129: to make a compound [Exod 30:25],
+E130: to dissolve the abscess
+E131: and to remove the fever [Lev 26:16].
+E132: And the poor,
+E133: the kinsmen
+E134: of the sick man,
+E135: who are eager
+E136: for his cure,
+E137: do not care
+E138: for gold [Isa 13:17];
+E139: they do according
+E140: to all
+E141: that comes out
+E142: of his mouth [Num 30:3];
+E143: whatever he has decreed,
+E144: they measure out
+E145: by the omer [Exod 16:18].
+E146: And the physician,
+E147: after he has drawn the money
+E148: and put it all
+E149: in his purse,
+E150: calls to the spice dealer,
+E151: saying: "Write this
+E152: as a memorial
+E153: in a book [Exod 17:14]:
+E154: Take for yourself sweet spices,
+E155: stacte and onycha [Exod 30:34],
+E156: that come
+E157: from the land
+E158: of Hepher [1 Kgs 4:10],
+E159: and beat them very small [Exod 30:36],
+E160: like dust
+E161: and ashes [Job 30:19].
+E162: Mix with them nettles
+E163: and thistles [Isa 34:13],
+E164: and loose earth;
+E165: resin of *orlah* [the fruit of a tree in its first three years],
+E166: and the root
+E167: of broom [Job 30:4];
+E168: an olive leaf [Gen 8:11],
+E169: and the blood
+E170: of the vineyard bird [Shabbat 90b];
+E171: radish peels,
+E172: and the pressing
+E173: of milk [Prov 30:33]
+E174: from ten she-asses [Gen 45:23];
+E175: the flower
+E176: of the lily [Hos 14:6],
+E177: and the seed
+E178: of evildoers [Isa 1:4; *zera* is "seed" of a plant and "offspring"],
+E179: and the dust
+E180: of evil speech [Bava Batra 165a].
+E181: You shall not add
+E182: to these
+E183: and not take away [Deut 13:1].
+E184: Beets for healing,
+E185: seed and greens.
+E186: And put it all
+E187: in a bowl;
+E188: let there be joined
+E189: to them the corruption
+E190: of reasoning
+E191: and a little sound
+E192: of an echo;
+E193: and pass it all through a sieve [Amos 9:9].
+E194: Of each there shall be a
+E195: like weight [Exod 30:34].
+E196: I trust
+E197: in my Maker
+E198: that by this compound he shall surely live [Ezek 18:9]
+E199: from this illness.
+E200: Make of it a poultice ⚠12
+E201: and place it
+E202: for him opposite the heart,
+E203: the place
+E204: where the soul hangs [Arakhin 4a].
+E205: At once his pain will depart,
+E206: and eye
+E207: to eye [Isa 52:8]
+E208: you will see it:
+E209: tomorrow this sign shall be [Exod 8:19].
+E210: And the compound
+E211: that I made
+E212: for his pain I founded
+E213: from my own heart;
+E214: this day I have begotten it [Ps 2:7].
+E215: This is its form:
+E216: take Greek hyssop
+E217: and kohl hyssop{264},
+E218: which has a special virtue
+E219: for every sickness;
+E220: a shoe-lace
+E221: and a fox's tooth{265};
+E222: tent pegs [Judg 4:21];
+E223: and a peg
+E224: in a wall{266}:
+E225: of each a bundle.
+E226: Juice of marble stone;
+E227: lion's [Job 4:11]
+E228: claws{267}; the head
+E229: of an ear
+E230: of grain [Job 24:24];
+E231: and hen's milk.
+E232: Wood of the cage;
+E233: *delooz* and *delov*{268} [almond and plane, in the Aramaic of Onkelos];
+E234: and a nail
+E235: of a crucified man{269};
+E236: a shepherd's pipe{270};
+E237: *zarka*, *tevir*
+E238: and *ga'ya* [names of cantillation accents],
+E239: as it is written
+E240: in the book
+E241: that Hezekiah hid [Pesachim 56a]:
+E242: of each an ounce.
+E243: Pomegranate peels
+E244: and fig stalks;
+E245: a preserving stone{271}
+E246: and the glow
+E247: of the setting sun{272};
+E248: a crack
+E249: in a barrel,
+E250: and the sela coin
+E251: that is
+E252: on the sore{273};
+E253: calamus and cumin,
+E254: and the waters
+E255: of Dimon [Isa 15:9]:
+E256: of each a drachma [Ezra 2:69].
+E257: The white peeling
+E258: that is
+E259: on the rod{274} [Gen 30:37, in the Aramaic of Onkelos];
+E260: the shade
+E261: of walls;
+E262: a morning cloud [Hos 6:4];
+E263: the wind
+E264: after the rain{275}:
+E265: of each half a pound.
+E266: Beat the hard drugs very fine [Keritot 6b],
+E267: from this side
+E268: and that,
+E269: and mix
+E270: with them hornet's honey
+E271: from which its foam has been removed.
+E272: Make of it a wonderful compound,
+E273: as well
+E274: as you can,
+E275: and bring it
+E276: to the sick man,
+E277: and he shall eat [Gen 27:10].
+E278: And whoever compounds any
+E279: like it [Exod 30:33]
+E280: to eat will not know bereavement [Isa 47:8],
+E281: and will not be one trained
+E282: in bereavement{276}.
+E283: But the potion,
+E284: by which he will be cleansed
+E285: of every evil:
+E286: dried figs
+E287: and raisins cleaned
+E288: of their seeds [Num 6:4];
+E289: juice of pomegranates [Song 8:2]
+E290: of Badan [Beitzah 3b]
+E291: and their peels;
+E292: and cabbage leaves;
+E293: and fenugreek [*rubia*],
+E294: so that his merits may multiply [*yirbu*]{277};
+E295: the fat
+E296: of the shoe
+E297: and its blood ⚠13;
+E298: and small fish
+E299: from the sea
+E300: that Solomon made [1 Kgs 7:23],
+E301: for the jars ⚠14
+E302: that come
+E303: from the land
+E304: of Tema [Isa 21:14];
+E305: the lobe
+E306: of the liver [Exod 29:13],
+E307: and the threshing sledges
+E308: of cattle [2 Sam 24:22]:
+E309: these in equal portions [Deut 18:8],
+E310: and like
+E311: to like.
+E312: And cook it all
+E313: until ⚠15 it is a little thick.
+E314: Let him drink it
+E315: in the evening,
+E316: mixed with ankle-deep water [Ezek 47:3],
+E317: water to swim
+E318: in [Ezek 47:5];
+E319: from scents it will make a field blossom;
+E320: the reed-grass will grow [Job 8:11] ⚠16.
+E321: And after it he will give sleep
+E322: to his eyes [Ps 132:4],
+E323: and toward morning he will return
+E324: to his strength [Exod 14:27]."
+E325: And when the physician has finished his words,
+E326: his devices
+E327: and his lies,
+E328: he returns home glad;
+E329: he drinks
+E330: and eats.
+E331: And the men,
+E332: the kinsmen
+E333: of the sick man,
+E334: hurry to the house
+E335: of the spice merchant [Song 3:6]
+E336: to bring the remedies
+E337: and all those formulas;
+E338: and for the benefit
+E339: that they hope for,
+E340: they think it
+E341: in the heart,
+E342: they take it
+E343: in the hand;
+E344: they do not transgress his commandments,
+E345: and do not forget [Deut 26:13];
+E346: each one serves him
+E347: with zeal.
+E348: And with all this,
+E349: at midnight [Exod 12:29]
+E350: death seeks him out;
+E351: the wind passes
+E352: over him
+E353: and he is gone [Ps 103:16].
+E354: And the physician is not troubled
+E355: by this,
+E356: since he has been paid:
+E357: he does not weep
+E358: for him,
+E359: and does not rend a rent;
+E360: he does not cover his upper lip,
+E361: and does not let his head go loose [Lev 13:45];
+E362: his mourning is not all the seven [days],
+E363: nor the thirty,
+E364: though he took his money
+E365: before all the heirs.
+E366: Such is the way
+E367: of the physicians
+E368: of our time:
+E369: their eyes are
+E370: on money,
+E371: and they do not care what will be:
+E372: if a man dies,
+E373: will he live?
+E374: [Job 14:14]
+E375: They do not care
+E376: if many poor die
+E377: before their time [Eccl 7:17],
+E378: and whether their soul be bound
+E379: in a bag
+E380: with holes [Hag 1:6]
+E381: or in the bundle
+E382: of life [1 Sam 25:29].
+E383: And worse
+E384: than this:
+E385: this forger cries out "Violence!"
+E386: [Job 19:7]
+E387: against the kinsmen
+E388: and the friends,
+E389: saying: "You have killed [Num 17:6]
+E390: the man
+E391: with contrary things.
+E392: I put him
+E393: in your hands,
+E394: and you rebelled against my word [Num 27:14]
+E395: in all
+E396: that I commanded.
+E397: All of you have transgressed against him [Jer 2:29],
+E398: when you made my commandments
+E399: as nothing,
+E400: and you gave the sick man wine
+E401: to drink [Amos 2:12]."
+E402: The end
+E403: of the matter:
+E404: they are all plasterers
+E405: of lies,
+E406: worthless physicians [Job 13:4];
+E407: they do not fear the Lord;
+E408: their hands are full
+E409: of blood [Isa 1:15].
+E410: Therefore I said:
+E411: our holy rabbis did not say it
+E412: for nothing:
+E413: "The best
+E414: of physicians,
+E415: to Gehinnom"{278}.
+
+======== u3  (211 H, 478 E)
+H1: ויש שיתפאר בחכמת האצטגנינות.
+H2: הוברי שמים אלו נוטלי עונות
+H3: לטובה ולפורענות.
+H4: וקסמים בידם לקנות סחורה ולהקים חנות.
+H5: ועל התינוק ללמדו ספר וללמדו אומנות⟦279⟧
+H6: שאל בתרפים
+H7: דברו און
+H8: אפוד בד יגיש
+H9: לבנות בית ולישא אשה
+H10: וללכת ארץ אשר לא במסכנות.
+H11: בכוכבי השמים ובכסיליהם יחכמו.
+H12: ובמזלות כי יפלסו מעגלות
+H13: גברו חיל וקמו.
+H14: מאותות השמים יחתו
+H15: ולצבא המרום ידודון.
+H16: על פיהם יחנו
+H17: בלכתם ילכו ובעמדם יעמודון.
+H18: בלעדיהן לא ירימו ידים ורגלים
+H19: לא ירימו ידים ורגלים
+H20: לא ייטיבו ולא יזידון.
+H21: יפצחו רון ויאמרו שירה.
+H22: בהיות רגליהם רגל ישרה.
+H23: יורידו לארץ ראשם
+H24: ילכו קדורנית
+H25: כי יסבו בלכתם
+H26: ופניהם אחורנית.
+H27: תארם חשך משחור.
+H28: אם כוכביהם יסוגו נזורו אחור.
+H29: תפול עליהם אימה.
+H30: אם חפרה הלבנה ובושה החמה.
+H31: ואצלם פנה גדולה
+H32: חיי בני ומזוני
+H33: המנוחה והנחלה.
+H34: לא בזכותא תליא מלתא אלא במזלא.⟦280⟧
+H35: ואשר נכר שוע לפני דל.
+H36: לפי שיש לו מזל מלמעלה
+H37: מכה אותו פצעי אוהב
+H38: ואומר לו גדל.⟦281⟧
+H39: וכן בהתהפך הצלחת העשיר
+H40: שצחקה לו השעה.
+H41: וירד גאון עוזו מהר אל בקעה.
+H42: מבלתי סבה ידועה.
+H43: משמים נלחמו
+H44: מרוז וסיעתו⟦282⟧
+H45: כוכבא הוא כוכב ששמו רעה,
+H46: הוא ורעיו גנבו ממונו ולא הרגיש
+H47: איכא גנבא ברקיעא⟦283⟧
+H48: כן יסד בורא שמים ונוטיהם סדר בראשית
+H49: לא ימיש
+H50: לא לא פסיק סדרא.
+H51: כן דרך חקות שמים
+H52: מני שית משטרם בארץ
+H53: רקיעא הכי הדרא.
+H54: יש מאלו שידקדק בהיות שבתאי במכון שבתו.
+H55: להיות כל הנעשה יפה בעתו.
+H56: ויכוין עדנא דקאי צדק במזרח.⟦284⟧
+H57: נחש ינחש בו
+H58: יציץ ציץ ומטהו יפרח.
+H59: ובשעתא דלא קאי מאדים בזיוה
+H60: משום פורסא דדמא⟦285⟧
+H61: וכל זה איננו שוה.
+H62: יצריח אף יריע.
+H63: בהיות השמש בחצי השמים
+H64: והחמה באמצע הרקיע
+H65: על נגה כי יגיה אורו
+H66: יצהיל פנים,
+H67: כי דרך כוכב מפאת קדמה
+H68: יחליף כח וירבה אונים.
+H69: ובלכת ירח יקר ברום עולם.
+H70: מי הקשה אליו וישלם.
+H71: ויש מאלו שירגילו בתחלת עסקיו.
+H72: לכוין מצבי הרקיע קו לקו.
+H73: יביט אל המזל הצומח.
+H74: ואם הוא מזל טוב טב גדא
+H75: אז הוא עלז ושמח.
+H76: ואם בעליו עמו.
+H77: ישמח בשכבו ובקומו.
+H78: ואם יקרה ויזומן.
+H79: שתהיינה ארבע היתדות תקועות במקום נאמן.
+H80: יבוז נפת
+H81: ויטעם כל מר מתוק ממן.
+H82: וכי ימצא שליט השאלה וגורל היופי.
+H83: במקום נאה אין בו דופי,
+H84: בעודו בכפו יבלענו
+H85: גוממו עם השופי⟦286⟧
+H86: גם אלה בחזיונם תעו.
+H87: ובמשפטיה טעו,
+H88: כמה מאילו ישוטטו לבקש צרכיהם
+H89: נצו ונעו.
+H90: ואעידה לי עדים נאמנים.
+H91: כי לעולם לא ראיתי דבריהם מכוונים.
+H92: אם כה יאמר הרואה בנער היולד
+H93: שיצליח דרכו
+H94: ובן מאה ימות
+H95: כוכב מבטו ינהלנו לאטו.
+H96: ינהגנו עלמות.
+H97: הבל יפצה פיהו
+H98: שנותיו תקצרנה
+H99: השנה השנית לא יחזה.
+H100: עתה ראו היכן טובתו של זה.
+H101: היכן אריכות ימיו של זה⟦287⟧
+H102: ואם אמר יאמר הנער כחציר ימיו
+H103: וכלם מכאובים.
+H104: מעט ורעים.
+H105: אחריתו כצל וחיה רעה תאכלהו
+H106: יטרפוהו זאבים.
+H107: נחשב הוא כאותם שלא נולדו או לא היו!
+H108: כחש לנו
+H109: כימי העץ ימיו
+H110: דשנים ורעננים יהיו.
+H111: ואולם בפרקי השנה.
+H112: אין בפיהו נכונה
+H113: אם כה יאמר שנה זו פירות ביוקר
+H114: נפישי נפיחי כפן⟦288⟧
+H115: וחייו קצף.
+H116: רעב גדול עד שיהיה ראש חמור בשמנים כסף.
+H117: הפך הדברים בר ולחם ומזון הרבה מאד.
+H118: כשלל וכבזה.
+H119: שבע גדול
+H120: סאה סלת בשקל
+H121: אווזא בזוזא⟦289⟧
+H122: אם כה יאמר שנה זו ימלאו הגרנות בר
+H123: ומיני מזונות ירביון
+H124: גם זה להפך שנת בצורת
+H125: התבואה תרקב האדמה תשם
+H126: תזעק מאין מים
+H127: תלמיה יבכיון.
+H128: אם כה יאמר שנה זו גשומה והלחות גובר
+H129: גשם מטר וגשם מטרות
+H130: שוטף עבר
+H131: יתחזק בזה יתן יד בכסף ובשטר,
+H132: ותהי להפך
+H133: חי י"י אם יהיה בשנים האלה טל ומטר.
+H134: ואם כה יאמר שנה זו שחונה
+H135: ימנעו רביבים
+H136: לא תראו גשם לא ברק ולא רעם,
+H137: טעה בחשבונו
+H138: תשחת הארץ מפני המון מים ביום זעם.
+H139: אם כה יאמר על כל הארץ יהיה חורב
+H140: יובש גדול בכל המיושב.
+H141: נהפוך הוא
+H142: טבענו ולא יבשנו⟦290⟧
+H143: י"י למבול ישב.
+H144: אם יאמר שנה זו קור חזק הגשם והשלג
+H145: ורוח סערות תבקע.
+H146: כי מצאתי עש כועס וכסיל מתעבר
+H147: ומז כימה שוקע⟦291⟧
+H148: בלשונו יכזב וכולי עלמא עדים,
+H149: לא נהיתה כשנה הזאת
+H150: הזמן ערב
+H151: והנה העת עת דודים.
+H152: ואם כה יאמר שנה זו העת תלך אט
+H153: ושקט האויר וימזג הזמן.
+H154: שקר בפיו
+H155: רוח סועה ממנה קפאו תהומות
+H156: ועוברים במעי אמן.⟦292⟧
+H157: אם כה יאמר שנה זו
+H158: לפי מה שבקשתי בגביע שלי וראיתי במחזה,
+H159: מן שמיא שלמא⟦293⟧ כולה
+H160: תופש הקשת הפגיון והרמח⟦294⟧
+H161: משמן בשרו ירזה
+H162: ראיתי זאב ערבות וטלה ירעו כאחד
+H163: ראשו של זה בצד זנבו של זה
+H164: ישליו אהלים
+H165: בקיץ ובחרף בבקר ובערב.
+H166: ולא ישא גוי חרב.
+H167: הכל ינחם באותה שעה
+H168: חרב איש באחיו
+H169: הכידון והשלחי"ן
+H170: בת קמה באמה
+H171: בן ינבל אב
+H172: הם⟦295⟧ בהם האחים באחים.
+H173: את זה לעומת זה
+H174: בחנות ובמקל יד
+H175: בחרבות וברמחים.
+H176: כי כה יהיה בקרב הארץ בתוך העמים.
+H177: כל כתף מרוטה
+H178: וכל שמלה מגוללה בדמים.
+H179: ואם כה יאמר שנה זו יתעוררו מלחמות עד בלי די.
+H180: מלך הנגב עם מלך הצפון
+H181: חיל פרעה וגם חיל פרס ומדי.
+H182: כביכול יתחדשו צרות ביהודים.
+H183: כי ראיתי ישראל בחזיוני נפוצים ושדודים.
+H184: כל זה איננו
+H185: אז באותה שעה שלום בארץ,
+H186: איש להלחם לא יחפוץ ולא יואל.
+H187: כה וכה השקט ובטחה
+H188: אין מחריד
+H189: וירבה שמחות בישראל.
+H190: ויש מאלו בדרך אחרת תועים ומהבילים.
+H191: לפי דעתם כחות השמים מזילים.
+H192: יכונו עתים ידועים טובים וחזקים
+H193: להביא תועלת ולדחות נזקים.
+H194: מהם שעשה צורת לבנה וצורת דרקון⟦296⟧
+H195: לאשתא צמידתא⟦297⟧
+H196: ואולי הירקון.
+H197: ויש שיעשה צלמי טהורים לתחתוניות
+H198: ותבנית ארי שואג לחולי הכליות.
+H199: דברים הללו אבק עבודה זרה.
+H200: מחזיק בם מביא תועבה אל ביתו
+H201: וצלם בעזרה,
+H202: אוי להם כי נדדו מן האמת
+H203: טועים ומטעים
+H204: כל יגיעם וטרחם הבל המה
+H205: ומעשה תעתועים.
+H206: סברתם שנאה נפשי
+H207: מאז עמדתי על דעתי
+H208: ומנדע עלי יתיב
+H209: טענתי אחת היא
+H210: על כן אמרתי המשפט לאלהים הוא
+H211: אין עוד מלבדו כתיב.⟦298⟧
+
+E1: And there is one
+E2: who boasts
+E3: of the science
+E4: of astrology.
+E5: The astrologers [Isa 47:13],
+E6: these take ⚠17 times
+E7: for good
+E8: and for calamity;
+E9: and divinations are
+E10: in their hand [Num 22:7]
+E11: for buying merchandise
+E12: and setting up a shop,
+E13: and concerning the child,
+E14: to teach him a book
+E15: and to teach him a craft{279}.
+E16: He asks
+E17: of the teraphim [Ezek 21:26];
+E18: they speak iniquity [Zech 10:2];
+E19: he brings near the linen ephod [1 Sam 23:9; 1 Sam 2:18]
+E20: to build a house,
+E21: to take a wife,
+E22: and to go
+E23: to a land
+E24: where there is no scarcity [Deut 8:9].
+E25: By the stars
+E26: of heaven
+E27: and their constellations [Isa 13:10]
+E28: they grow wise;
+E29: and by the signs
+E30: of the zodiac [2 Kgs 23:5],
+E31: when they weigh out the paths [Prov 5:21],
+E32: they grow mighty
+E33: in power [Job 21:7]
+E34: and rise up.
+E35: At the signs
+E36: of heaven they are dismayed [Jer 10:2],
+E37: and before the host
+E38: of the height [Isa 24:21]
+E39: they flee [Ps 68:13].
+E40: At their command they encamp [Num 9:20];
+E41: when they go they go,
+E42: and when they stand they stand [Ezek 1:21].
+E43: Without them they will not lift up hand
+E44: or foot [Gen 41:44], ⚠18 they do neither good
+E45: nor wilful evil [Zeph 1:12].
+E46: They break out
+E47: into a ringing cry
+E48: and sing a song
+E49: when their feet are a straight foot [Ezek 1:7; that is, when the planets move straight on].
+E50: They bring their head down
+E51: to the ground [Lam 2:10],
+E52: they go about mourning [Mal 3:14],
+E53: when they turn
+E54: as they go [Ezek 1:9; the verse says they do *not* turn],
+E55: with their faces backward [Gen 9:23; the planets' backward motion].
+E56: Their appearance is darker
+E57: than blackness [Lam 4:8]
+E58: if their stars draw back
+E59: and are turned backward [Isa 1:4].
+E60: Dread falls
+E61: upon them [Exod 15:16]
+E62: if the moon is confounded
+E63: and the sun ashamed [Isa 24:23; an eclipse].
+E64: And with them it is a great principle (lit. a great cornerstone):
+E65: life, children
+E66: and sustenance,
+E67: the rest
+E68: and the inheritance [Deut 12:9],
+E69: do not depend
+E70: on merit
+E71: but on the constellation{280}.
+E72: And that the noble is regarded
+E73: before the poor [Job 34:19]
+E74: is because he has a constellation above
+E75: that strikes him
+E76: with the wounds
+E77: of a friend [Prov 27:6]
+E78: and says
+E79: to him:
+E80: Grow!{281} And likewise,
+E81: when the success
+E82: of the rich man,
+E83: on whom the hour smiled,
+E84: is overturned,
+E85: and the pride
+E86: of his strength goes down [Ezek 30:6]
+E87: quickly into the valley
+E88: without a known cause:
+E89: from heaven they fought [Judg 5:20],
+E90: Meroz [Judg 5:23]
+E91: and his company{282}.
+E92: It was a star,
+E93: a star
+E94: whose name is Evil [Exod 10:10; Rashi there: a star named *Ra'ah*];
+E95: it and its fellows stole his money,
+E96: and he did not notice.
+E97: Is there a thief
+E98: in the firmament?{283}
+E99: So the Creator
+E100: of the heavens
+E101: who stretched them out [Isa 42:5]
+E102: founded the order
+E103: of creation:
+E104: it does not depart [Exod 13:22], ⚠19 its order does not break off.
+E105: Such is the way
+E106: of the ordinances
+E107: of heaven [Job 38:33]:
+E108: who set their dominion
+E109: on the earth [Job 38:33];
+E110: the firmament too turns thus [Sanhedrin 39a].
+E111: There are
+E112: among these some
+E113: who take care
+E114: that Saturn (*Shabbetai*) be
+E115: in the place
+E116: of his dwelling (*shivto*) [Ps 33:14; a play on the two words],
+E117: so that everything done may be beautiful
+E118: in its time [Eccl 3:11].
+E119: And he aims
+E120: at the time
+E121: when Jupiter (*Tzedek*) stands
+E122: in the east{284};
+E123: he divines
+E124: by it [Gen 44:5],
+E125: it brings forth blossoms [Num 17:23]
+E126: and his rod blossoms [Num 17:20];
+E127: and at an hour
+E128: when Mars (*Ma'adim*) does not stand
+E129: in its even [hour] ⚠20,
+E130: because of bloodletting{285}.
+E131: And all this is worth nothing [Esth 5:13].
+E132: He cries out,
+E133: yea, he shouts [Isa 42:13]
+E134: when the sun is
+E135: in the middle
+E136: of heaven [Josh 10:13]
+E137: and the sun
+E138: in the midst
+E139: of the firmament;
+E140: at Venus (*Nogah*),
+E141: when it makes its light shine [Isa 13:10],
+E142: he makes his face shine [Ps 104:15];
+E143: for the way
+E144: of Mercury (*Kokhav*)
+E145: from the east side [Num 35:5]
+E146: is to renew strength [Isa 40:31]
+E147: and increase might [Isa 40:29].
+E148: And when the moon walks
+E149: in splendour [Job 31:26]
+E150: on the height
+E151: of the world ⚠21,
+E152: who has hardened himself against him
+E153: and prospered [Job 9:4]?
+E154: And there are
+E155: among these some
+E156: who make it their custom
+E157: at the beginning
+E158: of their affairs
+E159: to aim
+E160: at the stations
+E161: of the firmament,
+E162: line by line [Isa 28:10].
+E163: He looks
+E164: at the rising sign [the ascendant],
+E165: and if it is a good sign,
+E166: "good fortune" (*tav gada*) [an Aramaic phrase; compare Gen 30:11],
+E167: then he exults
+E168: and rejoices;
+E169: and if its lord is
+E170: with it,
+E171: he rejoices
+E172: when he lies down
+E173: and when he rises [Deut 6:7].
+E174: And if it happens
+E175: and chances
+E176: that the four pegs [the four angles of the horoscope]
+E177: are fastened
+E178: in a sure place [Isa 22:23],
+E179: he despises honey
+E180: and tastes every bitter thing
+E181: as sweet [Prov 27:7],
+E182: sweeter than manna.
+E183: And when he finds the lord
+E184: of the question
+E185: and the lot
+E186: of beauty ⚠22
+E187: in a pleasant place,
+E188: without blemish,
+E189: while it is
+E190: yet in his palm he swallows it [Isa 28:4],
+E191: paring it level
+E192: with the surface{286} [the words of R. Judah on the sciatic nerve: the astrologer takes the omen whole].
+E193: These too have erred
+E194: in their vision
+E195: and gone astray
+E196: in its judgments [cf. Isa 28:7].
+E197: How many
+E198: of them roam about
+E199: to seek [Amos 8:12]
+E200: their needs,
+E201: fleeing and wandering [Lam 4:15].
+E202: And I take
+E203: to witness
+E204: for myself faithful witnesses [Isa 8:2]
+E205: that I have never seen their words hit the mark.
+E206: If the seer says thus
+E207: of the boy
+E208: who is born,
+E209: that he will prosper his way [Ps 37:7]
+E210: and die a hundred years old [Isa 65:20],
+E211: that the star
+E212: of his aspect will lead him gently [Gen 33:14]
+E213: and guide him forever (*alamot*) [Ps 48:15; the word can be read *al mut*, "unto death"]:
+E214: vanity he opens his mouth [Job 35:16];
+E215: his years will be shortened [Prov 10:27],
+E216: he will not see the second year.
+E217: Now see:
+E218: where is the good
+E219: of this one,
+E220: where is the length
+E221: of days
+E222: of this one?{287}
+E223: And if he says the boy,
+E224: like grass are his days [Ps 103:15],
+E225: and all
+E226: of them are pains [Eccl 2:23],
+E227: few and evil [Gen 47:9];
+E228: his end is
+E229: like a shadow,
+E230: and an evil beast will devour him [Gen 37:20],
+E231: wolves will tear him;
+E232: he is reckoned
+E233: as those
+E234: who were not born
+E235: or who were not [Obad 1:16]:
+E236: he has lied
+E237: to us.
+E238: Like the days
+E239: of a tree are his days [Isa 65:22];
+E240: fat and fresh they will be [Ps 92:15].
+E241: But on the seasons
+E242: of the year there is nothing right
+E243: in his mouth [Ps 5:10].
+E244: If he says thus:
+E245: this year fruits will be dear,
+E246: swollen with famine{288},
+E247: and there will be wrath ⚠23,
+E248: a great famine,
+E249: until a donkey's head is
+E250: at eighty pieces
+E251: of silver [2 Kgs 6:25]:
+E252: the reverse
+E253: of these things,
+E254: grain and bread
+E255: and food very much,
+E256: like spoil
+E257: and plunder,
+E258: great plenty,
+E259: a seah
+E260: of fine flour
+E261: for a shekel [2 Kgs 7:1],
+E262: a goose
+E263: for a zuz{289}.
+E264: If he says thus:
+E265: this year the threshing floors will be filled
+E266: with grain [Joel 2:24],
+E267: and kinds
+E268: of food will multiply:
+E269: this too turns
+E270: to the reverse,
+E271: a year
+E272: of drought [Jer 17:8],
+E273: the grain rots,
+E274: the ground is desolate [Gen 47:19],
+E275: it cries out
+E276: for lack
+E277: of water [Isa 50:2],
+E278: its furrows weep [Job 31:38].
+E279: If he says thus:
+E280: this year will be rainy
+E281: and moisture will prevail,
+E282: a rain
+E283: of showers
+E284: and a rain
+E285: of downpours [Job 37:6],
+E286: an overflowing scourge
+E287: that passes [Isa 28:15],
+E288: and he takes courage
+E289: from this
+E290: and gives his hand
+E291: in silver
+E292: and in a bond:
+E293: it turns out the reverse:
+E294: as the Lord lives,
+E295: there shall be neither dew
+E296: nor rain these years [1 Kgs 17:1].
+E297: And if he says thus:
+E298: this year will be hot,
+E299: the showers will be withheld [Jer 3:3],
+E300: you will see no rain [2 Kgs 3:17],
+E301: no lightning
+E302: and no thunder:
+E303: he has erred
+E304: in his reckoning;
+E305: the earth is ruined [Gen 6:11]
+E306: by a roar
+E307: of waters [Jer 10:13]
+E308: on the day
+E309: of wrath [Ezek 22:24].
+E310: If he says thus:
+E311: over all the earth there will be drought [Hag 1:11],
+E312: a great dryness
+E313: in all the inhabited world:
+E314: it is turned the other way [Esth 9:1],
+E315: we were drowned
+E316: and not dried up{290} [a play on Abaye's words in the note],
+E317: the Lord sat enthroned
+E318: at the flood [Ps 29:10].
+E319: If he says:
+E320: this year the cold will be strong,
+E321: the rain
+E322: and the snow [Isa 55:10],
+E323: and a stormy wind will break forth [Ezek 13:13],
+E324: for I have found Ash [the Bear]
+E325: angry, and Kesil [Orion; also "the fool"]
+E326: in a rage [Job 9:9; Prov 14:16],
+E327: and the constellation ⚠24 Kimah [the Pleiades]
+E328: setting{291}: with his tongue he lies,
+E329: and all the world are witnesses:
+E330: there has never been [Judg 19:30]
+E331: the like
+E332: of this year;
+E333: the season was sweet,
+E334: and behold,
+E335: the time was a time
+E336: of love [Ezek 16:8].
+E337: And if he says thus:
+E338: this year the season will go gently,
+E339: the air will be quiet
+E340: and the weather tempered:
+E341: a lie is
+E342: in his mouth;
+E343: a stormy wind [Ps 55:9]
+E344: from which the depths congealed [Exod 15:8],
+E345: and the unborn
+E346: in their mothers' wombs{292} [who, by the note, curse the flatterer].
+E347: If he says thus:
+E348: this year,
+E349: according to what I sought
+E350: in my cup [Gen 44:5]
+E351: and saw
+E352: in a vision [Num 24:4],
+E353: from heaven,
+E354: peace{293}; all
+E355: of it:
+E356: he who handles the bow [Amos 2:15],
+E357: the dagger
+E358: and the spear{294},
+E359: the fatness
+E360: of his flesh will grow lean [Isa 17:4];
+E361: I saw the wolf
+E362: of the deserts [Jer 5:6]
+E363: and the lamb graze together [Isa 65:25],
+E364: the head
+E365: of this one beside the tail
+E366: of that one [Shabbat 119b];
+E367: tents are
+E368: at ease [Job 12:6]
+E369: in summer
+E370: and in winter,
+E371: in the morning
+E372: and in the evening;
+E373: and nation shall not lift up sword [Isa 2:4]:
+E374: at that hour it is all repented of.
+E375: Every man's sword is against his brother [Ezek 38:21],
+E376: the javelin [Josh 8:18]
+E377: and the weapons ⚠25;
+E378: the daughter rises up against her mother,
+E379: the son despises the father [Mic 7:6];
+E380: they{295} among themselves,
+E381: brothers against brothers,
+E382: this one against
+E383: that one [Eccl 7:14],
+E384: with spears
+E385: and with hand staves [Ezek 39:9],
+E386: with swords
+E387: and with lances [Neh 4:7].
+E388: For so shall it be
+E389: in the midst
+E390: of the land,
+E391: among the peoples [Isa 24:13]:
+E392: every shoulder rubbed bare [Ezek 29:18]
+E393: and every garment rolled
+E394: in blood [Isa 9:4].
+E395: And if he says thus:
+E396: this year wars will be stirred up
+E397: without end [Mal 3:10],
+E398: the king
+E399: of the south
+E400: with the king
+E401: of the north [Dan 11:6],
+E402: the army
+E403: of Pharaoh [Jer 37:11]
+E404: and also the army
+E405: of Persia
+E406: and Media [Esth 1:3];
+E407: as it were,
+E408: new troubles will come
+E409: upon the Jews,
+E410: for I saw Israel
+E411: in my vision scattered
+E412: and plundered:
+E413: all this is nothing [Esth 5:13];
+E414: at that hour there is peace
+E415: in the land [Lev 26:6],
+E416: no man wishes
+E417: to fight,
+E418: nor is he willing;
+E419: this way
+E420: and that [Exod 2:12],
+E421: quiet and security [Isa 32:17],
+E422: with none
+E423: to make afraid [Lev 26:6],
+E424: and joys increase
+E425: in Israel.
+E426: And there are
+E427: among these some
+E428: who err
+E429: in another way
+E430: and deal
+E431: in vanities [Jer 23:16].
+E432: In their opinion they draw down the powers
+E433: of heaven.
+E434: They prepare known times,
+E435: good and strong ones,
+E436: to bring benefit
+E437: and to drive away harms.
+E438: Some of them make the image
+E439: of the moon
+E440: and the image
+E441: of a dragon{296}
+E442: for a burning fever{297},
+E443: and perhaps
+E444: for jaundice [Deut 28:22].
+E445: And there is one
+E446: who makes images
+E447: of haemorrhoids ⚠26 [1 Sam 6:5]
+E448: for the lower parts,
+E449: and the figure
+E450: of a roaring lion
+E451: for disease
+E452: of the kidneys.
+E453: These things are the dust
+E454: of idolatry;
+E455: he who holds
+E456: to them brings an abomination
+E457: into his house [Deut 7:26]
+E458: and an image
+E459: into the Temple court.
+E460: Woe to them,
+E461: for they have strayed [Hos 7:13]
+E462: from the truth,
+E463: erring and leading astray;
+E464: all their labour
+E465: and their toil,
+E466: they are vanity,
+E467: a work
+E468: of delusion [Jer 10:15].
+E469: Their opinion my soul hates [Isa 1:14]
+E470: since I came
+E471: to my understanding
+E472: and my knowledge returned
+E473: to me [Dan 4:31].
+E474: My plea is one;
+E475: therefore I said:
+E476: judgment is God's [Deut 1:17];
+E477: "there is none else besides Him" [Deut 4:35]
+E478: is written{298}.

@@ -1,0 +1,1023 @@
+# Part 8: The men who boast (3)
+# Write the alignment to part-08.align.txt (see scripts/seg_align.py)
+
+======== u1  (73 H, 208 E)
+H1: ויש שיתפאר בחכמת דקדוק ומסורת.
+H2: יקוה ממנה מי"י משכורת
+H3: ובעשותו לרוח משקל
+H4: לחקור בין הבנין הכבד והקל.
+H5: כל היום מביט וצופה
+H6: בעיון דק הדגש והרפה
+H7: האיתנים מוסדו.
+H8: ומקור משחת משלוח ידו.
+H9: אין ממנו דבר נעלם.
+H10: בסתרי אותיות בכל"ם.
+H11: יפטור בשפה ירחיב פה.
+H12: בענין חסרי הפ"א.
+H13: מעולם לא יעצום עלומי בדבר עלולי הלמ"ד והעי"ן.
+H14: עיניו כיונים קרועים בפוך.
+H15: בפלאות הה"א הידיעה ווי"ו ההפוך.
+H16: יגל בהשיגו הפועלים הזרים
+H17: ובילידי נכרים ישפיק.
+H18: ויתבונן בה"א אם הוא נחה או עם מפיק.
+H19: לא ישוהו ימנה וישוי
+H20: בסדר אותיות אהו"י.
+H21: ובטעמי אותיות החך והשפה
+H22: בנה בנין נאה
+H23: אפיק שפה ועייל שפה⟦299⟧
+H24: וסוד אותיות אית"ן.
+H25: בא אליו בדמות נבואה
+H26: יש שפרשו על ידי מלאך⟦300⟧
+H27: והכא תרגימו שידה שדתין.⟦301⟧
+H28: ביוצא ובבודד יש לו סתר וחביון.
+H29: ומחלמיש צור יחזק באותיות הרפיון.
+H30: ואם יסתכל ספרי בן קמחי ובן גאנח.
+H31: ילולי יליל וגנוחי גנח.⟦302⟧
+H32: כמה ראיתי מדקדקים עברים נצים.
+H33: על כלל גדול אמרו מקדמוני המליצים
+H34: בלדד וצופר ואליהוא.
+H35: בענין בגד כפת סמוך ליהוא.
+H36: ומאלו שמתחכמים בכל יום לקרות.
+H37: ולהבין ושום שכל אלו המסורות⟦303⟧
+H38: אלו שסופרים בתורה כמה אותיות.
+H39: שעטנז ג"ץ⟦304⟧ ואותיות תלויות.
+H40: קרי וכתיב חסרות ויתרות⟦305⟧
+H41: ויציאו מזה פירות ופירי פירות.⟦306⟧
+H42: וקצתם בעיניהם חכמים.
+H43: ולהם סודות סתומים.
+H44: במקרא אלו הטעמים⟦307⟧
+H45: אני ראיתי מחלוקת גדולה.
+H46: בענין קדמא ואזלא
+H47: וריב גדול עד שהדם נשפך.
+H48: בענין שופר מהפך.
+H49: ומהם אומרים מעת משה ספרא רבא בישראל קביר⟦308⟧
+H50: לא נהיה סוד עמוק כמו לפני דרגא תביר.
+H51: וכן התחבר יתיב עם מקף.
+H52: רמז אל ישב ולסוף הוקף.⟦309⟧
+H53: וטעם פשטא וזקף קטן.
+H54: הלא הוא כמוס במגלת סתרים בתוך הקיטון⟦310⟧
+H55: יסוד שני גרישין.
+H56: בשלשה אין דורשין⟦311⟧
+H57: ויש תוקף גדול וממשלת.
+H58: בטעם תלשא ושלשלת.
+H59: והיודע סתר טרחא ואתנחתא.
+H60: ינגן בתושבחתא.
+H61: וסוד פזר רביע וזרקא.
+H62: מאיר על חד כחזו ברקא.
+H63: כמה מאלו ראיתי בזמני בחכמות הללו חלוקים.
+H64: בהנה לבדנה העמיקו בפרטים ודקדוקים.
+H65: יגבהו לפי דעתם מאראלים ומצוקים.
+H66: אף על פי שלא ראו אור במלאכה אחרת.
+H67: חשובה ממנה ונבחרת.
+H68: ועל האמת אם בדברים הללו הערות טובות.
+H69: אין לזלזל בתורה בעבורם
+H70: כי הם כקלפות והתורה לכסות.
+H71: היא לבדה תרומם גבר תוליכנו קוממיות.
+H72: דקדוקיה עשר וכבוד
+H73: והללו בערכה דקדוקי עניות.⟦312⟧.
+
+E1: And there is one
+E2: who boasts
+E3: of the science
+E4: of grammar
+E5: and Masorah.
+E6: From it he hopes
+E7: for a reward
+E8: from the Lord [Ruth 2:12].
+E9: And when he makes a weight
+E10: for the wind [Job 28:25],
+E11: to search out [the difference]
+E12: between the heavy
+E13: and the light conjugation (*binyan*),
+E14: all day he looks
+E15: and gazes
+E16: with fine study
+E17: at the dagesh
+E18: and the rafeh.
+E19: The strong ones (*ha-etanim*) are his foundation [Mic 6:2; *etanim* is also the grammarians' name for the letters א, י, ת, נ],
+E20: and the infinitive (*makor*)
+E21: and the corrupt [form]
+E22: (*mashḥat*) are the undertaking
+E23: of his hand [Deut 12:7] ⚠1.
+E24: Nothing is hidden
+E25: from him
+E26: in the secrets
+E27: of the letters ב,
+E28: כ, ל,
+E29: מ ⚠2.
+E30: He opens wide
+E31: with the lip [Ps 22:8],
+E32: he makes the mouth (*peh*) wide [Isa 57:4]
+E33: in the matter
+E34: of the verbs lacking the *pe* (פ"א).
+E35: Never does he shut [his eyes from]
+E36: the hidden things
+E37: in the matter
+E38: of the weak verbs
+E39: of lamed
+E40: and ayin ⚠3.
+E41: His eyes are
+E42: like doves [Song 5:12],
+E43: torn wide
+E44: with paint [Jer 4:30],
+E45: at the wonders
+E46: of the definite he
+E47: and the conversive vav.
+E48: He exults
+E49: when he grasps the strange verbs,
+E50: and is content
+E51: with the children
+E52: of strangers [Isa 2:6; irregular and foreign forms].
+E53: And he considers the he,
+E54: whether it is quiescent
+E55: or with a mappiq.
+E56: Imnah and Ishvi [Gen 46:17]
+E57: do not equal him (*lo yeshavuhu*) [a play on their brother Ishvah]
+E58: in the order
+E59: of the letters א,
+E60: ה, ו,
+E61: י. And
+E62: in the reasons
+E63: of the letters
+E64: of the palate
+E65: and the lip he has built a fine building:
+E66: he brings out a lip
+E67: and brings
+E68: in a lip{299};
+E69: and the secret
+E70: of the letters א,
+E71: י, ת,
+E72: נ came
+E73: to him
+E74: in the likeness
+E75: of prophecy.
+E76: There are those
+E77: who explained:
+E78: by means
+E79: of an angel{300};
+E80: and here they translated *shiddah ve-shiddot* [Eccl 2:8]
+E81: as male
+E82: and female demons{301} [that is, his knowledge comes from demons].
+E83: In the "outgoing"
+E84: and the "isolated" ⚠4 he has a hiding place
+E85: and concealment [Hab 3:4];
+E86: and more
+E87: than flinty rock [Deut 32:13]
+E88: he is strong
+E89: in the letters
+E90: of weakness (*rifyon*).
+E91: And if he looks
+E92: into the books
+E93: of Ben Kimḥi
+E94: and Ibn Janaḥ,
+E95: he wails a wail
+E96: and groans a groan{302} [a play on the name Janaḥ (*Ganaḥ*) and *ganaḥ*, "groaned"].
+E97: How many Hebrew grammarians have I seen quarrelling [Exod 2:13]
+E98: over a great principle
+E99: that the earliest
+E100: of the rhetoricians spoke through Bildad
+E101: and Zophar
+E102: and Elihu,
+E103: on the matter
+E104: of בגד כפת next
+E105: to Jehu ⚠5 [the letters ב, ג, ד, כ, פ, ת lose their dagesh after the letters א, ה, ו, י; the name Elihu (אליהוא) contains Jehu (יהוא)].
+E106: And of these,
+E107: who make themselves wise every day
+E108: to read
+E109: and to understand,
+E110: and giving the sense [Neh 8:8]:
+E111: these are the Masorot{303},
+E112: those who count
+E113: in the Torah how many letters [there are];
+E114: *sha'atnez getz*{304} [the letters that bear crowns],
+E115: and the suspended letters;
+E116: *keri* and *ketiv*,
+E117: defective and plene [spellings]{305};
+E118: and they bring forth
+E119: from this fruits
+E120: and fruits
+E121: of fruits{306}.
+E122: And some
+E123: of them are wise
+E124: in their own eyes [Isa 5:21],
+E125: and they have sealed secrets:
+E126: "in the reading",
+E127: these are the accents{307}.
+E128: I have seen a great dispute
+E129: over the matter
+E130: of *kadma ve-azla*,
+E131: and a great quarrel,
+E132: until blood was shed,
+E133: over the matter
+E134: of *shofar mehuppakh*.
+E135: And some
+E136: of them say
+E137: that since Moses,
+E138: the great scribe
+E139: of Israel,
+E140: was buried{308},
+E141: there has not been a secret
+E142: as deep
+E143: as [what comes]
+E144: before *darga tevir*.
+E145: And likewise *yetiv* joined
+E146: with a *makkaf*:
+E147: a hint
+E148: at a city
+E149: that was settled
+E150: and afterwards surrounded [by a wall]{309} [*yetiv*, "sitting"; *makkaf*, "surrounding"].
+E151: And the reason
+E152: of *pashta*
+E153: and *zakef katan*:
+E154: is it not laid up [Deut 32:34]
+E155: in a scroll
+E156: of secrets within the bedchamber{310}?
+E157: The foundation
+E158: of the two *gerishin*:
+E159: with three one does not expound{311}.
+E160: And there is great strength
+E161: and dominion
+E162: in the accent *telisha*
+E163: and *shalshelet*.
+E164: And he
+E165: who knows the secret
+E166: of *tarḥa*
+E167: and *etnaḥta* will chant
+E168: in praises (*tushbeḥata*) [a word of the Kaddish].
+E169: And the secret
+E170: of *pazer*,
+E171: *revia* and *zarka* shines
+E172: over and above ⚠6,
+E173: like the appearance
+E174: of lightning.
+E175: How many
+E176: of these have I seen
+E177: in my time divided ⚠7
+E178: over these sciences!
+E179: In these alone [Gen 21:29]
+E180: they went deep,
+E181: in particulars
+E182: and minutiae.
+E183: In their own opinion they rise higher
+E184: than the angels (*er'elim*)
+E185: and the righteous (*metzukim*) [Ketubot 104a],
+E186: although they have not seen light [Job 3:16]
+E187: in another craft,
+E188: more important
+E189: and choicer
+E190: than it.
+E191: And in truth,
+E192: even if there are good observations
+E193: in these matters,
+E194: one must not make light
+E195: of the Torah
+E196: on their account,
+E197: for they are
+E198: like husks,
+E199: and the Torah is
+E200: to be covered ⚠8.
+E201: It alone exalts a man
+E202: and leads us upright [Lev 26:13].
+E203: Its minutiae are riches
+E204: and honour [Prov 3:16],
+E205: and these,
+E206: compared with it,
+E207: are the minutiae
+E208: of poverty{312}.
+
+======== u2  (107 H, 285 E)
+H1: ויש שיתפאר בשירים ומליצות.
+H2: בהם ירוץ גדוד
+H3: כל מעיניו בם
+H4: בדעת ובמועצות
+H5: יתגאה ויתימר במשלי חן
+H6: בחמודות המאמר.
+H7: אם חכו ממתקים
+H8: ומדברו נאוה
+H9: כחלי כתם כמן חומר.⟦313⟧
+H10: לעיני בני עמו ירים ראש
+H11: יתיצב כחומה.
+H12: כי ידבר בחידות
+H13: ומשתעו בלשון חכמה⟦314⟧
+H14: לא יערכוהו שרידים וראשי משפחות.
+H15: כי ימהר לדבר צחות
+H16: בבנותו בתים מחוטבים תבנית היכל.
+H17: כמדומה לו ישר אל מלאך ויוכל
+H18: כי ישקל במאזנים אמרי נועם ודברים ערבים
+H19: יחשוב שיפול ארצה מן הצבא ומן הככבים
+H20: וכי יוציא מלבו מלים.
+H21: כיד השיר טובה עלי
+H22: חלי תלים.
+H23: בהם לדעתו יבנה עולם מלא.
+H24: עולם חדש ברוח פיו נעשה
+H25: לבנות ולנטוע אשיותיו ממנו לא יפלא.
+H26: בלשונו ייסדנו יציב דלתיו
+H27: ברוח חן יסך לו את גגו ואת קירותיו,
+H28: ממעל מסולא מצופה בפז זהב
+H29: ומרגניתא תותיה⟦315⟧
+H30: בזה יחשוב ימלך שמו הגדול
+H31: אפשר דנפיש זכותיה⟦316⟧
+H32: יהא שמיה רבא בעלמא דברא כרעותיה.
+H33: על כן יזבח לפניו זבחי הבהבי
+H34: קטרת זרה יקטר למלאכת קסתו.
+H35: זה החולי המגונה המית לפנינו רבים
+H36: הנוגעים בו לא יוכל נקיון
+H37: בנשוכי נחשים ועקרבים
+H38: גם היום בזמננו זה הנהפך כמהפכת זרים.
+H39: מוכים בזה השגעון ותמהון לבב
+H40: אלא שנתמעטו מצדו ונותר מפוזרים.
+H41: השבוש הזה טרדם מן העולם.
+H42: בזה הקנין הפחות נגד פניהם נבונים
+H43: אין על עפר משלם.
+H44: יודע אני מאלו שכל ימיו זריז וחרוץ.
+H45: להריק חניכיו ילידי עטו
+H46: המונים המונים בעמק החרוץ.
+H47: מדעתו עליו הופיע רוח הקדש
+H48: וחזון נפרץ.
+H49: אם יפה יתכון לעשות חרז.
+H50: באלה יקוה להתנחל כסא כבוד
+H51: וישתמש בתגא⟦317⟧
+H52: חכמתו זה תאיר פניו
+H53: ינהור נהוריה כשרגא⟦318⟧
+H54: הלוך וטפוף ילך
+H55: ידקדק בפסועותיו בחוצות עיר ברחובותיה
+H56: עקב צד גודל⟦319⟧
+H57: כיונה נחפה בכסף ואברותיה.
+H58: כי הפלא השם חדוש לו מליצה משונה מחברותיה,
+H59: ואם קן המדות בדרכו יקרא.
+H60: דברים לא שמעתן אזן⟦320⟧
+H61: כלם ברורים זורו ברתת ובטהרה.
+H62: לא כאותן שהורגלו בהמון מליצים
+H63: ונהיגי בני ישראל
+H64: ודלא כטופסי דשטרי.⟦321⟧
+H65: גאה גאה ואמר מי כמוני מורה.
+H66: חכמי העיון לא זכו בעיניו.
+H67: והמלכים רבנן דאקרי מלכי⟦322⟧
+H68: לא עמדו לפניו,
+H69: וכי יקבץ מאלו מליצות נמרצות
+H70: מגלת ספר בכתב רשום.
+H71: חכמי ישראל בעיניו כקליפת השום⟦323⟧
+H72: תמיד ידיו מלאות ממליצות נאות
+H73: אגודות פיתקין.
+H74: ובכל הלילות כמה הוציא בשמן
+H75: עד אשר אותם כרצונו התקין.
+H76: בחוץ ירום ברחובות קריה,
+H77: ואל על יקראם
+H78: לפרסה מליצתו
+H79: להראות העמים והשרים את יפיה.
+H80: ישמיע לאזניו מה שיוציא בפיו⟦324⟧
+H81: אקרא בייאוש ולאו אדעתא⟦325⟧
+H82: ובעת קראו באזני אנשים יהודים
+H83: יאמר בכל שעתא ושעתא.
+H84: אל העומדים לפניו פנו אלי והשמו
+H85: הלא תבינו כמה מעליא הא שמעתא⟦326⟧
+H86: ויצהלו פניו.
+H87: ואמר ברוכים אתם לי"י.
+H88: כי הבנותם עומק עניני,
+H89: ואם החרש יחרישו מפה ומפה.
+H90: מרחה רחה ידבר אלימו באפו.
+H91: ראו קראתי עליכם
+H92: לבקר בין טוב לרע
+H93: תבדילו ותפרישון.
+H94: ואתם תחרישון.
+H95: טעיתי במחשבתי וחזקתי על שכלכם.
+H96: מלאכת תוכי ונקבו לא תבינו
+H97: וחכמה מה לכם.
+H98: כן מנהג האיש הזה וסיעתו
+H99: אין להם אומנות אלא הוא⟦327⟧
+H100: ואם כל זה גאותם וגאונם רחבה ונסב'
+H101: אבירי לב נינהו
+H102: עליהם אמרתי הוי המעמיקים
+H103: ולא בעמקה של הלכה⟦328⟧
+H104: כלו ימיהם במה שאינו לא חכמה ולא מלאכה
+H105: ומותרו לארך הימים הכל בלתי הכלה והחרץ.
+H106: סוד להם כי צללו במים אדירים
+H107: והעלו בידיהם חרס.
+
+E1: And there is one
+E2: who boasts
+E3: of poems
+E4: and figures
+E5: of speech.
+E6: In them he runs through a troop [Ps 18:30];
+E7: all his springs are
+E8: in them [Ps 87:7];
+E9: in knowledge
+E10: and in counsels [Prov 22:20]
+E11: he is proud,
+E12: and he glories [Isa 61:6]
+E13: in graceful proverbs,
+E14: in the delights
+E15: of speech.
+E16: If his mouth is most sweet [Song 5:16]
+E17: and his speech comely [Song 4:3],
+E18: like an ornament
+E19: of fine gold [Prov 25:12],
+E20: like a jewel (*kemin ḥomer*){313},
+E21: before the eyes
+E22: of the sons
+E23: of his people he lifts up the head [Ps 110:7]
+E24: and takes his stand
+E25: like a wall.
+E26: When he speaks
+E27: in riddles
+E28: and his talk is
+E29: in the language
+E30: of wisdom{314},
+E31: the survivors
+E32: and the heads
+E33: of families cannot equal him [Job 28:17].
+E34: When he hastens
+E35: to speak elegantly [Isa 32:4],
+E36: when he builds hewn houses,
+E37: the pattern
+E38: of a palace [Ps 144:12; the verse has *benoteinu*, "our daughters"; here *bivnoto*, "when he builds"; the houses are stanzas],
+E39: it seems
+E40: to him
+E41: that he has striven
+E42: with an angel
+E43: and prevailed [Hos 12:5].
+E44: When he weighs
+E45: in scales [Job 6:2]
+E46: pleasant words [Prov 16:24]
+E47: and sweet words,
+E48: he thinks
+E49: that some
+E50: of the host
+E51: and of the stars will fall
+E52: to the ground [Dan 8:10].
+E53: And when he brings forth words
+E54: from his heart [Job 8:10],
+E55: according to the good hand
+E56: of the song
+E57: upon him [Ezra 7:9; the verse has "the good hand of his God upon him"],
+E58: ornaments of heaps ⚠9,
+E59: with them,
+E60: in his opinion,
+E61: he builds a full world,
+E62: a new world;
+E63: by the breath
+E64: of his mouth [Ps 33:6]
+E65: it is made.
+E66: To build
+E67: and to plant [Jer 1:10]
+E68: its foundations is not too hard
+E69: for him [Deut 17:8].
+E70: With his tongue he founds it
+E71: and sets up its gates [Josh 6:26];
+E72: with a spirit
+E73: of grace [Zech 12:10]
+E74: he covers
+E75: for himself its roof
+E76: and its walls [Exod 30:3];
+E77: above, set
+E78: with fine gold [Lam 4:2],
+E79: overlaid with gold,
+E80: and a pearl beneath it{315}.
+E81: By this he thinks
+E82: that the great Name will reign.
+E83: Is it possible
+E84: that his merit is
+E85: so great?{316}
+E86: "May His great Name ...
+E87: in the world
+E88: that He created according
+E89: to His will" [the Kaddish].
+E90: Therefore he sacrifices
+E91: before it [Hab 1:16]
+E92: the sacrifices
+E93: of my gifts [Hos 8:13],
+E94: he burns strange incense [Exod 30:9]
+E95: to the work
+E96: of his inkhorn [Ezek 9:2].
+E97: This disgraceful sickness has killed many
+E98: before us;
+E99: those who touch it cannot attain innocence [Hos 8:5],
+E100: like those bitten
+E101: by snakes
+E102: and scorpions [Deut 8:15].
+E103: Even today,
+E104: in this our time,
+E105: which is overthrown
+E106: as by strangers [Isa 1:7],
+E107: they are struck
+E108: with this madness
+E109: and confusion
+E110: of heart [Deut 28:28],
+E111: except that they have become fewer
+E112: on its side,
+E113: and the remnant are scattered.
+E114: This error has driven them out
+E115: of the world.
+E116: In this lowly acquisition they are wise
+E117: in their own sight [Isa 5:21];
+E118: upon earth there is not their
+E119: like [Job 41:25].
+E120: I know one
+E121: of these
+E122: who all his days was quick
+E123: and diligent
+E124: to lead out his trained men,
+E125: born of his pen [Gen 14:14; the verse has "born of his house"],
+E126: multitudes, multitudes
+E127: in the valley
+E128: of decision [Joel 4:14].
+E129: In his own opinion the holy spirit shone
+E130: upon him,
+E131: and vision was frequent [1 Sam 3:1],
+E132: if he succeeded
+E133: in making a fine rhyme.
+E134: By these he hopes
+E135: to inherit a throne
+E136: of glory [1 Sam 2:8]
+E137: and to make use
+E138: of the crown{317}.
+E139: His wisdom,
+E140: this lights up his face [Eccl 8:1];
+E141: his light shines
+E142: like a lamp{318}.
+E143: Walking and mincing he goes [Isa 3:16];
+E144: he is precise (*yedakdek*)
+E145: with his steps
+E146: in the streets
+E147: of the city,
+E148: in its squares [Jer 5:1],
+E149: heel beside big toe{319},
+E150: like a dove covered
+E151: with silver,
+E152: and its pinions [Ps 68:14].
+E153: For the Name has made wondrous [Deut 28:59]
+E154: for him the novelty
+E155: of a figure
+E156: of speech different
+E157: from its fellows.
+E158: And if a nest
+E159: of meters chances
+E160: upon him
+E161: in his way [Deut 22:6],
+E162: things that the ear has not heard{320},
+E163: all of them choice,
+E164: winnowed with trembling
+E165: and with purity ⚠10;
+E166: not like those
+E167: that are usual
+E168: among the crowd
+E169: of rhetoricians
+E170: and in the customs
+E171: of the children
+E172: of Israel,
+E173: and not according
+E174: to the forms
+E175: of documents{321}.
+E176: He has triumphed gloriously [Exod 15:1]
+E177: and said:
+E178: Who is a teacher
+E179: like me [Job 36:22]?
+E180: The sages
+E181: of speculation are not pure
+E182: in his eyes [Job 15:15];
+E183: and the kings,
+E184: the rabbis
+E185: who are called kings{322},
+E186: did not stand
+E187: before him.
+E188: And when he collects
+E189: from these forceful [Job 6:25]
+E190: figures a scroll
+E191: of a book [Ps 40:8]
+E192: in inscribed writing [Dan 10:21],
+E193: the sages
+E194: of Israel are
+E195: in his eyes
+E196: like the peel
+E197: of garlic{323}.
+E198: Always his hands are full
+E199: of fine figures,
+E200: bundles of slips;
+E201: and every night,
+E202: how much he spent
+E203: on oil
+E204: until he had arranged them
+E205: as he wished!
+E206: Outside, in the squares [Prov 1:20]
+E207: of the town,
+E208: he is exalted;
+E209: and on high he calls them [Hos 11:7]
+E210: to publish ⚠11 his figure,
+E211: to show the peoples
+E212: and the princes its beauty [Esth 1:11].
+E213: He makes his ears hear what he brings forth
+E214: with his mouth{324}:
+E215: "I will read",
+E216: in despair
+E217: and not knowingly{325} ⚠12.
+E218: And when he reads it
+E219: in the ears
+E220: of Jewish men,
+E221: he says every hour
+E222: to those
+E223: who stand
+E224: before him:
+E225: Turn to me
+E226: and be appalled [Job 21:5];
+E227: do you not understand how excellent this teaching is?{326}
+E228: And his face shines [Ps 104:15],
+E229: and he says:
+E230: Blessed are you
+E231: of the Lord [1 Sam 23:21],
+E232: for you have understood the depth
+E233: of my matters.
+E234: And if they hold their peace altogether [Num 30:15]
+E235: on this side
+E236: and that [Ezek 40:10],
+E237: *moraḥah raḥah* ⚠13 he speaks
+E238: to them
+E239: in his anger [Ps 2:5]:
+E240: See, I have read
+E241: to you,
+E242: to distinguish
+E243: between good
+E244: and bad [Lev 27:33],
+E245: that you may separate
+E246: and set apart,
+E247: and you keep silent [Exod 14:14]!
+E248: I erred
+E249: in my thought
+E250: and relied
+E251: on your understanding.
+E252: The workmanship
+E253: of my inner parts
+E254: and its sockets [Ezek 28:13; the verse has "your tabrets and your pipes"]
+E255: you do not understand;
+E256: and what wisdom have you [Jer 8:9]?
+E257: Such is the custom
+E258: of this man
+E259: and his company:
+E260: they have no craft
+E261: but this{327}.
+E262: And with all this their pride
+E263: and their arrogance is broad
+E264: and winding [Ezek 41:7];
+E265: they are stout
+E266: of heart [Isa 46:12].
+E267: Concerning them I said:
+E268: Woe to those
+E269: who go deep [Isa 29:15],
+E270: and not
+E271: in the depth
+E272: of the halakhah{328}.
+E273: They spent their days
+E274: on what is neither wisdom
+E275: nor craft,
+E276: and its profit
+E277: for length
+E278: of days is all nothing
+E279: but destruction
+E280: and decree [Isa 10:23].
+E281: This is their secret:
+E282: they sank
+E283: in mighty waters [Exod 15:10]
+E284: and brought up potsherds
+E285: in their hands [a talmudic phrase].
+
+======== u3  (95 H, 244 E)
+H1: ויש שיתפאר בחכמת התורה.
+H2: ממרקח התלמוד תבשם
+H3: ועל אפו' ישים קטורה.
+H4: שמשת בהוייתו דאביי ורבא⟦330⟧
+H5: שתא דבשה עם חלבה
+H6: את מתקה ואת תנובתה הטובה.
+H7: ואם יגדל כים עלה על כל אפיקיו
+H8: וישם את הים לחרבה.
+H9: אלה ברוכי י"י המה
+H10: על קיומם ראוי להתפלל.
+H11: בזאת יתהלל המתהלל.
+H12: בו לנצח גוי קדוש יהיה.
+H13: הוא אשר אמרנו בצלו נחיה.
+H14: תורה היא חיינו ואורך ימינו
+H15: ומכירה ברוך
+H16: ויזכה בעולם שכלו טוב ועולם שכלו ארוך⟦331⟧
+H17: אלא שבעונותינו בקצת חכמי תושיה
+H18: ראיתי שערוריה.
+H19: כגפן אדרת צמחו אשכלות מרורות
+H20: לענה בסעיפיה פוריה.
+H21: קצת לומדיה הזילוה
+H22: שמוה לשמה.
+H23: עשאוהו עטרה וקרדום
+H24: לומדים שלא לשמה⟦332⟧
+H25: מהם אשר ללמוד יגש ויקרב
+H26: כדי שישב ראש על מנת שיקרא רב⟦333⟧
+H27: לזרוק מרה בסרבנים⟦334⟧
+H28: דלא מקימי בהימנותא לדינא
+H29: מזמין להו טסקא דהזמנותא.⟦335⟧
+H30: ומהם יושב אוהלים תריסר שני בבי רב⟦336⟧ בחדרים
+H31: ולשנות לא באו ללמוד אלא לקפח בהלכות.⟦337⟧
+H32: ומהם בשחד ישפוט ובמחיר יורה.
+H33: שכר על כל דבור ודבור שהוא מלמד וקורא.
+H34: לקבל פרס כסף מלא
+H35: מילי בדינרי⟦338⟧
+H36: ומהם דתני בעוקצין תליסר מתיבתא⟦339⟧
+H37: עובר זמנו וישיתהו בתה.
+H38: ומהם ברוע מעללם.
+H39: תנאים מבלי עולם⟦340⟧
+H40: ומהם לקנתר לא ידום ולא יחשה.
+H41: ובריבו עביד דינא לנפשיה⟦341⟧
+H42: יבוס קמיו בשוט לשון
+H43: יכם עד החרמה.
+H44: בסלוא דלא מבע דמא⟦342⟧
+H45: ומהם שלומד לפטור עצמו מן המס⟦343⟧
+H46: ועל המחייבו יצעק חמס.
+H47: לאמר חפשי אנכי
+H48: תורה הרבה למדתי⟦344⟧
+H49: וכל ימי בצל החכמה חמדתי וישבתי.
+H50: עליתי במרום התורה
+H51: ולא אפחית מתותי דרגא⟦345⟧
+H52: ואם שכנגדי חלוק עלי⟦346⟧ לאייבני,
+H53: חצי אכלה בו
+H54: כשדי ביה כרגא
+H55: עבד י"י באש יבא
+H56: אנכי עבדא דבי נורא אנא ולא יהיבנא כרגא⟦347⟧
+H57: ומהם שמזייפים תלמודא בגלוי או בהסתר.
+H58: ועושים תורתם פלסתר⟦348⟧
+H59: אסור ומותר כשר ופסול
+H60: הרשום ביד כל נביא וחוזה.
+H61: ישנו את תפקידם
+H62: יחליפו את של זה בזה.
+H63: ראינו מאלה שיודעים את התורה כולה.
+H64: שואלין אותו בכל מקום ומשיב
+H65: ואפילו במסכתא דכלה⟦349⟧
+H66: ויצא עליו קול המולה
+H67: שחזר מחזר בספק אשת איש לקמא
+H68: ולהראות פנים לטעותו נכנס ודחק.
+H69: וכל זה למתן בסתר ושחד בחיק.
+H70: כמהו רבים בהראות חקקי און חוקקים
+H71: והמה חכמים מחוכמים
+H72: בישיבה מחזיקים.
+H73: ומהם דתני ומתני לית ליה שיעורא⟦350⟧
+H74: וכולהו תנויי בנזיקין⟦351⟧
+H75: ויותר רע מזאת המחלה
+H76: בהמצא חכמינו בעיר גדולה.
+H77: שם קהל גדול כאחד מערי הממלכה
+H78: ואינה נוחים זה לזה בהלכה⟦352⟧
+H79: מה שזה מגלה זה מסתיר.
+H80: ומה שזה אוסר זה מתיר
+H81: לא ישאו פנים לאמת הדבר
+H82: ואם כל אחד ידעהו בלבו.
+H83: יודעים רבונם ומתכונים למרוד בו⟦353⟧
+H84: על זה נבכה לחסידים
+H85: תורת אמת היתה בפיהם
+H86: ואל היושר פונים בזמניהם
+H87: עמדו לאותות ולמופתים
+H88: והיו למאורות
+H89: בהעדרם נעדרה האמת
+H90: רודפיה השיגוה
+H91: והשליכוה באחד הבורות.
+H92: ולזה מעט מעט נשתבשו העתים
+H93: ונתקלקלו הדורות.
+H94: ורבו מחלוקות בישראל
+H95: עד שנעשית תורה כשתי תורות.⟦354⟧
+
+E1: And there is one
+E2: who boasts
+E3: of the wisdom
+E4: of the Torah.
+E5: From the perfumery [Song 5:13]
+E6: of the Talmud he is perfumed,
+E7: and on his nose (*appo*) he puts incense [Deut 33:10] ⚠14.
+E8: He served ⚠15
+E9: in the discussions
+E10: of Abaye
+E11: and Rava{330};
+E12: he drank its honey
+E13: with its milk [Song 5:1],
+E14: its sweetness
+E15: and its good fruit [Judg 9:11].
+E16: And if he grows great
+E17: like the sea,
+E18: rises over all his channels [Isa 8:7],
+E19: and makes the sea dry land [Exod 14:21],
+E20: these are the blessed
+E21: of the Lord [Isa 65:23];
+E22: for their survival it is fitting
+E23: to pray.
+E24: In this let him
+E25: who glories glory [Jer 9:23];
+E26: through it a holy nation [Exod 19:6]
+E27: will be forever.
+E28: It is
+E29: that of
+E30: which we said:
+E31: In its shadow we shall live [Lam 4:20].
+E32: The Torah is our life
+E33: and the length
+E34: of our days [Deut 30:20; the evening prayer],
+E35: and he
+E36: who knows it is blessed
+E37: and will merit the world
+E38: that is wholly good
+E39: and the world
+E40: that is wholly long{331}.
+E41: But for our sins,
+E42: among some
+E43: of the sages
+E44: of sound wisdom I have seen a horrible thing [Jer 23:14].
+E45: Like a goodly vine [Ezek 17:8],
+E46: there sprouted clusters
+E47: of bitterness [Deut 32:32],
+E48: wormwood, in its fruitful boughs [Isa 17:6].
+E49: Some of its students have despised it [Lam 1:8];
+E50: they have made it a desolation (*le-shammah*) [Jer 12:11; *le-shammah* sounds like *lishmah*, "for its own sake"].
+E51: They have made it a crown
+E52: and a spade [Avot 4:5],
+E53: studying not
+E54: for its own sake{332}.
+E55: Some of them draw near
+E56: and approach
+E57: to learn
+E58: in order
+E59: to sit
+E60: at the head,
+E61: so as
+E62: to be called Rabbi{333},
+E63: to cast gall
+E64: upon the recalcitrant{334}:
+E65: those who do not keep faith [and come]
+E66: to judgment,
+E67: he summons them
+E68: with a summons-sheet{335}.
+E69: And some
+E70: of them dwell
+E71: in tents [Gen 25:27]
+E72: twelve years
+E73: in the house
+E74: of the master{336},
+E75: in chambers;
+E76: and they came not
+E77: to learn
+E78: and to repeat,
+E79: but to overwhelm [others]
+E80: in the halakhot{337}.
+E81: And some
+E82: of them judge
+E83: for a bribe
+E84: and teach
+E85: for a price [Mic 3:11]:
+E86: a wage
+E87: for every single word
+E88: that he teaches
+E89: and reads,
+E90: to receive a reward
+E91: in full silver [Gen 23:9], [selling]
+E92: words for dinars{338}.
+E93: And some
+E94: of them study [tractate]
+E95: Uktzin in thirteen sessions{339}:
+E96: his time passes,
+E97: and he lays it waste [Isa 5:6].
+E98: And some
+E99: of them,
+E100: by the evil
+E101: of their deeds [Deut 28:20],
+E102: are tannaim
+E103: who destroy the world{340}.
+E104: And some
+E105: of them are not still
+E106: in provoking,
+E107: and do not keep silent;
+E108: in his quarrel he takes the law
+E109: into his own hands{341}.
+E110: He tramples his adversaries [Ps 44:6]
+E111: with the whip
+E112: of the tongue [Job 5:21],
+E113: he smites them
+E114: to destruction [Num 14:45],
+E115: with a thorn
+E116: that draws no blood{342} [that is, the ban].
+E117: And some
+E118: of them learn
+E119: in order
+E120: to exempt themselves
+E121: from the tax{343},
+E122: and against him
+E123: who obliges him he cries out:
+E124: Violence! [Job 19:7],
+E125: saying: I am free;
+E126: I have learned much Torah{344},
+E127: and all my days
+E128: in the shadow
+E129: of wisdom [Eccl 7:12]
+E130: I delighted
+E131: and sat [Song 2:3];
+E132: I have gone up
+E133: to the height
+E134: of the Torah,
+E135: and I will not go down a step below me{345}.
+E136: And if my opponent disagrees
+E137: with me{346}
+E138: so as
+E139: to make me his enemy ⚠16,
+E140: my arrows will consume him [Deut 32:23],
+E141: as when one imposes the poll-tax
+E142: on him ⚠17.
+E143: A servant
+E144: of the Lord!
+E145: With fire He comes [Isa 66:15]:
+E146: "I am a servant
+E147: of the fire-house,
+E148: and I do not pay the poll-tax"{347}.
+E149: And some
+E150: of them falsify the Talmud openly
+E151: or in secret,
+E152: and make their Torah a forgery{348}:
+E153: forbidden and permitted,
+E154: fit and unfit,
+E155: which is recorded
+E156: by the hand
+E157: of every prophet
+E158: and seer [2 Kgs 17:13];
+E159: they change their function,
+E160: they exchange
+E161: that of this one
+E162: for that one.
+E163: We have seen
+E164: of these
+E165: who know the whole Torah,
+E166: one who is asked
+E167: in any place
+E168: and answers,
+E169: even in tractate Kallah{349},
+E170: and a sound
+E171: of tumult [Jer 11:16]
+E172: went out about him,
+E173: that he went back
+E174: and returned [a woman]
+E175: of doubtful married status
+E176: to the first [husband] ⚠18;
+E177: and to give a face
+E178: to his error he entered
+E179: and pressed on;
+E180: and all this
+E181: for a gift
+E182: in secret
+E183: and a bribe
+E184: in the bosom [Prov 21:14].
+E185: Like him there are many
+E186: who make a show
+E187: of decreeing iniquitous decrees [Isa 10:1],
+E188: and they are exceedingly wise [Prov 30:24],
+E189: holding [their seat]
+E190: in the academy.
+E191: And some
+E192: of them study
+E193: and teach
+E194: without limit{350},
+E195: and all their studies are
+E196: in Nezikin{351}.
+E197: And worse
+E198: than this disease is
+E199: when our sages are found
+E200: in a great city,
+E201: where there is a large community,
+E202: like one
+E203: of the royal cities [Josh 10:2],
+E204: and they are not agreeable
+E205: to one another
+E206: in the halakhah{352}:
+E207: what this one reveals
+E208: that one hides,
+E209: and what this one forbids
+E210: that one permits;
+E211: they show no favour
+E212: to the truth
+E213: of the matter,
+E214: even if each one knows it
+E215: in his heart.
+E216: They know their Master
+E217: and intend
+E218: to rebel against Him{353}.
+E219: Over this let us weep
+E220: for the pious:
+E221: the law
+E222: of truth was
+E223: in their mouth [Mal 2:6],
+E224: and they turned
+E225: to uprightness
+E226: in their times;
+E227: they stood
+E228: for signs
+E229: and for wonders [Isa 8:18]
+E230: and were
+E231: for luminaries [Gen 1:15].
+E232: With their absence the truth is lacking [Isa 59:15];
+E233: its pursuers overtook it [Lam 1:3]
+E234: and cast it
+E235: into one
+E236: of the pits [Gen 37:20].
+E237: And through this,
+E238: little by little,
+E239: the times have been confused
+E240: and the generations spoiled,
+E241: and disputes have multiplied
+E242: in Israel,
+E243: until the Torah has become
+E244: like two Torahs{354}.

@@ -1,4 +1,4 @@
-# Even Boḥan: uncertain places in the division into lines (parts 1–6)
+# Even Boḥan: uncertain places in the division into lines (parts 1–9)
 
 One file for the owner: the review notes of the four parts, as the subagents wrote them (09-Dec-2026).
 The notes of part 2 are from the first pass, which also punctuated the Hebrew. The page does not show that
@@ -164,3 +164,46 @@ punctuation now, so in part 2 only the entries that move a line break still matt
 - **u3**: `ובלעדיהם למוקש בקרבה` / `כחזרא. בגבבא דעמרא.[221]` The print's stop after כחזרא cuts the Aramaic phrase; kept on one line as the Aramaic rule says.
 - **u3**: `בתתי לקרות כי תקראנה מגמתי ועשתונתי.` Kept as one line; `בתתי לקרות` could also stand alone (it echoes the rhyme of the line before less than the line after). The English ("when I set myself to read, when my aims ... befall") is unsure here.
 - **u4**: `מפני שוטים שקלקלו לא יאבד[222] אמונתו.` The footnote call is inside the line, after its word, as printed.
+
+---
+
+# Part 07: uncertain line divisions
+
+- **u1**: `יחליט בלבבו כל רז לא אנס ליה` / `וכל תעלומה` / `יש לו עסק בנסתרות[236]` / `בכל פרשה סתומה.` Other division: `וכל תעלומה` at the end of the line before. The English joins "nor any hidden thing" to the line before; the rhyme (תעלומה / סתומה) makes it a short member.
+- **u1**: `כמעט כללים מחכמת המספר` / `בלי ידיעת שרשיהם ופרים` / `למנות עפר הארץ אצלו שריר וקים.` Plain prose without a clear rhyme here; cut at clause boundaries.
+- **u1**: `יאמץ שדבריו על קדש וצבא` / `אמרות טהורות` / `הן הן המרכבה.` Other division: `אמרות טהורות הן הן המרכבה.` on one line. No clear rhyme; the verse fragment (Ps 12:7) is kept alone.
+- **u1**: `כמה מרבה ספרים שלא הרבה חכמה` / `מוסיף חבורים.` Other division: `מוסיף חבורים` at the head of the next line (`מוסיף חבורים הוסיף מכאוב`). The English reads "He who adds compositions adds pain"; the rhyme ספרים / חבורים (with החמורים, העדרים) puts it at the end of a line.
+- **u2**: `מה אני בשכר[262] אתם גם אתם` / `כי לא בחנם מלמדי הורני`. No rhyme; the Talmudic phrase (Nedarim 37a) is kept on one line.
+- **u2**: `בד בבד יהיה,` / `בטחוני בקוני בזאת ההרכבה` / `מחולי זה חיה יחיה` / `עשה ממנו טריה.` The rhyme יהיה / יחיה / טריה / תלויה; the English joins "from this illness" with "he shall surely live", as the line has it.
+- **u2**: `ואם תהיה נפשם צרורה בצרור נקוב` / `או בצרור החיים.` Split for the rhyme עניים / החיים, though the clause is one.
+- **u3**: `בלעדיהן לא ירימו ידים ורגלים` / `לא ירימו ידים ורגלים` / `לא ייטיבו ולא יזידון.` The print repeats `לא ירימו ידים ורגלים` (a dittography; the English has it once). Kept as printed, on its own line.
+- **u3**: `לא ימיש` / `לא לא פסיק סדרא.` The print doubles `לא`; kept. Other division: one line.
+- **u3**: `מן שמיא שלמא[293] כולה` / `תופש הקשת הפגיון והרמח[294]`. The English reads `כולה` as "all of it:" starting the next clause; it can also begin the next line.
+- **u3**: `הם[295] בהם האחים באחים.` The English reads "they{295} among themselves, brothers against brothers"; `הם` may belong to the line before (`בן ינבל אב הם`, as a rhyme on אב?). Kept with the next words, as the English.
+- **u3**: `סברתם שנאה נפשי` / `מאז עמדתי על דעתי` / `ומנדע עלי יתיב` / `טענתי אחת היא` / `על כן אמרתי המשפט לאלהים הוא` / `אין עוד מלבדו כתיב.[298]` Rhyme יתיב / כתיב; the middle lines are short to keep the clauses apart.
+
+---
+
+# Part 08: uncertain line breaks
+
+1. **u1** `ולהבין ושום שכל אלו המסורות[303]` (one line). Other division: break after `שכל` (end of Neh 8:8). One line because `המסורות` rhymes with `לקרות`.
+2. **u1** `מעולם לא יעצום עלומי בדבר עלולי הלמ"ד והעי"ן` (one line, 8 words). Other division: break after `עלומי`. `עלומי` does not rhyme with the run (פוך / ההפוך follows), so it stays with its object.
+3. **u1** `אני ראיתי מחלוקת גדולה.` / `בענין קדמא ואזלא` / `וריב גדול עד שהדם נשפך.` Other division: `אני ראיתי מחלוקת גדולה בענין קדמא ואזלא` on one line. The print's stop after `גדולה` was kept; `גדולה / ואזלא` is a weak rhyme.
+4. **u2** `כיד השיר טובה עלי` / `חלי תלים.` Other division: one line. The English joins "ornaments of heaps" to the next clause; `מלים / תלים` is the rhyme, so `חלי תלים` closes the run.
+5. **u2** `ואם כל זה גאותם וגאונם רחבה ונסב'` / `אבירי לב נינהו`. The print abbreviates `ונסב'` (Ezek 41:7 ונסבה); no clear rhyme here; break by sense.
+6. **u3** `ואם שכנגדי חלוק עלי[346] לאייבני,` / `חצי אכלה בו` / `כשדי ביה כרגא`. The syntax and the English (⚠16, ⚠17) are uncertain; `לאייבני` could open the next line.
+7. **u3** `ומהם יושב אוהלים תריסר שני בבי רב[336] בחדרים` (one line). Other division: `בחדרים` at the start of the next line. The English puts "in chambers" with the first clause.
+
+---
+
+# Part 09: uncertain line divisions
+
+- **u1**: `ובבית אדוננו ההגמון` / `יעשו לי הדור גדולי הבית עקב וטלמון` / `ושלמה ושלמון.` Other: one line up to
+  `הדור`. ההגמון rhymes with וטלמון / ושלמון, so it ends a line, though the print has no stop there.
+- **u2**: `וצבי עדיו לגאון שמו` / `יאמר שאין כמהו` / `יפה המראה ומצבו לפני מלכים יתיצב.` Other: `יאמר שאין כמהו יפה
+  המראה` on one line. The rhyme (שמו / כמהו / יתמהו) ends the line at כמהו; the sense runs on to יפה המראה.
+- **u3**: `לכן אמרתי פרטיהם לא יכלו והזמן יכלה.` / `הריני מכלה מדברותי מקצה ועולה` / `ואם כל היום חצי צדם אורה`.
+  The English ("from here on") reads מקצה ועולה with הריני; the rhyme יכלה / ועולה agrees. Other: ועולה can open
+  the next clause. Also `אין די במליצים לות דמחוו`: the English leaves this phrase partly untranslated (⚠6).
+- **u4**: `איש כלבבו לבשת יגזר.` / `וכשל עזור ונפל עוזר` / `מאן דחמי חמי.[371]`. The rhyme pairs יגזר / עוזר, and
+  חמי / מרחמי; the print has no stop after עוזר. Other: `וכשל עזור ונפל עוזר מאן דחמי חמי` on one line.
