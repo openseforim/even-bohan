@@ -7,7 +7,7 @@ SUBTITLE = "The Touchstone (1322), with an English translation paragraph by para
 EDITION = "Lemberg 1865"
 SCAN_NAME = "the archive.org scan"
 NOTES_HEAD = "<i>Avnei Milluim</i>: the source notes of the 1865 edition, by Joseph Kohen-Zedek"
-REST = "The rest of the book (pp. 7–105 of the Lemberg edition) and the editors' front matter"
+REST = "The rest of the book (pp. 23–105 of the Lemberg edition) and the editors' front matter"
 
 # Page files are the images of the archive.org item evenboankalonymu01qalo (file pNNN = image NNNN of the item's jp2
 # set). The text begins on file p017 = printed page 1, so printed page = file number - 16.
@@ -30,6 +30,18 @@ PARTS = {
         "The call to hear; why he dares to rebuke; he turns the rebuke on himself; the lament over his time; "
         "the soul and the heart, sister and brother",
         _pages(17, 22) + ["p023-1"]),
+    2: ("The address to the heart",
+        "Death is certain and old age has come early; how the heart led him after food, clothes, women, money, "
+        "feasts and honour; the heart's covenant",
+        ["p023+1"] + _pages(24, 30) + ["p031-1"]),
+    3: ("The wish to be a woman",
+        "The loss of being born male; the burdens of a Jewish man; the life he would have as a woman; the prayer "
+        "and the blessing; the folly of joy at sons and grief at daughters",
+        ["p031+1"] + _pages(32, 34) + ["p035-1"]),
+    4: ("The decline of the generation",
+        "A foolish people; the decree in the court above and the lords of the demons; the wise die and the "
+        "fool is honoured",
+        ["p035+1"] + _pages(36, 38) + ["p039-1"]),
 }
 
 ABOUT = """Kalonymus ben Kalonymus ben Meir (born at Arles in 1286, died after 1328), called Maestro Calo, was a
@@ -73,7 +85,7 @@ WORK = {"schema": 1, "slug": "even-bohan", "order": 27, "kind": "translation",
         "title": "Kalonymus ben Kalonymus, *Even Boḥan*", "short_title": "*Even Boḥan*", "title_he": TITLE_HE,
         "author": "Kalonymus ben Kalonymus (1286 – after 1328)",
         "source_lang": "Hebrew",
-        "status_label": "In progress · the opening, pp. 1–7 of 105",
+        "status_label": "In progress · pp. 1–23 of 105",
         "start": "part-01.html", "start_label": "The opening",
         "summary": "A moral satire in rhymed prose on the Jewish society of Provence and Catalonia, written in 1322, "
                    "with an English translation paragraph by paragraph.",
