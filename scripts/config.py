@@ -17,7 +17,7 @@ ITEM = "evenboankalonymu01qalo"
 
 def scan_url(stem):
     """The archive.org book reader counts leaves from 0, as the image files do."""
-    return f"https://archive.org/details/{ITEM}/page/n{int(stem[1:])}/mode/1up"
+    return f"https://archive.org/details/{ITEM}/page/n{int(stem[1:]) - 1}/mode/1up"  # archive.org counts leaves from n0: file p017 is leaf n16
 
 
 def _pages(a, b):
