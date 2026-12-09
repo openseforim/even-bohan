@@ -29,6 +29,9 @@ SEG = ROOT / "data" / "seg"
 sys.path.insert(0, str(Path(__file__).parent))
 import build_site as B  # noqa: E402
 import config as C  # noqa: E402
+import lines  # noqa: E402  (the editor's lines of the Hebrew: data/lines)
+
+LINED = {}  # printed row text -> its lined form (filled by rows_of)
 
 PARTS = {n: {"title": v[0], "stems": v[2]} for n, v in C.PARTS.items()}
 OPEN, CLOSE = "([{⟦", ")]}⟧"
@@ -126,12 +129,60 @@ def rows_of(num):
     en = B.read_blocks(ROOT / "data" / "en" / f"part-{num:02d}.en.txt")
     if len(en) != len(units):
         sys.exit(f"part {num}: {len(units)} Hebrew units, {len(en)} English blocks")
+    lined = lines.load(num)
+    for i, (kind, he) in enumerate(units, 1):
+        lt = lined.get(f"u{i}")
+        if lt and not lines.diff(he, lt):
+            LINED[he] = lt
     return [(f"u{i}", he, x) for i, ((kind, he), x) in enumerate(zip(units, en), 1) if kind == "p"]
 
 
+def lined_cuts(he, lt):
+    """A row with the editor's lines: a Hebrew piece is one line (offsets in the printed row `he`, at the start
+    of the next word, before its page mark if it has one)."""
+    hpos, out, k = lines.scan(he)[1], [], 0
+    ls = [l for l in lt.splitlines() if l.strip()]
+    for l in ls[:-1]:
+        k += len(lines.scan(l)[0])
+        if k < len(hpos):
+            off = hpos[k]
+            m = re.search(r"\{page:p\d{3}\}\s*$", he[:off])
+            out.append(m.start() if m else off)
+    return out
+
+
+CONJ = ("and", "but", "or", "nor", "for", "when", "while", "if", "lest", "until", "before", "after", "that", "which",
+        "who", "whose", "whom", "where", "so", "then", "yet", "because", "since", "though", "like", "as", "than", "to",
+        "with", "without", "in", "on", "from", "by", "upon", "over", "under", "among", "between", "into", "at", "of")
+
+
+def clause_cuts(text):
+    """English of a lined row: a piece may also end after , ; : and after a [reference], and before a conjunction
+    or a preposition (outside brackets and italics). More cuts than needed is harmless: the alignment groups them."""
+    out, depth, ital = [], 0, False
+    for i, c in enumerate(text):
+        if c in OPEN:
+            depth += 1
+        elif c in CLOSE:
+            depth = max(0, depth - 1)
+            if depth == 0 and c == "]" and text[i + 1:i + 2] == " ":
+                out.append(i + 2)
+        elif c == "*" and text[i - 1:i] != ":":
+            ital = not ital
+        elif depth == 0 and not ital:
+            m = re.match(r"[,;:](\{[^}]+\})? (?!\[)", text[i:]) if c in ",;:" else None
+            if m:  # a footnote call after the mark stays with the piece before
+                out.append(i + m.end())
+            elif c == " " and re.match(r"(%s) " % "|".join(CONJ), text[i + 1:]) and text[i + 1:i + 2] != "[":
+                out.append(i + 1)
+    return [k for k in out if k < len(text) and text[k] not in "[{⚠"]
+
+
 def split_row(he, en):
-    hc = merge_short(he, cuts(he, "he"), 4)
+    hc = lined_cuts(he, LINED[he]) if he in LINED else merge_short(he, cuts(he, "he"), 4)
     ec = merge_short(en, cuts(en, "en"), 3)
+    if he in LINED:
+        ec = merge_short(en, sorted(set(cuts(en, "en")) | set(clause_cuts(en))), 2)
     return hc, ec
 
 
@@ -147,6 +198,8 @@ def dump(num):
     for rid, he, en in rows_of(num):
         hc, ec = split_row(he, en)
         hp, ep = pieces(he, hc), pieces(en, ec)
+        if he in LINED:  # show the lined form, " / " for a line break
+            hp = [" / ".join(l.strip() for l in x.splitlines() if l.strip()) for x in lines.pieces(he, LINED[he], hc)]
         nh += len(hp); ne += len(ep)
         out.append(f"======== {rid}  ({len(hp)} H, {len(ep)} E)")
         out += [f"H{i}: {readable(p)}" for i, p in enumerate(hp, 1)]
@@ -213,6 +266,8 @@ def apply(num):
         texts = {rid: (he, en) for rid, he, en in rows_of(num)}
         for rid, x in json.loads(rf.read_text(encoding="utf-8")).items():
             he, en = texts.get(rid, ("", ""))
+            if he in LINED:
+                continue  # a lined row is cut at the editor's lines; the older extra cuts are not needed
             if x["he"] != h(he) or x["en"] != h(en):
                 print(f"{rid}: text changed since seg_refine.py; its extra cuts are not used")
                 continue

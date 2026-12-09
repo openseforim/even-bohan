@@ -63,6 +63,11 @@ the text, with their numbers as printed.</li>
 <li><b>OCR:</b> Kraken, line by line, then checked against the scan by eye. Spelling and abbreviations are as printed.
 The type confuses ה and ח: where the word is certain it is given in its intended form.</li>
 <li><b>Not used as a source:</b> the critical edition of A. M. Habermann (Tel Aviv 1956) is in copyright.</li>
+<li><b>Elsewhere online:</b> Project Ben-Yehuda has two passages of the book in Hebrew:
+<a href="https://benyehuda.org/read/21478" lang="he" dir="rtl">מה טוב גורלה של אשה</a> (the wish to be a woman,
+<a href="part-03.html">Part 3</a> here) and
+<a href="https://benyehuda.org/read/21480" lang="he" dir="rtl">המתפאר ביחוס אבותיו</a> (the man who boasts of his
+ancestors).</li>
 </ul>
 
 <h2>Method</h2>

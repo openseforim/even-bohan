@@ -22,6 +22,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 import config as C  # noqa: E402
 import cite  # noqa: E402  (citations -> Sefaria links, as in the Weiss reader)
+import lines  # noqa: E402  (the editor's punctuation and line division of the Hebrew: data/lines)
 DOCS = ROOT / "docs"
 e = html.escape
 TOK = re.compile(r"\{page:(p\d{3})\}")
@@ -32,7 +33,7 @@ PRINTED = {}  # page file -> printed page number (filled from the checked pages'
 
 sys.path.insert(0, str(ROOT.parent / "openseforim-site" / "tools"))
 import oslib  # noqa: E402  (the shared build library: openseforim-site/tools/oslib.py)
-HEAD = oslib.HEAD
+HEAD = oslib.HEAD_OWN_CSS  # docs/style.css: the verse lines of the Sentences view
 read_blocks, split_spec, italics = oslib.read_blocks, oslib.split_spec, oslib.italics
 seg_hash, seg_split = oslib.seg_hash, oslib.seg_split
 
@@ -151,6 +152,7 @@ def part_page(num):
             sys.exit(f"part {num}: no page image docs/scans/{stem}.jpg; run scripts/make_scans.py")
     rows, cur = [], None
     segs = seg_rows(num)
+    lined = lines.load(num)
     for i, ((kind, h), x) in enumerate(zip(units, en), 1):
         cls = "row head" if kind == "h" else "row"
         starts = [m.group(1) for m in TOK.finditer(h)]
@@ -162,9 +164,18 @@ def part_page(num):
         if sg and (sg["he"] != seg_hash(h) or sg["en"] != seg_hash(x)):
             print(f"part {num}: row u{i} changed since it was aligned; shown as one paragraph (run scripts/seg_align.py)")
             sg = None
+        lt = lined.get(f"u{i}")
+        if lt and lines.diff(h, lt):
+            sys.exit(f"part {num} row u{i}: the lined Hebrew (data/lines) differs from the checked page: {lines.diff(h, lt)}")
+        if lt:
+            cls += " lined"
         if sg:
             hp, ep = seg_split(h, sg["he_cuts"]), seg_split(x, sg["en_cuts"])
-            he_html = " ".join(f'<span class="s" data-s="{k}">{fmt_he(s, None)}</span>' for k, s in enumerate(hp, 1))
+            if lt:  # a pair that holds more than one line: the lines show inside it
+                b, inner = [0] + sg["he_cuts"] + [len(h)], lines.line_cuts(h, lt)
+                hp = ["\n".join(seg_split(h[b[k]:b[k + 1]], [c - b[k] for c in inner if b[k] < c < b[k + 1]]))
+                      for k in range(len(b) - 1)]
+            he_html = " ".join(f'<span class="s" data-s="{k}">{lines.html(fmt_he(s, None))}</span>' for k, s in enumerate(hp, 1))
             en_html = " ".join(f'<span class="s" data-s="{k}">{fmt_en(s, " ".join(ep[:k - 1]))}</span>'
                                for k, s in enumerate(ep, 1))
             cls += " segd"
@@ -183,6 +194,8 @@ def part_page(num):
         sys.exit(f"part {num}: notes missing for ⚠{sorted(marks - set(warn))}")
     warn_rows = "\n".join(f'<li id="n{k}"><a href="#r{k}">⚠{k}</a> <span lang="he" dir="rtl" class="he-inline">{e(v["he"])}</span>'
                           f' — {cite.link(italics(e(v["note"], quote=False)))}</li>' for k, v in warn.items())
+    lined_note = (" With <b>Display → Rows: Sentences</b> the Hebrew shows line by line, each line ending on its "
+                  "rhyme word, beside the English of that line; the division into lines is the editor's.") if lined else ""
     pages = ", ".join(page_label(s) for s in dict.fromkeys(split_spec(x)[0] for x in stems))
     page = HEAD.format(title=f"{e(title)} — {C.SHORT}") + f"""<header class="chapter">
 <nav class="crumb" aria-label="Parts"><span><a href="index.html">All parts</a> · Part {num}</span></nav>
@@ -195,7 +208,7 @@ def part_page(num):
 text, with their numbers as printed. Boxes marked "p. N" in the Hebrew show where a printed page begins; they link to
 {C.SCAN_NAME}, and the <b>Scan</b> button at the top shows the page beside the text. References in
 <span class="ref">[gray brackets]</span> are the translator's. <a class="warn" href="#notes">⚠</a> marks an uncertain
-rendering. The Hebrew was checked against the scan line by line; spelling and abbreviations are as printed.</p>
+rendering. The Hebrew was checked against the scan line by line; spelling and abbreviations are as printed.{lined_note}</p>
 </details>
 </header>
 <main class="prose">

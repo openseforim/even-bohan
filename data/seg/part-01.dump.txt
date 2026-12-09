@@ -1,303 +1,1233 @@
 # Part 1: The opening: the author's apology and his quarrel with his heart
 # Write the alignment to part-01.align.txt (see scripts/seg_align.py)
 
-======== u2  (4 H, 9 E)
-H1: החרשים שמעו רגע אדבר, והעורים הביטו תוכחות אחבר, התמהו ותמהו לרעם גבורותי ארזים אשבר, בהלחמי ביום קרב בצאתי נדודים וחיילים אגבר.
-H2: ארץ ושמים האזינו קולי, מעשה בראשית שיתו לבכם לחילי.
-H3: כי מלאתי עברה כאשה עוברה⟦1⟧ תבער כמו אש קנאתי בעצמותי עצורה, תפיק מזן אל זן עד שאראה גויתי כלה כמדורה.
-H4: מנפש ועד בשר דולקת והולכת בסביבי נתחי תצת ותתלקח, לסלף בוגדים נבהלתי מראות כי אעצום עיני וכי אפקח, נלאתי כלכל חמס ושוד אין לאל ידי שאסיח מדעתי או אשכח, עלה באשם וצחנתם לא יעבירוה עפרות תבלין וכל אבקת רוכל אשר ירקח, לאלה תחלק מליצתי ריב אריב עמהם ועם מעשיהם אתוכח.
+======== u2  (20 H, 66 E)
+H1: החרשים שמעו רגע אדבר,
+H2: והעורים הביטו תוכחות אחבר,
+H3: התמהו ותמהו לרעם גבורותי ארזים אשבר,
+H4: בהלחמי ביום קרב בצאתי נדודים וחיילים אגבר.
+H5: ארץ ושמים האזינו קולי,
+H6: מעשה בראשית שיתו לבכם לחילי.
+H7: כי מלאתי עברה כאשה עוברה⟦1⟧
+H8: תבער כמו אש קנאתי בעצמותי עצורה,
+H9: תפיק מזן אל זן עד שאראה גויתי כלה כמדורה.
+H10: מנפש ועד בשר דולקת והולכת
+H11: בסביבי נתחי תצת ותתלקח,
+H12: לסלף בוגדים נבהלתי מראות
+H13: כי אעצום עיני וכי אפקח,
+H14: נלאתי כלכל חמס ושוד
+H15: אין לאל ידי שאסיח מדעתי או אשכח,
+H16: עלה באשם וצחנתם
+H17: לא יעבירוה עפרות תבלין
+H18: וכל אבקת רוכל אשר ירקח,
+H19: לאלה תחלק מליצתי
+H20: ריב אריב עמהם ועם מעשיהם אתוכח.
 
-E1: Hear, you deaf, for a moment while I speak, and you blind, look [Isa 42:18]: I compose rebukes.
-E2: Be astounded and wonder [Hab 1:5] at the thunder of my mighty deeds [Job 26:14]: I break cedars [Ps 29:5] when I fight on the day of battle [Zech 14:3], when I go out in wanderings ⚠1 and put forth strength [Eccl 10:10].
-E3: Earth and heavens, give ear to my voice; work of creation, set your heart to my might [Ps 48:14].
-E4: For I am filled with wrath like a pregnant woman{1}; my jealousy burns like fire [Ps 79:5], shut up in my bones [Jer 20:9]; it brings forth from kind to kind [Ps 144:13], until I see my whole body like a pyre.
-E5: From soul to flesh [Isa 10:18] it goes on burning; around my limbs it kindles and flares up.
-E6: At the crookedness of the treacherous [Prov 11:3] I am too dismayed to see [Isa 21:3], whether I shut my eyes or open them.
-E7: I am weary of holding in [Jer 20:9] violence and plunder [Jer 6:7]; it is not in my power to put them out of my mind or to forget.
-E8: Their stench has gone up, and their foul smell [Joel 2:20]; no dust of spices will remove it, nor any merchant's powder [Song 3:6] that is compounded.
-E9: To these my discourse is allotted [Num 26:53]: I will surely contend with them, and with their deeds I will dispute.
+E1: Hear, you deaf,
+E2: for a moment
+E3: while I speak,
+E4: and you blind,
+E5: look [Isa 42:18]:
+E6: I compose rebukes.
+E7: Be astounded
+E8: and wonder [Hab 1:5]
+E9: at the thunder
+E10: of my mighty deeds [Job 26:14]:
+E11: I break cedars [Ps 29:5]
+E12: when I fight
+E13: on the day
+E14: of battle [Zech 14:3],
+E15: when I go out
+E16: in wanderings ⚠1
+E17: and put forth strength [Eccl 10:10].
+E18: Earth and heavens,
+E19: give ear
+E20: to my voice;
+E21: work of creation,
+E22: set your heart
+E23: to my might [Ps 48:14].
+E24: For I am filled
+E25: with wrath
+E26: like a pregnant woman{1};
+E27: my jealousy burns
+E28: like fire [Ps 79:5],
+E29: shut up
+E30: in my bones [Jer 20:9];
+E31: it brings forth
+E32: from kind
+E33: to kind [Ps 144:13],
+E34: until I see my whole body
+E35: like a pyre.
+E36: From soul
+E37: to flesh [Isa 10:18]
+E38: it goes
+E39: on burning;
+E40: around my limbs it kindles
+E41: and flares up.
+E42: At the crookedness
+E43: of the treacherous [Prov 11:3]
+E44: I am too dismayed
+E45: to see [Isa 21:3],
+E46: whether I shut my eyes
+E47: or open them.
+E48: I am weary
+E49: of holding
+E50: in [Jer 20:9]
+E51: violence and plunder [Jer 6:7];
+E52: it is not
+E53: in my power
+E54: to put them out
+E55: of my mind
+E56: or to forget.
+E57: Their stench has gone up,
+E58: and their foul smell [Joel 2:20];
+E59: no dust
+E60: of spices will remove it,
+E61: nor any merchant's powder [Song 3:6]
+E62: that is compounded.
+E63: To these my discourse is allotted [Num 26:53]:
+E64: I will surely contend
+E65: with them,
+E66: and with their deeds I will dispute.
 
-======== u3  (3 H, 4 E)
-H1: לזרע יעקב תהו בקשו, לבני ישראל הישרה יעקשו, לעברים העורים המטים עקלקלותם, ליהודים האמללים ונלוזים במעגלותם, חזון הרביתי משא צור חזות קשה וכמה פורעניות, במליצה דמיא לססא⟦2⟧ במאמרים מרים והמה פתיחות חדים כחרב פיות.
-H2: ירדו חדרי בטן ושפוני טמוני לבות וכליות.
-H3: כלי זיני עלי⟦3⟧ חרב וחנית קשת נחושה וקרני ברזל, על עם עברתי אצום לנתוש ולנתוץ לשלח אותו לעזאזל.
+======== u3  (13 H, 45 E)
+H1: לזרע יעקב תהו בקשו,
+H2: לבני ישראל הישרה יעקשו,
+H3: לעברים העורים המטים עקלקלותם,
+H4: ליהודים האמללים ונלוזים במעגלותם,
+H5: חזון הרביתי משא צור
+H6: חזות קשה וכמה פורעניות,
+H7: במליצה דמיא לססא⟦2⟧ במאמרים מרים
+H8: והמה פתיחות חדים כחרב פיות.
+H9: ירדו חדרי בטן ושפוני טמוני לבות וכליות.
+H10: כלי זיני עלי⟦3⟧
+H11: חרב וחנית קשת נחושה וקרני ברזל,
+H12: על עם עברתי אצום לנתוש ולנתוץ
+H13: לשלח אותו לעזאזל.
 
-E1: To the seed of Jacob, who sought emptiness [Isa 45:19]; to the children of Israel, who make crooked all that is straight [Mic 3:9]; to the Hebrews, the blind, who turn aside to their crooked ways [Ps 125:5]; to the Jews, the feeble [Neh 3:34], who are devious in their paths [Prov 2:15]: I have multiplied vision [Hos 12:11], a burden of Tyre [Isa 23:1], a harsh vision [Isa 21:2] and many punishments, in a discourse that is like an awn{2}, in bitter sayings, and they are drawn swords [Ps 55:22], sharp as a two-edged sword [Prov 5:4].
-E2: They go down into the chambers of the belly [Prov 18:8] and the hidden treasures [Deut 33:19] of hearts and kidneys.
-E3: My weapons are upon me{3}: sword and spear, a bow of bronze [Ps 18:35] and horns of iron [1 Kgs 22:11].
-E4: Against the people of my wrath I am charged ⚠2 [Isa 10:6] to uproot and to pull down [Jer 1:10], to send it away to Azazel [Lev 16:10].
+E1: To the seed
+E2: of Jacob,
+E3: who sought emptiness [Isa 45:19];
+E4: to the children
+E5: of Israel,
+E6: who make crooked all
+E7: that is straight [Mic 3:9];
+E8: to the Hebrews,
+E9: the blind,
+E10: who turn aside
+E11: to their crooked ways [Ps 125:5];
+E12: to the Jews,
+E13: the feeble [Neh 3:34],
+E14: who are devious
+E15: in their paths [Prov 2:15]:
+E16: I have multiplied vision [Hos 12:11],
+E17: a burden
+E18: of Tyre [Isa 23:1],
+E19: a harsh vision [Isa 21:2]
+E20: and many punishments,
+E21: in a discourse
+E22: that is
+E23: like an awn{2},
+E24: in bitter sayings,
+E25: and they are drawn swords [Ps 55:22],
+E26: sharp as a two-edged sword [Prov 5:4].
+E27: They go down
+E28: into the chambers
+E29: of the belly [Prov 18:8]
+E30: and the hidden treasures [Deut 33:19]
+E31: of hearts
+E32: and kidneys.
+E33: My weapons are
+E34: upon me{3}:
+E35: sword and spear,
+E36: a bow
+E37: of bronze [Ps 18:35]
+E38: and horns
+E39: of iron [1 Kgs 22:11].
+E40: Against the people
+E41: of my wrath I am charged ⚠2 [Isa 10:6]
+E42: to uproot
+E43: and to pull down [Jer 1:10],
+E44: to send it away
+E45: to Azazel [Lev 16:10].
 
-======== u4  (24 H, 18 E)
-H1: אני טרם אחל התחלות קשות, קודם אספר קדמוניות עד שאגיד חדשות.
-H2: מפריחי נשמות משיבי הרוח מצודדות נפשות.
-H3: אתנצל לכל חכם לב בלבבו יבין במשקולת דעתו.
-H4: אוהב יושר ודן דין אמת לאמתו.
-H5: פן יחסדני שומע לפתח אמרי.
-H6: פן יתן תפלה על חלומותי ועל דברי.
-H7: פן בהכשלי אויבי עלי יגילו ובפידי ישמחו משנאי ומצרי.
-H8: ידעתי אם ארשע לא יזכוני ילדות ושחרות לא יצדיקוני נעורי.
-H9: שמא יטעה בדברי המעמיק סרה והמומים חוקר, שמא מתוכם ילמדו קנאים לשקר⟦4⟧ אולי משגה טעם נכון יקח בהצעתי ולתומו יבא כדוקר.
-H10: אפשר ידינני לחובה מעול וחומץ הרגיל אחר סתרים לבקר.
-H11: ונהם עלי ביום ההוא לאמר ראיתם פלוני בכמה גדולות החל בגאוה בצע אמרתו.
-H12: כאלו גבה מדרגתו או מעלתו.
-H13: הרחיבו פיו לבלי חק ומרחוק מלחמה להריח, כאלו הוא מהראוים להוכיח.
-H14: פושעים וחטאים יחדו המסית והמדיח להמית ולהשמיד בן או תלמיד תבשילו מקדיח⟦5⟧ או מימיו נאמנים לרחוץ צואת האשמים ואת דמיהם ידיח.
-H15: או מפני שהשעה משחקת לו⟦6⟧ וכל אשר יעשה יצליח.
-H16: מה היום מה נשתנה, שהושיב עצמו בראש מרומים וראש פנה.
-H17: מימינו כלי משחיתו ועל שמאלו מגן וצנה.
-H18: מה כחו ומה גבורתו.
-H19: אי זה דרך עבר רוח אלהים לדבר אותו.
-H20: מי הוא זה שבא לרדות⟦7⟧ או להוכיח בשער.
-H21: בדבריו יתנשא כמלך בגדוד כאריה בבהמות יער.
-H22: מה טיבו ומה מעשיו כי יהרהר אחר בני הזמן, כאלו בעיניו הדור יתום וישראל אלמן.
-H23: ובעצמו שער לתקן עוותם שהוא רופא אומן.
-H24: לא יעדר תבלין ולא חסר מכל סמן וסמן כאלו משחו אלהיו שמן ששון מחבריו בינה יתירה ככלכל והימן.
+======== u4  (46 H, 146 E)
+H1: אני טרם אחל התחלות קשות,
+H2: קודם אספר קדמוניות עד שאגיד חדשות.
+H3: מפריחי נשמות משיבי הרוח מצודדות נפשות.
+H4: אתנצל לכל חכם לב
+H5: בלבבו יבין במשקולת דעתו.
+H6: אוהב יושר ודן דין אמת לאמתו.
+H7: פן יחסדני שומע לפתח אמרי.
+H8: פן יתן תפלה על חלומותי ועל דברי.
+H9: פן בהכשלי אויבי עלי יגילו
+H10: ובפידי ישמחו משנאי ומצרי.
+H11: ידעתי אם ארשע לא יזכוני ילדות ושחרות
+H12: לא יצדיקוני נעורי.
+H13: שמא יטעה בדברי המעמיק סרה והמומים חוקר,
+H14: שמא מתוכם ילמדו קנאים לשקר⟦4⟧
+H15: אולי משגה טעם נכון יקח בהצעתי
+H16: ולתומו יבא כדוקר.
+H17: אפשר ידינני לחובה מעול וחומץ
+H18: הרגיל אחר סתרים לבקר.
+H19: ונהם עלי ביום ההוא לאמר
+H20: ראיתם פלוני בכמה גדולות החל
+H21: בגאוה בצע אמרתו.
+H22: כאלו גבה מדרגתו או מעלתו.
+H23: הרחיבו פיו לבלי חק
+H24: ומרחוק מלחמה להריח,
+H25: כאלו הוא מהראוים להוכיח.
+H26: פושעים וחטאים יחדו המסית והמדיח
+H27: להמית ולהשמיד בן או תלמיד תבשילו מקדיח⟦5⟧
+H28: או מימיו נאמנים
+H29: לרחוץ צואת האשמים ואת דמיהם ידיח.
+H30: או מפני שהשעה משחקת לו⟦6⟧
+H31: וכל אשר יעשה יצליח.
+H32: מה היום מה נשתנה,
+H33: שהושיב עצמו בראש מרומים וראש פנה.
+H34: מימינו כלי משחיתו ועל שמאלו מגן וצנה.
+H35: מה כחו ומה גבורתו.
+H36: אי זה דרך עבר רוח אלהים לדבר אותו.
+H37: מי הוא זה שבא לרדות⟦7⟧ או להוכיח בשער.
+H38: בדבריו יתנשא כמלך בגדוד
+H39: כאריה בבהמות יער.
+H40: מה טיבו ומה מעשיו
+H41: כי יהרהר אחר בני הזמן,
+H42: כאלו בעיניו הדור יתום וישראל אלמן.
+H43: ובעצמו שער לתקן עוותם שהוא רופא אומן.
+H44: לא יעדר תבלין ולא חסר מכל סמן וסמן
+H45: כאלו משחו אלהיו שמן ששון מחבריו
+H46: בינה יתירה ככלכל והימן.
 
-E1: Before I begin (beginnings are hard), before I tell of former things, until I declare new things [Isa 42:9] that make souls fly off, bring back the spirit and hunt souls [Ezek 13:20], I will excuse myself to every man of wise heart who understands with his heart [Isa 6:10] by the plumb line of his knowledge, who loves uprightness and judges a judgment that is true to its very truth.
-E2: Lest one who hears put me to shame [Prov 25:10] at the opening of my words; lest he charge folly [Job 1:22] to my dreams and to my words [Gen 37:8]; lest, when I stumble, my enemies exult over me [Ps 13:5], and those who hate me and my foes rejoice at my ruin [Job 31:29].
-E3: I know that if I am in the wrong, childhood and the prime of life [Eccl 11:10] will not acquit me, and my youth will not justify me.
-E4: Perhaps one who goes deep in perversity [Isa 31:6] and searches out blemishes will go astray in my words; perhaps from them zealots will learn to lie{4}.
-E5: Perhaps he will take a sound sense in my exposition for an oversight [Gen 43:12], and what comes in innocence will be like a stabbing ⚠3.
-E6: It may be that an unjust and ruthless man [Ps 71:4], who is used to probing after hidden things, will judge me unfavourably.
-E7: And he will growl over me on that day [Isa 5:30], saying: "Have you seen So-and-so?
-E8: With what great things he has begun!
-E9: In pride he has carried out his word [Lam 2:17], as if his rank or his standing were high.
-E10: He has opened his mouth wide beyond measure [Isa 5:14], to smell the battle from afar [Job 39:25], as if he were one of those fit to rebuke: to put to death and destroy transgressors and sinners together [Isa 1:28], the one who entices and the one who leads astray, the son or disciple who burns his dish{5}; or as if his waters were sure [Isa 33:16], to wash away the filth of the guilty and rinse off their blood [Isa 4:4].
-E11: Or is it because the hour smiles on him{6}, and whatever he does prospers [Ps 1:3]?
-E12: What is today, how is it different, that he has seated himself at the top of the heights [Prov 8:2] and at the head of the corner [Ps 118:22], with his weapon of destruction [Ezek 9:1] at his right, and shield and buckler [Ezek 23:24] at his left?
-E13: What is his strength and what is his might?
-E14: Which way did the spirit of God pass, to speak to him [1 Kgs 22:24]?
-E15: Who is this who has come to chastise{7}, or to reprove in the gate [Amos 5:10]?
-E16: In his words he lifts himself up like a king in a troop [Job 29:25], like a lion among the beasts of the forest [Mic 5:7].
-E17: What is his nature and what are his deeds, that he should find fault with the men of the time, as if in his eyes the generation were orphaned [Chagigah 3b] and Israel widowed [Jer 51:5]?
-E18: And he has reckoned of himself that he will set right their crookedness, that he is a skilled physician; no spice is missing, and he lacks no drug of any kind, as if his God had anointed him with the oil of gladness above his fellows [Ps 45:8], with understanding greater than theirs, like Calcol and Heman [1 Kgs 5:11]."
+E1: Before I begin (beginnings are hard),
+E2: before I tell
+E3: of former things,
+E4: until I declare new things [Isa 42:9]
+E5: that make souls fly off,
+E6: bring back the spirit
+E7: and hunt souls [Ezek 13:20],
+E8: I will excuse myself
+E9: to every man
+E10: of wise heart
+E11: who understands
+E12: with his heart [Isa 6:10]
+E13: by the plumb line
+E14: of his knowledge,
+E15: who loves uprightness
+E16: and judges a judgment
+E17: that is true
+E18: to its very truth.
+E19: Lest one
+E20: who hears put me
+E21: to shame [Prov 25:10]
+E22: at the opening
+E23: of my words;
+E24: lest he charge folly [Job 1:22]
+E25: to my dreams
+E26: and to my words [Gen 37:8];
+E27: lest, when I stumble,
+E28: my enemies exult
+E29: over me [Ps 13:5],
+E30: and those
+E31: who hate me
+E32: and my foes rejoice
+E33: at my ruin [Job 31:29].
+E34: I know
+E35: that if I am
+E36: in the wrong,
+E37: childhood and the prime
+E38: of life [Eccl 11:10]
+E39: will not acquit me,
+E40: and my youth will not justify me.
+E41: Perhaps one
+E42: who goes deep
+E43: in perversity [Isa 31:6]
+E44: and searches out blemishes will go astray
+E45: in my words;
+E46: perhaps from them zealots will learn
+E47: to lie{4}.
+E48: Perhaps he will take a sound sense
+E49: in my exposition
+E50: for an oversight [Gen 43:12],
+E51: and what comes
+E52: in innocence will be
+E53: like a stabbing ⚠3.
+E54: It may be
+E55: that an unjust
+E56: and ruthless man [Ps 71:4],
+E57: who is used
+E58: to probing
+E59: after hidden things,
+E60: will judge me unfavourably.
+E61: And he will growl
+E62: over me
+E63: on that day [Isa 5:30],
+E64: saying: "Have you seen So-and-so?
+E65: With what great things he has begun!
+E66: In pride he has carried out his word [Lam 2:17],
+E67: as if his rank
+E68: or his standing were high.
+E69: He has opened his mouth wide beyond measure [Isa 5:14],
+E70: to smell the battle
+E71: from afar [Job 39:25],
+E72: as if he were one
+E73: of those fit
+E74: to rebuke:
+E75: to put
+E76: to death
+E77: and destroy transgressors
+E78: and sinners together [Isa 1:28],
+E79: the one
+E80: who entices
+E81: and the one
+E82: who leads astray,
+E83: the son
+E84: or disciple
+E85: who burns his dish{5};
+E86: or as
+E87: if his waters were sure [Isa 33:16],
+E88: to wash away the filth
+E89: of the guilty
+E90: and rinse off their blood [Isa 4:4].
+E91: Or is it
+E92: because the hour smiles
+E93: on him{6},
+E94: and whatever he does prospers [Ps 1:3]?
+E95: What is today,
+E96: how is it different,
+E97: that he has seated himself
+E98: at the top
+E99: of the heights [Prov 8:2]
+E100: and at the head
+E101: of the corner [Ps 118:22],
+E102: with his weapon
+E103: of destruction [Ezek 9:1]
+E104: at his right,
+E105: and shield
+E106: and buckler [Ezek 23:24]
+E107: at his left?
+E108: What is his strength
+E109: and what is his might?
+E110: Which way did the spirit
+E111: of God pass,
+E112: to speak
+E113: to him [1 Kgs 22:24]?
+E114: Who is this
+E115: who has come
+E116: to chastise{7},
+E117: or to reprove
+E118: in the gate [Amos 5:10]?
+E119: In his words he lifts himself up
+E120: like a king
+E121: in a troop [Job 29:25],
+E122: like a lion
+E123: among the beasts
+E124: of the forest [Mic 5:7].
+E125: What is his nature
+E126: and what are his deeds,
+E127: that he should find fault
+E128: with the men
+E129: of the time,
+E130: as if
+E131: in his eyes the generation were orphaned [Chagigah 3b]
+E132: and Israel widowed [Jer 51:5]?
+E133: And he has reckoned
+E134: of himself
+E135: that he will set right their crookedness,
+E136: that he is a skilled physician;
+E137: no spice is missing,
+E138: and he lacks no drug
+E139: of any kind,
+E140: as if his God had anointed him
+E141: with the oil
+E142: of gladness above his fellows [Ps 45:8],
+E143: with understanding greater
+E144: than theirs,
+E145: like Calcol
+E146: and Heman [1 Kgs 5:11]."
 
-======== u5  (10 H, 6 E)
+======== u5  (18 H, 50 E)
 H1: הן כל אלה ראתה עיני כי כפי הנראה.
 H2: כל שומע ישום וישתאה.
 H3: חסר משוגעים יחשבני או גס הרוח וגאה.
-H4: זחלתי ואירא פן תקראנה אותי לזות שפתים, דבת עם לא יגורו מפני איש ואם יעלה שיאו לשמים.
-H5: לתת מום באדם לעות אותו בריבו, ואם יגביה כנשר או ישים עבים רכובו.
-H6: ואולם בעבור זאת, להסיר מעלי תלונות עזות.
-H7: אצטרך להתנצלות. לבל אשים אשם נפשי ולא ייחסו לי גורל הסכלות.
-H8: השומע ישמע הולך נכוחו הבוחן האמת והשקר החיוב והשוללות.
-H9: אהה חדל יחדל לעברת זדון או מפני הוללות.
-H10: לא אקריב משפחות לגברים בקהל אשוע דרך כללות.
+H4: זחלתי ואירא פן תקראנה אותי לזות שפתים,
+H5: דבת עם לא יגורו מפני איש
+H6: ואם יעלה שיאו לשמים.
+H7: לתת מום באדם לעות אותו בריבו,
+H8: ואם יגביה כנשר או ישים עבים רכובו.
+H9: ואולם בעבור זאת,
+H10: להסיר מעלי תלונות עזות.
+H11: אצטרך להתנצלות.
+H12: לבל אשים אשם נפשי
+H13: ולא ייחסו לי גורל הסכלות.
+H14: השומע ישמע הולך נכוחו
+H15: הבוחן האמת והשקר החיוב והשוללות.
+H16: אהה חדל יחדל לעברת זדון או מפני הוללות.
+H17: לא אקריב משפחות לגברים
+H18: בקהל אשוע דרך כללות.
 
-E1: Behold, my eye has seen all this [Job 13:1]: that, as it seems, everyone who hears will be appalled and astonished; he will count me among the madmen [1 Sam 21:16], or as coarse of spirit and proud.
-E2: I shrank back and was afraid [Job 32:6], lest crooked lips [Prov 4:24] come upon me, the slander of people [Ezek 36:3] who do not fear any man [Deut 1:17], even if his height goes up to the heavens [Job 20:6]: [they are ready] to put a blemish on a man [Lev 24:20], to subvert him in his cause [Lam 3:36], even if he soars like the eagle [Obad 1:4] or makes the clouds his chariot [Ps 104:3].
-E3: But for this very reason [Exod 9:16], to remove from me fierce complaints, I need an apology, so that I do not make my soul guilty [Isa 53:10] and the lot of folly is not ascribed to me.
-E4: Let him hear who will hear [Ezek 3:27], who walks in his uprightness [Isa 57:2], who tests truth and falsehood, affirmation and negation.
-E5: Alas, he who forbears will forbear ⚠4, from arrogant wrath [Prov 21:24] or out of madness.
-E6: I will not bring the families near man by man [Josh 7:17]; I cry out in the assembly [Job 30:28] in a general way.
+E1: Behold, my eye has seen all this [Job 13:1]:
+E2: that, as it seems,
+E3: everyone who hears will be appalled
+E4: and astonished;
+E5: he will count me
+E6: among the madmen [1 Sam 21:16],
+E7: or as coarse
+E8: of spirit
+E9: and proud.
+E10: I shrank back
+E11: and was afraid [Job 32:6],
+E12: lest crooked lips [Prov 4:24]
+E13: come upon me,
+E14: the slander
+E15: of people [Ezek 36:3]
+E16: who do not fear any man [Deut 1:17],
+E17: even if his height goes up
+E18: to the heavens [Job 20:6]: [they are ready]
+E19: to put a blemish
+E20: on a man [Lev 24:20],
+E21: to subvert him
+E22: in his cause [Lam 3:36],
+E23: even if he soars
+E24: like the eagle [Obad 1:4]
+E25: or makes the clouds his chariot [Ps 104:3].
+E26: But for this very reason [Exod 9:16],
+E27: to remove
+E28: from me fierce complaints,
+E29: I need an apology,
+E30: so that I do not make my soul guilty [Isa 53:10]
+E31: and the lot
+E32: of folly is not ascribed
+E33: to me.
+E34: Let him hear
+E35: who will hear [Ezek 3:27],
+E36: who walks
+E37: in his uprightness [Isa 57:2],
+E38: who tests truth
+E39: and falsehood,
+E40: affirmation and negation.
+E41: Alas, he
+E42: who forbears will forbear ⚠4,
+E43: from arrogant wrath [Prov 21:24]
+E44: or out
+E45: of madness.
+E46: I will not bring the families near man
+E47: by man [Josh 7:17];
+E48: I cry out
+E49: in the assembly [Job 30:28]
+E50: in a general way.
 
-======== u6  (54 H, 40 E)
-H1: רודפי צדק אתם רעי מנעורי עד הלום ברחתי מהגאוה ובחרתי השפלות ואף כי היום אראה אומתנו היורדת היא עד עפר ספות גלות על גלות לא עדיתי גאון וגובה בתחילת דברי.
-H2: ליתרוני על זולתי או דעדיפנא מחבירי⟦8⟧ לא עוררני ולא היתה נסבה.
-H3: לכבודי ולכבוד בית אבא⟦9⟧ לא לתורה למדתי ולמעשים טובים שבידי.
-H4: לא הוחזקתי כן בשכני ולא כן אנכי עמדי.
-H5: לא מפני כסף וזהב לבבי בקרבי ירהב.
-H6: אללי לי אללי. כי אזל מכלי.
-H7: גם לא באתי ליטול עטרה לעצמי.
-H8: ולמען ספר שמי. והנה מארץ שפל מקומי.
-H9: חלילה לי מחטוא להוכיח משחית ומחבל.
-H10: או צור ישועתי מנבל.
-H11: ומי יתן והייתי מהראויים תוכחת לקבל.
-H12: לא לבשתי מלבוש יארך ממני ומדים לא כמדתי.
-H13: פן בצעדי יפילוני אכשל בהליכתי.
-H14: לא בעינא מסאנא דרב מכרעי⟦10⟧ פן יתקלסו בי אחוזת מרעי.
-H15: כללו של דבר לא נתכונתי להרבות תוכחות בדברי צחות ואמרי שפר, רק להכלים עצמי ואת רעי עמי בלהן וזעון ועיפה ועפר.
-H16: אתי בדומים לי שואפי הרוח ורועי אפר.
-H17: לי ולהם אשים דברתי ורוע מעללנו אומר עם הספר.
-H18: אנחנו היודעים בדברי הבאי המצפצפים והמהגים.
-H19: המבלים ימיהם אכול ושתה בתענוגים.
-H20: ועושים כל ימיהם כחגים⟦11⟧ ואחרי שהבדילנו משאר עממין.
-H21: חונן הדעת יהב חכמתא לחכימין.
-H22: במה שחלק לנו בינה מענוה.
-H23: לו הואלנו ונשב בחדר משכיות ספון בארז שטה.
-H24: בקרן זויות בירכתי האהל בפאת מטה.
-H25: לדרוש ולתור בחכמה. הצלנו והצגנו אלמה.
-H26: וגם בין העמרים ערמה.
-H27: ואולי כרי גבוה ותלול.
-H28: ועתה למנות ימינו כן נודע בחשך ילכו אחד לאחד ימסו כמו מים כמו שבלול.
-H29: זה העם נבל ולא חכם אני והם היינו לעם אחד עם הדומים לחמור.⟦12⟧ אליהם מלאתי מלין תטופנה שפתי לענה וידי נטפו מר.
-H30: כי בהם החלותי מראש בי ובהם אגמור.
-H31: לכן סעיפי ישיבוני לבלתי אשוה בנזק זרים, יסרוני כליותי לבל אצר צרת אחרים.
-H32: טוב כי תיקר נפשי בעיני היא לבדה כסותי ושמלתי.
-H33: בחייה חיי במותה מיתתי.
-H34: עתה היכול אוכל לתקן עותתי.
-H35: אעשה אך אני לביתי.
-H36: ומה לי ולהם צמתו בבור חיי וכל אחד יגירני בחרמו.
-H37: הנני פורש מהם אם הימין וישמאילו כל אחד יחוש לעצמו.
-H38: אינהו בדידהו⟦13⟧ כנוח עליהם רוח בער.
-H39: ושאג ויכהו בשלי אני דואג ומצטער.
-H40: כי נותרתי ערום לבי יסער או לנפשי גמלה לי הרעה.
-H41: אבוי ללב כסיל ימין ושמאל שמני רק זועה.
-H42: לכן ריב אל לבי אריב.
-H43: שמני שומם ואותי החריב.
-H44: על קלקולו לערב אלין בכי אאנח בבקרים.
-H45: אעשה לי מספד תמרורים.
-H46: לאמר ישמעו העורים. שברורי ברורי בכסי חורי⟦14⟧ במשתה היין כי כן יעשו הבחורים.
-H47: משום ונוסרו ממני יראו הנצנים נושבים עלי תלם.
-H48: אשר חננם השם הבנה ויכולת לעלות במדרגות הסולם.
-H49: בטרם יעלה ענן מנוחתם וסר צלם.
-H50: ולאט הזמן יטה לארץ מנלם.
-H51: יבינו לאחריתם לבל יקרם כמו לי מקרה הכסיל ואני מוסר לכלם.
-H52: אולי בריבי יכנע לבבי הערל בן נעוה.
-H53: או יבטל עבודה זרה שלו יקוץ ויגער בהבלי התאוה.
-H54: אולי ישוב ונחם מלכת ארחות עקלקלות אולי יש תקוה.
+======== u6  (100 H, 281 E)
+H1: רודפי צדק אתם רעי
+H2: מנעורי עד הלום ברחתי מהגאוה ובחרתי השפלות
+H3: ואף כי היום אראה אומתנו היורדת היא עד עפר
+H4: ספות גלות על גלות
+H5: לא עדיתי גאון וגובה בתחילת דברי.
+H6: ליתרוני על זולתי או דעדיפנא מחבירי⟦8⟧
+H7: לא עוררני ולא היתה נסבה.
+H8: לכבודי ולכבוד בית אבא⟦9⟧
+H9: לא לתורה למדתי ולמעשים טובים שבידי.
+H10: לא הוחזקתי כן בשכני ולא כן אנכי עמדי.
+H11: לא מפני כסף וזהב לבבי בקרבי ירהב.
+H12: אללי לי אללי.
+H13: כי אזל מכלי.
+H14: גם לא באתי ליטול עטרה לעצמי.
+H15: ולמען ספר שמי.
+H16: והנה מארץ שפל מקומי.
+H17: חלילה לי מחטוא להוכיח משחית ומחבל.
+H18: או צור ישועתי מנבל.
+H19: ומי יתן והייתי מהראויים תוכחת לקבל.
+H20: לא לבשתי מלבוש יארך ממני
+H21: ומדים לא כמדתי.
+H22: פן בצעדי יפילוני אכשל בהליכתי.
+H23: לא בעינא מסאנא דרב מכרעי⟦10⟧
+H24: פן יתקלסו בי אחוזת מרעי.
+H25: כללו של דבר
+H26: לא נתכונתי להרבות תוכחות
+H27: בדברי צחות ואמרי שפר,
+H28: רק להכלים עצמי ואת רעי עמי
+H29: בלהן וזעון ועיפה ועפר.
+H30: אתי בדומים לי
+H31: שואפי הרוח ורועי אפר.
+H32: לי ולהם אשים דברתי
+H33: ורוע מעללנו אומר עם הספר.
+H34: אנחנו היודעים בדברי הבאי
+H35: המצפצפים והמהגים.
+H36: המבלים ימיהם אכול ושתה בתענוגים.
+H37: ועושים כל ימיהם כחגים⟦11⟧
+H38: ואחרי שהבדילנו משאר עממין.
+H39: חונן הדעת יהב חכמתא לחכימין.
+H40: במה שחלק לנו בינה מענוה.
+H41: לו הואלנו ונשב בחדר משכיות
+H42: ספון בארז שטה.
+H43: בקרן זויות בירכתי האהל בפאת מטה.
+H44: לדרוש ולתור בחכמה.
+H45: הצלנו והצגנו אלמה.
+H46: וגם בין העמרים ערמה.
+H47: ואולי כרי גבוה ותלול.
+H48: ועתה למנות ימינו כן נודע
+H49: בחשך ילכו אחד לאחד
+H50: ימסו כמו מים כמו שבלול.
+H51: זה העם נבל ולא חכם
+H52: אני והם היינו לעם אחד
+H53: עם הדומים לחמור.⟦12⟧
+H54: אליהם מלאתי מלין
+H55: תטופנה שפתי לענה וידי נטפו מר.
+H56: כי בהם החלותי מראש בי ובהם אגמור.
+H57: לכן סעיפי ישיבוני לבלתי אשוה בנזק זרים,
+H58: יסרוני כליותי לבל אצר צרת אחרים.
+H59: טוב כי תיקר נפשי בעיני
+H60: היא לבדה כסותי ושמלתי.
+H61: בחייה חיי במותה מיתתי.
+H62: עתה היכול אוכל לתקן עותתי.
+H63: אעשה אך אני לביתי.
+H64: ומה לי ולהם
+H65: צמתו בבור חיי
+H66: וכל אחד יגירני בחרמו.
+H67: הנני פורש מהם
+H68: אם הימין וישמאילו
+H69: כל אחד יחוש לעצמו.
+H70: אינהו בדידהו⟦13⟧
+H71: כנוח עליהם רוח בער.
+H72: ושאג ויכהו
+H73: בשלי אני דואג ומצטער.
+H74: כי נותרתי ערום לבי יסער
+H75: או לנפשי גמלה לי הרעה.
+H76: אבוי ללב כסיל
+H77: ימין ושמאל שמני רק זועה.
+H78: לכן ריב אל לבי אריב.
+H79: שמני שומם ואותי החריב.
+H80: על קלקולו לערב אלין בכי
+H81: אאנח בבקרים.
+H82: אעשה לי מספד תמרורים.
+H83: לאמר ישמעו העורים.
+H84: שברורי ברורי בכסי חורי⟦14⟧
+H85: במשתה היין כי כן יעשו הבחורים.
+H86: משום ונוסרו ממני
+H87: יראו הנצנים נושבים עלי תלם.
+H88: אשר חננם השם הבנה ויכולת
+H89: לעלות במדרגות הסולם.
+H90: בטרם יעלה ענן מנוחתם וסר צלם.
+H91: ולאט הזמן יטה לארץ מנלם.
+H92: יבינו לאחריתם
+H93: לבל יקרם כמו לי מקרה הכסיל
+H94: ואני מוסר לכלם.
+H95: אולי בריבי יכנע לבבי הערל
+H96: בן נעוה.
+H97: או יבטל עבודה זרה שלו
+H98: יקוץ ויגער בהבלי התאוה.
+H99: אולי ישוב ונחם מלכת ארחות עקלקלות
+H100: אולי יש תקוה.
 
-E1: You who pursue righteousness [Isa 51:1], my friends: from my youth until now I have fled from pride and chosen lowliness, and all the more today, when I see our nation, which goes down to the dust [Megillah 16a], adding exile to exile [Isa 30:1].
-E2: I did not deck myself with majesty and loftiness [Job 40:10] at the beginning of my words.
-E3: No advantage of mine over another, nor that I am better than my fellow{8}, roused me or was the cause [1 Kgs 12:15]: not my honour or the honour of my father's house{9}, not the Torah that I have learned or the good deeds that are in my hand.
-E4: I have not been held to be such among my neighbours, and I am not so with myself [Job 9:35].
-E5: It is not on account of silver and gold that my heart swells within me.
-E6: Woe is me, woe [Mic 7:1], for it is gone from my vessels [1 Sam 9:7].
-E7: Nor have I come to take a crown for myself, and so that my name be told [Exod 9:16]; see, my place is of the low land.
-E8: Far be it from me to sin [1 Sam 12:23] by rebuking one who destroys and ruins, or one who scorns the Rock of my salvation [Deut 32:15].
-E9: Would that I were among those fit to receive rebuke!
-E10: I have not put on a garment longer than I am, nor clothes that are not of my measure, lest they trip me in my steps and I stumble in my walking.
-E11: I do not want a shoe that is larger than my foot{10}, lest the company of my friends [Gen 26:26] make sport of me.
-E12: The sum of the matter: I did not mean to multiply rebukes in elegant words and fair sayings [Gen 49:21], but only to put to shame myself, and my friends with me, with Bilhan and Zaavan, Ephah and Epher [Gen 36:27; 1 Chr 1:33; the names are used for their sound: terror (*behalah*) and trembling (*zeva'ah*), gloom (*eifah*) and dust (*afar*)].
-E13: With me, among those like me, who pant after wind [Jer 14:6] and feed on ashes [Isa 44:20]: to me and to them I address my speech [Job 5:8], and the evil of our deeds I tell in the book [Esth 9:25].
-E14: We are the ones who are knowing in idle talk, who chirp and mutter [Isa 8:19], who wear out their days in eating and drinking [Isa 22:13], in pleasures, and make all their days like festivals{11}.
-E15: And this after He set us apart from the other nations, He who graciously gives knowledge, who gives wisdom to the wise [Dan 2:21], in that He allotted to us understanding ⚠5.
-E16: If only we had been content to sit [Josh 7:7] in a chamber of images [Ezek 8:12], panelled with cedar [Jer 22:14] and acacia, in a corner, in the far end of the tent, at the corner of a couch [Amos 3:12], to seek and to search out by wisdom [Eccl 1:13]: we would have saved and set up a sheaf, and even among the sheaves [Ruth 2:15] a heap, and perhaps a pile high and lofty [Ezek 17:22].
-E17: But now, as to numbering our days, this much is known [Ps 90:12]: they go in darkness one by one; they melt away like water [Ps 58:8], like a snail [Ps 58:9].
-E18: This is the people foolish and not wise [Deut 32:6]; I and they have become one people [Gen 34:16], a people who are like the donkey{12}.
-E19: Toward them I am full of words [Job 32:18]; my lips drip [Prov 5:3] wormwood, and my hands drip myrrh [Song 5:5; *mor*, "myrrh", is read as *mar*, "bitterness"].
-E20: For with them I began at the first; with me and with them I will finish.
-E21: Therefore my thoughts answer me [Job 20:2] that I should not set a value on the damage of strangers [Esth 7:4]; my kidneys chasten me [Ps 16:7] not to be distressed with the distress of others.
-E22: It is good that my own soul be precious in my eyes [1 Sam 26:21]; it alone is my covering and my garment [Exod 22:26].
-E23: In its life is my life, in its death my death.
-E24: Now, am I at all able [Num 22:38] to set right the wrong done to me [Lam 3:59]?
-E25: Let me provide only for my own house [Gen 30:30].
-E26: And what have I to do with them?
-E27: They have cut off my life in the pit [Lam 3:53], and each one drags me in his net [Hab 1:15].
-E28: See, I separate from them; whether they go to the right or go to the left [Gen 13:9], let each one care for himself.
-E29: They with theirs{13}, when a spirit of burning [Isa 4:4] comes to rest on them; and let it roar and strike him ⚠6: I am anxious and grieved for what is mine.
-E30: For I am left naked; my heart is in a storm [2 Kgs 6:11]; woe ⚠7 to my soul, for it has dealt evil to me [Isa 3:9].
-E31: Alas [Prov 23:29] for the heart of a fool [Eccl 10:2]: to the right and to the left it has made me nothing but a horror [Isa 28:19].
-E32: Therefore I will bring my quarrel against my heart.
-E33: It has made me desolate [Lam 3:11], and me it has laid waste.
-E34: Over its ruin I lodge at evening in weeping [Ps 30:6]; I sigh in the mornings.
-E35: I will make for myself a bitter lamentation [Jer 6:26], to say: Let the blind hear.
-E36: *Shavrurei, berurei*, in white cups{14}, at the banquet of wine [Esth 5:6], for so the young men do [Judg 14:10].
-E37: For the sake of "that they may take warning" [Ezek 23:48] from me, let the blossoms [Song 2:12] see, those settled on the furrow ⚠8, whom God has graced with understanding and with the ability to go up the steps of the ladder, before the cloud of their rest lifts and their shade departs [Num 14:9], and time slowly bends their gain to the ground [Job 15:29].
-E38: Let them consider their latter end [Deut 32:29], so that there does not befall them, as it befell me, the fate of the fool [Eccl 2:15]; and I am a chastisement to them all [Hos 5:2].
-E39: Perhaps by my quarrel my uncircumcised heart will be humbled [Lev 26:41], that son of perversity [1 Sam 20:30]; or it will give up its idolatry, will loathe and rebuke the vanities of desire.
-E40: Perhaps it will turn and relent [Joel 2:14] from walking crooked paths [Judg 5:6]; perhaps there is hope [Lam 3:29].
+E1: You who pursue righteousness [Isa 51:1],
+E2: my friends:
+E3: from my youth
+E4: until now I have fled
+E5: from pride
+E6: and chosen lowliness,
+E7: and all the more today,
+E8: when I see our nation,
+E9: which goes down
+E10: to the dust [Megillah 16a],
+E11: adding exile
+E12: to exile [Isa 30:1].
+E13: I did not deck myself
+E14: with majesty
+E15: and loftiness [Job 40:10]
+E16: at the beginning
+E17: of my words.
+E18: No advantage
+E19: of mine
+E20: over another,
+E21: nor that I am better
+E22: than my fellow{8},
+E23: roused me
+E24: or was the cause [1 Kgs 12:15]:
+E25: not my honour
+E26: or the honour
+E27: of my father's house{9},
+E28: not the Torah
+E29: that I have learned
+E30: or the good deeds
+E31: that are
+E32: in my hand.
+E33: I have not been held
+E34: to be such
+E35: among my neighbours,
+E36: and I am not
+E37: so with myself [Job 9:35].
+E38: It is not
+E39: on account
+E40: of silver
+E41: and gold
+E42: that my heart swells within me.
+E43: Woe is me,
+E44: woe [Mic 7:1],
+E45: for it is gone
+E46: from my vessels [1 Sam 9:7].
+E47: Nor have I come
+E48: to take a crown
+E49: for myself,
+E50: and so
+E51: that my name be told [Exod 9:16];
+E52: see, my place is
+E53: of the low land.
+E54: Far be it
+E55: from me
+E56: to sin [1 Sam 12:23]
+E57: by rebuking one
+E58: who destroys
+E59: and ruins,
+E60: or one
+E61: who scorns the Rock
+E62: of my salvation [Deut 32:15].
+E63: Would that I were
+E64: among those fit
+E65: to receive rebuke!
+E66: I have not put
+E67: on a garment longer
+E68: than I am,
+E69: nor clothes
+E70: that are not
+E71: of my measure,
+E72: lest they trip me
+E73: in my steps
+E74: and I stumble
+E75: in my walking.
+E76: I do not want a shoe
+E77: that is larger
+E78: than my foot{10},
+E79: lest the company
+E80: of my friends [Gen 26:26]
+E81: make sport
+E82: of me.
+E83: The sum
+E84: of the matter:
+E85: I did not mean
+E86: to multiply rebukes
+E87: in elegant words
+E88: and fair sayings [Gen 49:21],
+E89: but only
+E90: to put
+E91: to shame myself,
+E92: and my friends
+E93: with me,
+E94: with Bilhan
+E95: and Zaavan,
+E96: Ephah and Epher [Gen 36:27; 1 Chr 1:33; the names are used for their sound: terror (*behalah*) and trembling (*zeva'ah*), gloom (*eifah*) and dust (*afar*)].
+E97: With me,
+E98: among those
+E99: like me,
+E100: who pant
+E101: after wind [Jer 14:6]
+E102: and feed
+E103: on ashes [Isa 44:20]:
+E104: to me
+E105: and to them I address my speech [Job 5:8],
+E106: and the evil
+E107: of our deeds I tell
+E108: in the book [Esth 9:25].
+E109: We are the ones
+E110: who are knowing
+E111: in idle talk,
+E112: who chirp
+E113: and mutter [Isa 8:19],
+E114: who wear out their days
+E115: in eating
+E116: and drinking [Isa 22:13],
+E117: in pleasures,
+E118: and make all their days
+E119: like festivals{11}.
+E120: And this
+E121: after He set us apart
+E122: from the other nations,
+E123: He who graciously gives knowledge,
+E124: who gives wisdom
+E125: to the wise [Dan 2:21],
+E126: in that He allotted
+E127: to us understanding ⚠5.
+E128: If only we had been content
+E129: to sit [Josh 7:7]
+E130: in a chamber
+E131: of images [Ezek 8:12],
+E132: panelled with cedar [Jer 22:14]
+E133: and acacia,
+E134: in a corner,
+E135: in the far end
+E136: of the tent,
+E137: at the corner
+E138: of a couch [Amos 3:12],
+E139: to seek
+E140: and to search out
+E141: by wisdom [Eccl 1:13]:
+E142: we would have saved
+E143: and set up a sheaf,
+E144: and even
+E145: among the sheaves [Ruth 2:15]
+E146: a heap,
+E147: and perhaps a pile high
+E148: and lofty [Ezek 17:22].
+E149: But now,
+E150: as to numbering our days,
+E151: this much is known [Ps 90:12]:
+E152: they go
+E153: in darkness one
+E154: by one;
+E155: they melt away
+E156: like water [Ps 58:8],
+E157: like a snail [Ps 58:9].
+E158: This is the people foolish
+E159: and not wise [Deut 32:6];
+E160: I and they have become one people [Gen 34:16],
+E161: a people
+E162: who are
+E163: like the donkey{12}.
+E164: Toward them I am full
+E165: of words [Job 32:18];
+E166: my lips drip [Prov 5:3]
+E167: wormwood, and my hands drip myrrh [Song 5:5; *mor*, "myrrh", is read as *mar*, "bitterness"].
+E168: For with them I began
+E169: at the first;
+E170: with me
+E171: and with them I will finish.
+E172: Therefore my thoughts answer me [Job 20:2]
+E173: that I should not set a value
+E174: on the damage
+E175: of strangers [Esth 7:4];
+E176: my kidneys chasten me [Ps 16:7]
+E177: not to be distressed
+E178: with the distress
+E179: of others.
+E180: It is good
+E181: that my own soul be precious
+E182: in my eyes [1 Sam 26:21];
+E183: it alone is my covering
+E184: and my garment [Exod 22:26].
+E185: In its life is my life,
+E186: in its death my death.
+E187: Now, am I
+E188: at all able [Num 22:38]
+E189: to set right the wrong done
+E190: to me [Lam 3:59]?
+E191: Let me provide only
+E192: for my own house [Gen 30:30].
+E193: And what have I
+E194: to do
+E195: with them?
+E196: They have cut off my life
+E197: in the pit [Lam 3:53],
+E198: and each one drags me
+E199: in his net [Hab 1:15].
+E200: See, I separate
+E201: from them;
+E202: whether they go
+E203: to the right
+E204: or go
+E205: to the left [Gen 13:9],
+E206: let each one care
+E207: for himself.
+E208: They with theirs{13},
+E209: when a spirit
+E210: of burning [Isa 4:4]
+E211: comes to rest
+E212: on them;
+E213: and let it roar
+E214: and strike him ⚠6:
+E215: I am anxious
+E216: and grieved
+E217: for what is mine.
+E218: For I am left naked;
+E219: my heart is
+E220: in a storm [2 Kgs 6:11];
+E221: woe ⚠7
+E222: to my soul,
+E223: for it has dealt evil
+E224: to me [Isa 3:9].
+E225: Alas [Prov 23:29]
+E226: for the heart
+E227: of a fool [Eccl 10:2]:
+E228: to the right
+E229: and to the left it has made me nothing
+E230: but a horror [Isa 28:19].
+E231: Therefore I will bring my quarrel against my heart.
+E232: It has made me desolate [Lam 3:11],
+E233: and me it has laid waste.
+E234: Over its ruin I lodge
+E235: at evening
+E236: in weeping [Ps 30:6];
+E237: I sigh
+E238: in the mornings.
+E239: I will make
+E240: for myself a bitter lamentation [Jer 6:26],
+E241: to say:
+E242: Let the blind hear.
+E243: *Shavrurei, berurei*,
+E244: in white cups{14},
+E245: at the banquet
+E246: of wine [Esth 5:6],
+E247: for so the young men do [Judg 14:10].
+E248: For the sake
+E249: of "that they may take warning" [Ezek 23:48]
+E250: from me,
+E251: let the blossoms [Song 2:12]
+E252: see, those settled
+E253: on the furrow ⚠8,
+E254: whom God has graced
+E255: with understanding
+E256: and with the ability
+E257: to go up the steps
+E258: of the ladder,
+E259: before the cloud
+E260: of their rest lifts
+E261: and their shade departs [Num 14:9],
+E262: and time slowly bends their gain
+E263: to the ground [Job 15:29].
+E264: Let them consider their latter end [Deut 32:29],
+E265: so that there does not befall them,
+E266: as it befell me,
+E267: the fate
+E268: of the fool [Eccl 2:15];
+E269: and I am a chastisement
+E270: to them all [Hos 5:2].
+E271: Perhaps by my quarrel my uncircumcised heart will be humbled [Lev 26:41],
+E272: that son
+E273: of perversity [1 Sam 20:30];
+E274: or it will give up its idolatry,
+E275: will loathe
+E276: and rebuke the vanities
+E277: of desire.
+E278: Perhaps it will turn
+E279: and relent [Joel 2:14]
+E280: from walking crooked paths [Judg 5:6];
+E281: perhaps there is hope [Lam 3:29].
 
-======== u7  (14 H, 13 E)
-H1: אקונן על זמני איליל על ימי אשא בכי ונהי.
-H2: אחבירה עליהם במלין חרטה לחולף מוסר להווה תוכחת לבא לכל עובר לו יהי.
-H3: הנפשות היבשות. במחץ מכתי אנושות.
-H4: שמעו זאת השכילו ובינוה, קינה היא וקוננוה ולמדוה אוררי יום יבכיון עמה כל מרירי לבא.
-H5: העתידים עורר לויתן על אבוד ימיהם חרון אל כל המונם וקצף קצף רבה.
-H6: המוכנים לפתוח בחרטה⟦15⟧ כי יתנו כקטר ואסר לענות נפש ולהט אותם היום הבא.
-H7: החושבים בלע המות לנצח או לימים רבים החזון ולעתות רחוקות הוא נבא.
-H8: אדברה וירוח לי מקוצר רוח ורוח עועים מבעטי זיקא דשמיא טבוח⟦16⟧ סביבי ינוח.
-H9: נופח באש פחם בקרבי יחם עד נחר מפוח.
-H10: הציקתני ותאלצני אל דודי לשוחח יצר מחשבות מחבלים כרמים קוטפים מלוח.
-H11: ומתוכה הקול מדבר ואותי צוה עתה בא כתבה על לוח.
-H12: הגא תוגתי יכלכל מחלי.
-H13: דאגה בלבי לאבדן עתותי כל ראש לחולי אשיחנה לאחר⟦17⟧ קצץ בנטיעות⟦18⟧ לבי המר הרבה אשמה עמי להפליא.
-H14: ובכל זאת אברך הגומל לחייבים רעות⟦19⟧ אתן צדק לפועלי.
+======== u7  (35 H, 97 E)
+H1: אקונן על זמני
+H2: איליל על ימי
+H3: אשא בכי ונהי.
+H4: אחבירה עליהם במלין
+H5: חרטה לחולף מוסר להווה תוכחת לבא
+H6: לכל עובר לו יהי.
+H7: הנפשות היבשות.
+H8: במחץ מכתי אנושות.
+H9: שמעו זאת השכילו ובינוה,
+H10: קינה היא וקוננוה ולמדוה
+H11: אוררי יום יבכיון עמה כל מרירי לבא.
+H12: העתידים עורר לויתן על אבוד ימיהם
+H13: חרון אל כל המונם וקצף קצף רבה.
+H14: המוכנים לפתוח בחרטה⟦15⟧
+H15: כי יתנו כקטר ואסר לענות נפש
+H16: ולהט אותם היום הבא.
+H17: החושבים בלע המות לנצח
+H18: או לימים רבים החזון
+H19: ולעתות רחוקות הוא נבא.
+H20: אדברה וירוח לי מקוצר רוח
+H21: ורוח עועים מבעטי
+H22: זיקא דשמיא טבוח⟦16⟧ סביבי ינוח.
+H23: נופח באש פחם בקרבי יחם
+H24: עד נחר מפוח.
+H25: הציקתני ותאלצני אל דודי לשוחח
+H26: יצר מחשבות מחבלים כרמים קוטפים מלוח.
+H27: ומתוכה הקול מדבר ואותי צוה
+H28: עתה בא כתבה על לוח.
+H29: הגא תוגתי יכלכל מחלי.
+H30: דאגה בלבי לאבדן עתותי
+H31: כל ראש לחולי
+H32: אשיחנה לאחר⟦17⟧ קצץ בנטיעות⟦18⟧
+H33: לבי המר הרבה אשמה עמי להפליא.
+H34: ובכל זאת אברך הגומל לחייבים רעות⟦19⟧
+H35: אתן צדק לפועלי.
 
-E1: I will lament over my time; I will wail over my days; I will take up weeping and wailing [Jer 9:9].
-E2: I will join words together against them [Job 16:4]: regret for what is past, discipline for what is, rebuke for what is to come; for everyone who passes by, so be it.
-E3: You dried-up souls [Num 11:6], sick from the blow of my wound [Isa 30:26; Jer 15:18]: hear this, be wise and understand it.
-E4: It is a lament, and they shall chant it [Ezek 32:16] and learn it.
-E5: Those who curse the day will weep with it, all the bitter of heart, those ready to rouse Leviathan [Job 3:8] over the loss of their days (wrath is upon all their multitude [Ezek 7:12]) and who are angry with a great anger [Zech 1:15]; those prepared to open with regret{15}, when they lay it on themselves as a knot and a bond ⚠9 to afflict the soul [Num 30:14], and the day that comes sets them ablaze [Mal 3:19]; those who think that death is swallowed up for ever [Isa 25:8], or that the vision is for many days, and he prophesies of far-off times [Ezek 12:27].
-E6: I will speak, that I may have relief [Job 32:20] from shortness of spirit [Exod 6:9]; and a spirit of confusion [Isa 19:14] that terrifies me ⚠10, the wind whose name is Slaughter{16}, settles around me.
-E7: One who blows on a fire of coals [Isa 54:16] makes it hot within me, until the bellows is scorched [Jer 6:29].
-E8: An inclination of thoughts [Gen 6:5] pressed me and urged me [Judg 16:16] to speak to my beloved: thoughts that ruin vineyards [Song 2:15] and pluck saltwort [Job 30:4].
-E9: And from within it the voice speaks [Num 7:89], and it commanded me [Deut 4:14]: Now go, write it on a tablet [Isa 30:8].
-E10: The utterance ⚠11 of my grief will sustain my sickness [Prov 18:14].
-E11: There is anxiety in my heart for the loss of my times; the whole head is sick [Isa 1:5].
-E12: I will tell it to an "other"{17}, one who cut down the plantings{18}: my bitter heart, which has multiplied guilt [2 Chr 33:23] with me beyond measure.
-E13: And for all that I will bless Him who bestows evils on the guilty{19} [the blessing of thanksgiving has "who bestows good things on the guilty"]; I will ascribe righteousness to my Maker [Job 36:3].
+E1: I will lament
+E2: over my time;
+E3: I will wail
+E4: over my days;
+E5: I will take up weeping
+E6: and wailing [Jer 9:9].
+E7: I will join words together against them [Job 16:4]:
+E8: regret for what is past,
+E9: discipline for what is,
+E10: rebuke for what is
+E11: to come;
+E12: for everyone
+E13: who passes by,
+E14: so be it.
+E15: You dried-up souls [Num 11:6],
+E16: sick from the blow
+E17: of my wound [Isa 30:26; Jer 15:18]:
+E18: hear this,
+E19: be wise
+E20: and understand it.
+E21: It is a lament,
+E22: and they shall chant it [Ezek 32:16]
+E23: and learn it.
+E24: Those who curse the day will weep
+E25: with it,
+E26: all the bitter
+E27: of heart,
+E28: those ready
+E29: to rouse Leviathan [Job 3:8]
+E30: over the loss
+E31: of their days (wrath is upon all their multitude [Ezek 7:12])
+E32: and who are angry
+E33: with a great anger [Zech 1:15];
+E34: those prepared
+E35: to open
+E36: with regret{15},
+E37: when they lay it
+E38: on themselves
+E39: as a knot
+E40: and a bond ⚠9
+E41: to afflict the soul [Num 30:14],
+E42: and the day
+E43: that comes sets them ablaze [Mal 3:19];
+E44: those who think
+E45: that death is swallowed up
+E46: for ever [Isa 25:8],
+E47: or that the vision is
+E48: for many days,
+E49: and he prophesies
+E50: of far-off times [Ezek 12:27].
+E51: I will speak,
+E52: that I may have relief [Job 32:20]
+E53: from shortness
+E54: of spirit [Exod 6:9];
+E55: and a spirit
+E56: of confusion [Isa 19:14]
+E57: that terrifies me ⚠10,
+E58: the wind
+E59: whose name is Slaughter{16},
+E60: settles around me.
+E61: One who blows
+E62: on a fire
+E63: of coals [Isa 54:16]
+E64: makes it hot within me,
+E65: until the bellows is scorched [Jer 6:29].
+E66: An inclination
+E67: of thoughts [Gen 6:5]
+E68: pressed me
+E69: and urged me [Judg 16:16]
+E70: to speak
+E71: to my beloved:
+E72: thoughts that ruin vineyards [Song 2:15]
+E73: and pluck saltwort [Job 30:4].
+E74: And from within it the voice speaks [Num 7:89],
+E75: and it commanded me [Deut 4:14]:
+E76: Now go,
+E77: write it
+E78: on a tablet [Isa 30:8].
+E79: The utterance ⚠11
+E80: of my grief will sustain my sickness [Prov 18:14].
+E81: There is anxiety
+E82: in my heart
+E83: for the loss
+E84: of my times;
+E85: the whole head is sick [Isa 1:5].
+E86: I will tell it
+E87: to an "other"{17},
+E88: one who cut down the plantings{18}:
+E89: my bitter heart,
+E90: which has multiplied guilt [2 Chr 33:23]
+E91: with me beyond measure.
+E92: And for all
+E93: that I will bless Him
+E94: who bestows evils
+E95: on the guilty{19} [the blessing of thanksgiving has "who bestows good things on the guilty"];
+E96: I will ascribe righteousness
+E97: to my Maker [Job 36:3].
 
-======== u8  (19 H, 18 E)
-H1: אח ואחות עזר כנגדי המציאני יוצרי מבטן לבל אשב בדד ולא אהיה לבדי.
-H2: אחות קטנה פקחת נפשי המדברת נתנה בי טהורה ותהי לצדי.
-H3: ושדים יש לה למען ארוה בכל עת משוד תנחומיה מזיו כבודה אמיץ לשדי.
-H4: מרתה באלהיה חללה יפעתה.
-H5: ותעד נזמה וחליתה. נאפופיה בין שדיה ילינו ותזנותיה באשר היא שם על מכונתה.
-H6: זאת היא הנשמה החכמה הרוח המושלת.
-H7: שידובר בה נכבדות מעשיה בקו מפעליה במשקלת הזאת היא שיאמרו הנפש המשכלת.
-H8: היתה בעוכרי גרמה לי מות ומשכלת.
-H9: ואחיה אח קטן בכור שטן נצב לקראתי.
-H10: לב טהור חף בלי פשע בתחילת בריאתי.
-H11: למען הראותי. הובא לנחותי.
-H12: הדרך אור לנתיבתי. נוטע אזן נטעהו שורק מראש.
-H13: ויוצא אשכלות מרורות ענבי רוש.
-H14: לעשוק אהב בערבי זרע און בבקרים יחרוש.
-H15: ויזן גם הוא זנות יין ותירוש.
-H16: וגם שאול באובות חדשים לדרוש.
-H17: כסוי חטאה אדוק בה קשה לפרוש.
-H18: אוי לאח ולאחות האח יבעירו ישרפוה בגחל.
-H19: בגדו כמו נחל. בן בליעל והבת השובבה הסיעו עצמן מן האחוה⟦20⟧.
+======== u8  (33 H, 100 E)
+H1: אח ואחות עזר כנגדי
+H2: המציאני יוצרי מבטן
+H3: לבל אשב בדד ולא אהיה לבדי.
+H4: אחות קטנה פקחת נפשי המדברת
+H5: נתנה בי טהורה ותהי לצדי.
+H6: ושדים יש לה
+H7: למען ארוה בכל עת משוד תנחומיה
+H8: מזיו כבודה אמיץ לשדי.
+H9: מרתה באלהיה חללה יפעתה.
+H10: ותעד נזמה וחליתה.
+H11: נאפופיה בין שדיה ילינו
+H12: ותזנותיה באשר היא שם על מכונתה.
+H13: זאת היא הנשמה החכמה הרוח המושלת.
+H14: שידובר בה נכבדות
+H15: מעשיה בקו מפעליה במשקלת
+H16: הזאת היא שיאמרו הנפש המשכלת.
+H17: היתה בעוכרי גרמה לי מות ומשכלת.
+H18: ואחיה אח קטן בכור שטן נצב לקראתי.
+H19: לב טהור חף בלי פשע בתחילת בריאתי.
+H20: למען הראותי.
+H21: הובא לנחותי.
+H22: הדרך אור לנתיבתי.
+H23: נוטע אזן נטעהו שורק מראש.
+H24: ויוצא אשכלות מרורות ענבי רוש.
+H25: לעשוק אהב
+H26: בערבי זרע און בבקרים יחרוש.
+H27: ויזן גם הוא זנות יין ותירוש.
+H28: וגם שאול באובות חדשים לדרוש.
+H29: כסוי חטאה אדוק בה קשה לפרוש.
+H30: אוי לאח ולאחות
+H31: האח יבעירו ישרפוה בגחל.
+H32: בגדו כמו נחל.
+H33: בן בליעל והבת השובבה הסיעו עצמן מן האחוה⟦20⟧.
 
-E1: A brother and a sister, a help suited to me [Gen 2:18], my Maker from the womb [Isa 49:5] provided for me, so that I should not sit alone and should not be by myself.
-E2: A little sister [Song 8:8], clever, my rational soul: she was put in me pure, and she was at my side.
-E3: And she has breasts [against Song 8:8], so that at all times I may drink my fill from the breast of her consolations, and from the radiance of her glory [Isa 66:11] draw strength ⚠12 for my marrow [Ps 32:4].
-E4: She rebelled against her God [Hos 14:1]; she profaned her splendour [Ezek 28:7]; she decked herself with her ring and her jewelry [Hos 2:15].
-E5: Her adulteries lodge between her breasts [Hos 2:4; Song 1:13], and her whorings, wherever she is [Gen 21:17], stand firm in their place.
-E6: This is the wise soul, the ruling spirit, of which glorious things are spoken [Ps 87:3], whose deeds are by the line and whose works are by the plummet [Isa 28:17].
-E7: Is this the one that they call [Lam 2:15] the intellective soul [*ha-nefesh ha-maskelet*]?
-E8: She has become one of my troublers [Judg 11:35]; she has brought on me death and bereavement [*meshakkelet*; 2 Kgs 2:21].
-E9: And her brother, a little brother, a firstborn of Satan [Yevamot 16a], stood up against me.
-E10: A pure heart [Ps 51:12], clean and without transgression [Job 33:9], at the beginning of my creation: it was brought to show me, to lead me on the way [Exod 13:21], a light for my path [Ps 119:105].
-E11: He who plants the ear [Ps 94:9] planted it a choice vine [Jer 2:21] from the first, and it put out bitter clusters, grapes of gall [Deut 32:32].
-E12: It loves to oppress [Hos 12:8]; in the evenings it sows iniquity, and in the mornings it ploughs [Job 4:8].
-E13: It also went whoring: whoredom, wine and new wine [Hos 4:11]; and also to ask of *ovot* [1 Chr 10:13, "to ask of a ghost"], to seek new ones [Job 32:19, where *ovot* are wineskins].
-E14: Its sin is covered [Ps 32:1]; it clings to it, and it is hard to part from it.
-E15: Woe to the brother and to the sister!
-E16: They set the brazier alight [Jer 36:22; *aḥ* is "brother" and "brazier"]; they burn it with coals.
-E17: They have been treacherous like a wadi [Job 6:15].
-E18: The worthless son and the backsliding daughter [Jer 31:22] have removed themselves from brotherhood{20}.
+E1: A brother
+E2: and a sister,
+E3: a help suited
+E4: to me [Gen 2:18],
+E5: my Maker
+E6: from the womb [Isa 49:5]
+E7: provided for me,
+E8: so that I should not sit alone
+E9: and should not be
+E10: by myself.
+E11: A little sister [Song 8:8],
+E12: clever, my rational soul:
+E13: she was put
+E14: in me pure,
+E15: and she was
+E16: at my side.
+E17: And she has breasts [against Song 8:8],
+E18: so that
+E19: at all times I may drink my fill
+E20: from the breast
+E21: of her consolations,
+E22: and from the radiance
+E23: of her glory [Isa 66:11]
+E24: draw strength ⚠12
+E25: for my marrow [Ps 32:4].
+E26: She rebelled against her God [Hos 14:1];
+E27: she profaned her splendour [Ezek 28:7];
+E28: she decked herself
+E29: with her ring
+E30: and her jewelry [Hos 2:15].
+E31: Her adulteries lodge
+E32: between her breasts [Hos 2:4; Song 1:13],
+E33: and her whorings,
+E34: wherever she is [Gen 21:17],
+E35: stand firm
+E36: in their place.
+E37: This is the wise soul,
+E38: the ruling spirit,
+E39: of which glorious things are spoken [Ps 87:3],
+E40: whose deeds are
+E41: by the line
+E42: and whose works are
+E43: by the plummet [Isa 28:17].
+E44: Is this the one
+E45: that they call [Lam 2:15]
+E46: the intellective soul [*ha-nefesh ha-maskelet*]?
+E47: She has become one
+E48: of my troublers [Judg 11:35];
+E49: she has brought
+E50: on me death
+E51: and bereavement [*meshakkelet*; 2 Kgs 2:21].
+E52: And her brother,
+E53: a little brother,
+E54: a firstborn
+E55: of Satan [Yevamot 16a],
+E56: stood up against me.
+E57: A pure heart [Ps 51:12],
+E58: clean and
+E59: without transgression [Job 33:9],
+E60: at the beginning
+E61: of my creation:
+E62: it was brought
+E63: to show me,
+E64: to lead me
+E65: on the way [Exod 13:21],
+E66: a light
+E67: for my path [Ps 119:105].
+E68: He who plants the ear [Ps 94:9]
+E69: planted it a choice vine [Jer 2:21]
+E70: from the first,
+E71: and it put out bitter clusters,
+E72: grapes of gall [Deut 32:32].
+E73: It loves
+E74: to oppress [Hos 12:8];
+E75: in the evenings it sows iniquity,
+E76: and in the mornings it ploughs [Job 4:8].
+E77: It also went whoring:
+E78: whoredom, wine
+E79: and new wine [Hos 4:11];
+E80: and also
+E81: to ask
+E82: of *ovot* [1 Chr 10:13, "to ask of a ghost"],
+E83: to seek new ones [Job 32:19, where *ovot* are wineskins].
+E84: Its sin is covered [Ps 32:1];
+E85: it clings
+E86: to it,
+E87: and it is hard
+E88: to part
+E89: from it.
+E90: Woe to the brother
+E91: and to the sister!
+E92: They set the brazier alight [Jer 36:22; *aḥ* is "brother" and "brazier"];
+E93: they burn it
+E94: with coals.
+E95: They have been treacherous
+E96: like a wadi [Job 6:15].
+E97: The worthless son
+E98: and the backsliding daughter [Jer 31:22]
+E99: have removed themselves
+E100: from brotherhood{20}.
 
-======== u9  (20 H, 21 E)
-H1: אחי ואחותי! אותי שכלתם עכרתם אותי, אם פרי מאויי.
-H2: תאכילוני בחיי. צר לי מאד ואף כי אחרי מותי.
-H3: מר לי מאד מכם להשתגע עזרתוני.
-H4: ולא להתחכם. עד מתי אתם מאנים.
-H5: סרבים וסלונים. ולהעציב אביכם שבשמים תעשו כונים.
-H6: הטרם תדעו כי אבדה תקוה ואפס תוחלת בהמלא סאתכם.
-H7: נקם יבא גמול אלהים תשאו את עון כלימתכם.
-H8: נשמתי גדרה פרצה הסירה משוכתה.
-H9: נפשי יצאה ממחיצתה. כי הניא אחיה אותה.
-H10: לב רע יועץ ובליעל הוא חרש ומסגר משפיל ומרים אחר כונת הלב הן הן הדברים⟦21⟧ לכן אתוכח עמו לבדו. עפעפי יישירו נגדו.
-H11: ואולי אספו מרמים כמוני התולים עמדם יסבו עמדי במסבי.
-H12: ואגידה להם כמה מנעורי ועד הלום לבי רמני התל בי.
-H13: לזר חשבני בחרשת און ועמל חרש על גבי.
-H14: אשיחה איככה מצאתיו לב האבן קשה ורע מעללים והוא כלבי.
-H15: על פניו אוכיחנו לעושק ונלוז בנפש ובמאד.
-H16: תרא יחידתי ותירא נפשי ותחיל מאד.
-H17: אולי לבי רוח חדשה.
-H18: יחדש לבער הרע ערות עד יסוד.
-H19: כמו נגיד אקרבנו אענדנו עטרות לי לצבי ולכבוד.
-H20: ואם מאן ימאן בחרב לשוני אצא לקראתו והכחדתיו אולי אוכל נכה בו ברוח שפתי והכתיו והמתיו אולי אוכל להלחם בו וגרשתיו.
+======== u9  (45 H, 112 E)
+H1: אחי ואחותי! אותי שכלתם עכרתם אותי,
+H2: אם פרי מאויי.
+H3: תאכילוני בחיי.
+H4: צר לי מאד ואף כי אחרי מותי.
+H5: מר לי מאד מכם
+H6: להשתגע עזרתוני.
+H7: ולא להתחכם.
+H8: עד מתי אתם מאנים.
+H9: סרבים וסלונים.
+H10: ולהעציב אביכם שבשמים תעשו כונים.
+H11: הטרם תדעו כי אבדה תקוה
+H12: ואפס תוחלת בהמלא סאתכם.
+H13: נקם יבא גמול אלהים
+H14: תשאו את עון כלימתכם.
+H15: נשמתי גדרה פרצה הסירה משוכתה.
+H16: נפשי יצאה ממחיצתה.
+H17: כי הניא אחיה אותה.
+H18: לב רע יועץ ובליעל
+H19: הוא חרש ומסגר
+H20: משפיל ומרים
+H21: אחר כונת הלב הן הן הדברים⟦21⟧
+H22: לכן אתוכח עמו לבדו.
+H23: עפעפי יישירו נגדו.
+H24: ואולי אספו מרמים כמוני
+H25: התולים עמדם
+H26: יסבו עמדי במסבי.
+H27: ואגידה להם כמה מנעורי ועד הלום
+H28: לבי רמני התל בי.
+H29: לזר חשבני
+H30: בחרשת און ועמל חרש על גבי.
+H31: אשיחה איככה מצאתיו
+H32: לב האבן קשה ורע מעללים
+H33: והוא כלבי.
+H34: על פניו אוכיחנו
+H35: לעושק ונלוז בנפש ובמאד.
+H36: תרא יחידתי ותירא נפשי ותחיל מאד.
+H37: אולי לבי רוח חדשה. יחדש
+H38: לבער הרע ערות עד יסוד.
+H39: כמו נגיד אקרבנו
+H40: אענדנו עטרות לי לצבי ולכבוד.
+H41: ואם מאן ימאן
+H42: בחרב לשוני אצא לקראתו והכחדתיו
+H43: אולי אוכל נכה בו
+H44: ברוח שפתי והכתיו והמתיו
+H45: אולי אוכל להלחם בו וגרשתיו.
 
-E1: My brother and my sister!
-E2: You have bereaved me [Gen 42:36]; you have brought trouble on me [Gen 34:30].
-E3: If you feed me the fruit of my desires in my life, I am in great distress, and how much more after my death [Deut 31:27].
-E4: It is very bitter for me because of you [Ruth 1:13]: you have helped me to go mad, and not to grow wise.
-E5: How long will you refuse, you briers and thorns [Ezek 2:6], and make cakes [Jer 7:18] to grieve your Father in heaven?
-E6: Do you not yet know [Exod 10:7] that hope is lost and expectation is gone when your measure is full?
-E7: Vengeance will come, the recompense of God [Isa 35:4]; you will bear the iniquity of your shame [Ezek 16:52].
-E8: My soul [*neshamah*] has broken down her fence and removed her hedge [Isa 5:5]; my soul [*nefesh*] has gone out from her partition, for her brother restrained her [Num 30:6].
-E9: The evil heart, a counsellor of worthlessness [Nah 1:11]: it is the craftsman and the smith [2 Kgs 24:14], it brings low and lifts up [1 Sam 2:7]; after the intention of the heart, those are the words{21}.
-E10: Therefore I will dispute with it alone; my eyelids will look straight at it [Prov 4:25].
-E11: And perhaps men who were deceived like me have gathered, with whom are mockeries [Job 17:2]; they will recline with me at my table [Song 1:12].
-E12: And I will tell them how, from my youth until now, my heart has deceived me and mocked me [Gen 31:7].
-E13: It counted me a stranger [Job 19:15]; in ploughing iniquity and trouble [Job 4:8] it ploughed on my back [Ps 129:3].
-E14: I will tell how I found it: the heart of stone [Ezek 36:26], harsh and evil in its deeds, and it is *kelibbi* [1 Sam 25:3, of Nabal: "a Calebite", here read as *ke-libbi*, "like my heart"].
-E15: To its face I will reprove it [Job 13:15] for oppression and perverseness [Isa 30:12], with soul and with might [Deut 6:5].
-E16: Let my only one [Ps 22:21] see; and my soul will fear and writhe greatly [Zech 9:5].
-E17: Perhaps my heart will renew a new spirit [Ezek 36:26], to burn out the evil [Deut 13:6], laying it bare to the foundation [Hab 3:13; Ps 137:7].
-E18: Like a prince I will bring it near [Job 31:37]; I will bind it on me as crowns [Job 31:36], for beauty and for glory [Isa 4:2].
-E19: But if it utterly refuses [Exod 22:16], with the sword of my tongue I will go out to meet it [Num 20:18] and destroy it.
-E20: Perhaps I will be able to strike at it [Num 22:6]; with the breath of my lips [Isa 11:4] I will strike it and kill it [1 Sam 17:35].
-E21: Perhaps I will be able to fight against it and drive it out [Num 22:11].
+E1: My brother
+E2: and my sister!
+E3: You have bereaved me [Gen 42:36];
+E4: you have brought trouble
+E5: on me [Gen 34:30].
+E6: If you feed me the fruit
+E7: of my desires
+E8: in my life,
+E9: I am
+E10: in great distress,
+E11: and how much more
+E12: after my death [Deut 31:27].
+E13: It is very bitter
+E14: for me
+E15: because of you [Ruth 1:13]:
+E16: you have helped me
+E17: to go mad,
+E18: and not
+E19: to grow wise.
+E20: How long will you refuse,
+E21: you briers
+E22: and thorns [Ezek 2:6],
+E23: and make cakes [Jer 7:18]
+E24: to grieve your Father
+E25: in heaven?
+E26: Do you not
+E27: yet know [Exod 10:7]
+E28: that hope is lost
+E29: and expectation is gone
+E30: when your measure is full?
+E31: Vengeance will come,
+E32: the recompense
+E33: of God [Isa 35:4];
+E34: you will bear the iniquity
+E35: of your shame [Ezek 16:52].
+E36: My soul [*neshamah*]
+E37: has broken down her fence
+E38: and removed her hedge [Isa 5:5];
+E39: my soul [*nefesh*]
+E40: has gone out
+E41: from her partition,
+E42: for her brother restrained her [Num 30:6].
+E43: The evil heart,
+E44: a counsellor
+E45: of worthlessness [Nah 1:11]:
+E46: it is the craftsman
+E47: and the smith [2 Kgs 24:14],
+E48: it brings low
+E49: and lifts up [1 Sam 2:7];
+E50: after the intention
+E51: of the heart,
+E52: those are the words{21}.
+E53: Therefore I will dispute
+E54: with it alone;
+E55: my eyelids will look straight
+E56: at it [Prov 4:25].
+E57: And perhaps men
+E58: who were deceived
+E59: like me have gathered,
+E60: with whom are mockeries [Job 17:2];
+E61: they will recline
+E62: with me
+E63: at my table [Song 1:12].
+E64: And I will tell them how,
+E65: from my youth
+E66: until now,
+E67: my heart has deceived me
+E68: and mocked me [Gen 31:7].
+E69: It counted me a stranger [Job 19:15];
+E70: in ploughing iniquity
+E71: and trouble [Job 4:8]
+E72: it ploughed
+E73: on my back [Ps 129:3].
+E74: I will tell how I found it:
+E75: the heart
+E76: of stone [Ezek 36:26],
+E77: harsh and evil
+E78: in its deeds,
+E79: and it is *kelibbi* [1 Sam 25:3, of Nabal: "a Calebite", here read as *ke-libbi*, "like my heart"].
+E80: To its face I will reprove it [Job 13:15]
+E81: for oppression
+E82: and perverseness [Isa 30:12],
+E83: with soul
+E84: and with might [Deut 6:5].
+E85: Let my only one [Ps 22:21]
+E86: see; and my soul will fear
+E87: and writhe greatly [Zech 9:5].
+E88: Perhaps my heart will renew a new spirit [Ezek 36:26],
+E89: to burn out the evil [Deut 13:6],
+E90: laying it bare
+E91: to the foundation [Hab 3:13; Ps 137:7].
+E92: Like a prince I will bring it near [Job 31:37];
+E93: I will bind it
+E94: on me
+E95: as crowns [Job 31:36],
+E96: for beauty
+E97: and for glory [Isa 4:2].
+E98: But if it utterly refuses [Exod 22:16],
+E99: with the sword
+E100: of my tongue I will go out
+E101: to meet it [Num 20:18]
+E102: and destroy it.
+E103: Perhaps I will be able
+E104: to strike
+E105: at it [Num 22:6];
+E106: with the breath
+E107: of my lips [Isa 11:4]
+E108: I will strike it
+E109: and kill it [1 Sam 17:35].
+E110: Perhaps I will be able
+E111: to fight against it
+E112: and drive it out [Num 22:11].

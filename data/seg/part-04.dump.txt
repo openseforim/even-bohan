@@ -1,188 +1,871 @@
 # Part 4: The decline of the generation
 # Write the alignment to part-04.align.txt (see scripts/seg_align.py)
 
-======== u1  (18 H, 19 E)
+======== u1  (49 H, 135 E)
 H1: ומה לעשות לעם סכל ואין לב.
-H2: וגוי אובד עצות. יחד אדם ובהמה גוף אחד ודו פרצופין ולא נעשו כגויי הארצות.
-H3: ספו תמו אבני המלואים ונותרו אבני גיר מנופצות.
-H4: אבד קרן הפוך וקרון עור פנים וישארו יושבי קרנות וחוצות.
-H5: מאין גמר חסיד וישר באדם הנצבים למעוז ביום צרת העולים בפרצות.
-H6: כלו כעשן כלו השכל והבינה הלכו מעמנו המצרף והבחינה.
-H7: בנפול ארזי אל ונחליף שקמים אשר בשפלה בפשתה כבו נרות כד הוו מבהיקין⟦97⟧ לכל בני ישראל היה אור דועכו ונותרנו באפלה.
-H8: כהתהפך כחומר עולם שכלו טוב התפוצצו הררי עד ונפלו המדרגות.
-H9: בקטוף הזמן ראש יונקות עצי עדן החפיר קמל כל עץ מבחר ויבשו הערוגות מעת נהרסו ערים.
-H10: למהפכת זרים. קריה בצורה למפלה.
-H11: מן הוא והלאה חן ושכל טוב תחתיהן שחחו במחילות עפר מערת המכפלה.
-H12: מאז כרם י"י צבאות נטעו נטעי נאמנים.
-H13: עלה כלו קמשונים באו בוצרים לא השאירו עוללות.
-H14: בנבול עלה מגפן ובטלו האשכולות⟦98⟧ קפדה בא פסו שלמי המדות.
-H15: ובאו עושי עול במדות.
-H16: ובמשקלות קול דמיהם בם צועקים מן האדמה וכל העם רואים את הקולות.
-H17: והיה כל הנותר בדור והנשאר בזמן עד סדום יאהל חרוץ לצבור חרוץ ולהון נבהל.
-H18: הגדול מחברו יגעה על בלילו ועל צידו יצהל. מאז והלום דעת ותבונה נדדו הלכו ויאבדו מתוך הקהל.
+H2: וגוי אובד עצות.
+H3: יחד אדם ובהמה גוף אחד ודו פרצופין
+H4: ולא נעשו כגויי הארצות.
+H5: ספו תמו אבני המלואים
+H6: ונותרו אבני גיר מנופצות.
+H7: אבד קרן הפוך וקרון עור פנים
+H8: וישארו יושבי קרנות וחוצות.
+H9: מאין גמר חסיד וישר באדם
+H10: הנצבים למעוז ביום צרת העולים בפרצות.
+H11: כלו כעשן כלו השכל והבינה
+H12: הלכו מעמנו המצרף והבחינה.
+H13: בנפול ארזי אל
+H14: ונחליף שקמים אשר בשפלה
+H15: בפשתה כבו נרות
+H16: כד הוו מבהיקין⟦97⟧
+H17: לכל בני ישראל היה אור
+H18: דועכו ונותרנו באפלה.
+H19: כהתהפך כחומר עולם שכלו טוב
+H20: התפוצצו הררי עד
+H21: ונפלו המדרגות.
+H22: בקטוף הזמן ראש יונקות עצי עדן
+H23: החפיר קמל כל עץ מבחר
+H24: ויבשו הערוגות
+H25: מעת נהרסו ערים.
+H26: למהפכת זרים.
+H27: קריה בצורה למפלה.
+H28: מן הוא והלאה חן ושכל טוב
+H29: תחתיהן שחחו במחילות עפר
+H30: מערת המכפלה.
+H31: מאז כרם י"י צבאות
+H32: נטעו נטעי נאמנים.
+H33: עלה כלו קמשונים
+H34: באו בוצרים לא השאירו עוללות.
+H35: בנבול עלה מגפן
+H36: ובטלו האשכולות⟦98⟧
+H37: קפדה בא
+H38: פסו שלמי המדות.
+H39: ובאו עושי עול במדות. ובמשקלות
+H40: קול דמיהם בם צועקים מן האדמה
+H41: וכל העם רואים את הקולות.
+H42: והיה כל הנותר בדור והנשאר בזמן
+H43: עד סדום יאהל
+H44: חרוץ לצבור חרוץ
+H45: ולהון נבהל.
+H46: הגדול מחברו יגעה על בלילו
+H47: ועל צידו יצהל.
+H48: מאז והלום דעת ותבונה נדדו הלכו
+H49: ויאבדו מתוך הקהל.
 
-E1: And what is to be done for a people foolish and without heart [Jer 5:21], a nation that has lost counsel [Deut 32:28]?
-E2: Man and beast together are one body and two faces [Berakhot 61a], and they have not become like the nations of the lands [2 Chr 32:13].
-E3: The stones for setting [Exod 25:7] have come to an end, they are finished [Ps 73:19], and what is left is chalkstones beaten to pieces [Isa 27:9].
-E4: Keren-happuch [Job 42:14] is lost, and the shining of the skin of the face [Exod 34:29; *keren*, *karan*], and what is left is those who sit at the street corners [Berakhot 28b; *keranot*] and in the streets.
-E5: For want of them: the godly man has ceased [Ps 12:2], and the upright among men [Mic 7:2], those who stand as a stronghold in the day of distress [Nah 1:7], who go up into the breaches [Ezek 13:5].
-E6: They have vanished, like smoke they have vanished [Ps 37:20]: understanding and insight.
-E7: The crucible and the testing [Prov 17:3] have gone from us.
-E8: When the cedars of God [Ps 80:11] fell, and we put in their place sycamores [Isa 9:9] that are in the lowland [1 Kgs 10:27], the lamps were quenched like a wick [Isa 43:17].
-E9: When they used to shine{97}, all the children of Israel had light [Exod 10:23]; they were put out [Isa 43:17], and we were left in darkness.
-E10: When the world that is wholly good [Kiddushin 39b] was turned over like clay [Job 38:14], the everlasting mountains were shattered [Hab 3:6] and the steep places fell [Ezek 38:20].
-E11: When time plucked off the topmost of the young shoots [Ezek 17:4] of the trees of Eden [Ezek 31:9], every choice tree [Ezek 31:16] was ashamed and withered [Isa 33:9], and the garden beds dried up [Ezek 17:10].
-E12: From the time when cities were torn down, as an overthrow by strangers [Isa 1:7], a fortified town become a ruin [Isa 25:2]: from then onward [Isa 18:2] grace and good understanding [Prov 3:4] have stooped beneath them [Job 9:13] in the holes of the dust [Isa 2:19], the cave of Machpelah [Gen 23:9].
-E13: Since then the vineyard of the Lord of hosts [Isa 5:7], where they planted plantings of the faithful [Isa 17:10, "pleasant plantings", *ne'emanim* for *na'amanim*], is all grown over with thistles [Prov 24:31]; grape gatherers came and left no gleanings [Jer 49:9].
-E14: When the leaf withered from the vine [Isa 34:4] and the clusters ceased{98}, anguish came [Ezek 7:25].
-E15: Those perfect in qualities [*middot*] were no more [Ps 12:2], and there came those who do wrong in measures [*middot*] and in weights [Lev 19:35].
-E16: The voice of their blood is in them, crying out from the ground [Gen 4:10], and all the people see the voices [Exod 20:15].
-E17: And everyone who is left in the generation and who remains [Isa 4:3] in the time pitches his tent as far as Sodom [Gen 13:12], diligent [*ḥaruts*] to heap up gold [*ḥaruts*; Zech 9:3] and hastening after wealth [Prov 28:22].
-E18: He who is greater than his fellow [Sukkah 52a] lows over his fodder [Job 6:5] and neighs over his provision.
-E19: From then until now knowledge and understanding have wandered off and gone [Jer 9:9], and they have perished from the midst of the assembly [Num 16:33].
+E1: And what is
+E2: to be done
+E3: for a people foolish
+E4: and without heart [Jer 5:21],
+E5: a nation
+E6: that has lost counsel [Deut 32:28]?
+E7: Man and beast together are one body
+E8: and two faces [Berakhot 61a],
+E9: and they have not become
+E10: like the nations
+E11: of the lands [2 Chr 32:13].
+E12: The stones
+E13: for setting [Exod 25:7]
+E14: have come
+E15: to an end,
+E16: they are finished [Ps 73:19],
+E17: and what is left is chalkstones beaten
+E18: to pieces [Isa 27:9].
+E19: Keren-happuch [Job 42:14]
+E20: is lost,
+E21: and the shining
+E22: of the skin
+E23: of the face [Exod 34:29; *keren*, *karan*],
+E24: and what is left is those
+E25: who sit
+E26: at the street corners [Berakhot 28b; *keranot*]
+E27: and in the streets.
+E28: For want
+E29: of them:
+E30: the godly man has ceased [Ps 12:2],
+E31: and the upright
+E32: among men [Mic 7:2],
+E33: those who stand
+E34: as a stronghold
+E35: in the day
+E36: of distress [Nah 1:7],
+E37: who go up
+E38: into the breaches [Ezek 13:5].
+E39: They have vanished,
+E40: like smoke they have vanished [Ps 37:20]:
+E41: understanding and insight.
+E42: The crucible
+E43: and the testing [Prov 17:3]
+E44: have gone
+E45: from us.
+E46: When the cedars
+E47: of God [Ps 80:11]
+E48: fell, and we put
+E49: in their place sycamores [Isa 9:9]
+E50: that are
+E51: in the lowland [1 Kgs 10:27],
+E52: the lamps were quenched
+E53: like a wick [Isa 43:17].
+E54: When they used
+E55: to shine{97},
+E56: all the children
+E57: of Israel had light [Exod 10:23];
+E58: they were put out [Isa 43:17],
+E59: and we were left
+E60: in darkness.
+E61: When the world
+E62: that is wholly good [Kiddushin 39b]
+E63: was turned
+E64: over like clay [Job 38:14],
+E65: the everlasting mountains were shattered [Hab 3:6]
+E66: and the steep places fell [Ezek 38:20].
+E67: When time plucked off the topmost
+E68: of the young shoots [Ezek 17:4]
+E69: of the trees
+E70: of Eden [Ezek 31:9],
+E71: every choice tree [Ezek 31:16]
+E72: was ashamed
+E73: and withered [Isa 33:9],
+E74: and the garden beds dried up [Ezek 17:10].
+E75: From the time
+E76: when cities were torn down,
+E77: as an overthrow
+E78: by strangers [Isa 1:7],
+E79: a fortified town become a ruin [Isa 25:2]:
+E80: from then onward [Isa 18:2]
+E81: grace and good understanding [Prov 3:4]
+E82: have stooped beneath them [Job 9:13]
+E83: in the holes
+E84: of the dust [Isa 2:19],
+E85: the cave
+E86: of Machpelah [Gen 23:9].
+E87: Since then the vineyard
+E88: of the Lord
+E89: of hosts [Isa 5:7],
+E90: where they planted plantings
+E91: of the faithful [Isa 17:10, "pleasant plantings", *ne'emanim* for *na'amanim*],
+E92: is all grown
+E93: over with thistles [Prov 24:31];
+E94: grape gatherers came
+E95: and left no gleanings [Jer 49:9].
+E96: When the leaf withered
+E97: from the vine [Isa 34:4]
+E98: and the clusters ceased{98},
+E99: anguish came [Ezek 7:25].
+E100: Those perfect
+E101: in qualities [*middot*]
+E102: were no more [Ps 12:2],
+E103: and there came those
+E104: who do wrong
+E105: in measures [*middot*]
+E106: and in weights [Lev 19:35].
+E107: The voice
+E108: of their blood is
+E109: in them,
+E110: crying out
+E111: from the ground [Gen 4:10],
+E112: and all the people see the voices [Exod 20:15].
+E113: And everyone
+E114: who is left
+E115: in the generation
+E116: and who remains [Isa 4:3]
+E117: in the time pitches his tent
+E118: as far
+E119: as Sodom [Gen 13:12],
+E120: diligent [*ḥaruts*]
+E121: to heap up gold [*ḥaruts*; Zech 9:3]
+E122: and hastening
+E123: after wealth [Prov 28:22].
+E124: He who is greater
+E125: than his fellow [Sukkah 52a]
+E126: lows over his fodder [Job 6:5]
+E127: and neighs
+E128: over his provision.
+E129: From then
+E130: until now knowledge
+E131: and understanding have wandered off
+E132: and gone [Jer 9:9],
+E133: and they have perished
+E134: from the midst
+E135: of the assembly [Num 16:33].
 
-======== u2  (12 H, 13 E)
+======== u2  (38 H, 103 E)
 H1: כמה קשים אלו היעודים.
-H2: בהסתרת בינת נבונינו להיות היהודים עתידים.
-H3: לא ידעו ולא יבינו כסוס כפרד כיונה פותה כאילות השדה כיענים במדבר כעזי בריתא⟦99⟧ חבל על דאבדין⟦100⟧ שלמים וכן רבים חכמים מחוכמים יודעי דת ודין.
-H4: דור טהור בעיני אלהים ואדם אנשי אמת ליראה את השם למדין דור הלך לדרכו אל מקדשי אל נתנו לה מהלכים בין העומדים.
-H5: ודור בא רשע וגס רוח הלואי יהיו שוגגין ואל יהו מזידים.⟦101⟧ דור בדרך לבו הולך שובב דור מה רמו עיניו גבה עינים ורחב לבב דור טפש לבו כחלב.
-H6: ופניו כפני⟦102⟧ הכלב. דור עקש ופתלתול.
-H7: וכל הרוצה ליטול את השם יטול.⟦103⟧ דור תהפוכות מבקש גדולות ורמות.
-H8: יתפארו במה שאין בם קראו בשמותם עלי אדמות.
-H9: דור דורש לדמים ומרמות.
-H10: דור⟦104⟧ חופשי חדרי התורה ודורשי רשומות.
-H11: דור מבקשי עמל ואון רק רע כל היום כל המחלה.
-H12: ירים ראש מאד נעלה ודורו מבקש י"י ולמצא דברי חפץ כלתה נפשו חלף ועבר נסע ונגלה.
+H2: בהסתרת בינת נבונינו
+H3: להיות היהודים עתידים.
+H4: לא ידעו ולא יבינו
+H5: כסוס כפרד כיונה פותה
+H6: כאילות השדה כיענים במדבר
+H7: כעזי בריתא⟦99⟧
+H8: חבל על דאבדין⟦100⟧
+H9: שלמים וכן רבים
+H10: חכמים מחוכמים יודעי דת ודין.
+H11: דור טהור בעיני אלהים ואדם
+H12: אנשי אמת ליראה את השם למדין
+H13: דור הלך לדרכו אל מקדשי אל
+H14: נתנו לה מהלכים בין העומדים.
+H15: ודור בא רשע וגס רוח
+H16: הלואי יהיו שוגגין ואל יהו מזידים.⟦101⟧
+H17: דור בדרך לבו הולך שובב
+H18: דור מה רמו עיניו
+H19: גבה עינים ורחב לבב
+H20: דור טפש לבו כחלב.
+H21: ופניו כפני⟦102⟧ הכלב.
+H22: דור עקש ופתלתול.
+H23: וכל הרוצה ליטול את השם יטול.⟦103⟧
+H24: דור תהפוכות
+H25: מבקש גדולות ורמות.
+H26: יתפארו במה שאין בם
+H27: קראו בשמותם עלי אדמות.
+H28: דור דורש לדמים ומרמות.
+H29: דור⟦104⟧ חופשי חדרי התורה
+H30: ודורשי רשומות.
+H31: דור מבקשי עמל ואון
+H32: רק רע כל היום כל המחלה.
+H33: ירים ראש מאד נעלה
+H34: ודורו מבקש י"י
+H35: ולמצא דברי חפץ
+H36: כלתה נפשו
+H37: חלף ועבר
+H38: נסע ונגלה.
 
-E1: How hard are these destinies: that, with the hiding of the understanding of our men of understanding [Isa 29:14], the Jews should be ready [Esth 8:13] thus.
-E2: They do not know and do not understand [Ps 82:5]; they are like the horse, like the mule [Ps 32:9], like a silly dove [Hos 7:11], like the hinds of the field [Song 2:7], like the ostriches in the wilderness [Lam 4:3], like wild goats{99}.
-E3: Alas for those who are lost{100}: men who were whole, and likewise many [Nah 1:12], wise men made wise [Prov 30:24], who knew law and judgment [Esth 1:13].
-E4: A pure generation in the eyes of God and man [Prov 3:4], men of truth [Exod 18:21], trained to fear the Name [Deut 28:58]: a generation has gone [Eccl 1:4] on its way to the sanctuaries of God [Ps 73:17]; it was given ⚠1 a place to walk among those who stand [Zech 3:7].
-E5: And a generation comes [Eccl 1:4], wicked and coarse of spirit; would that they were in error and were not wilful.{101}
-E6: A generation that goes on backsliding in the way of its heart [Isa 57:17]; a generation, how lofty are its eyes [Prov 30:13], haughty of eyes and proud of heart [Ps 101:5]; a generation whose heart is gross like fat [Ps 119:70], and its face is like the face{102} of the dog.
-E7: A generation crooked and twisted [Deut 32:5], and whoever wishes to take the name takes it.{103}
-E8: A generation of perversities [Deut 32:20], which seeks great things [Jer 45:5] and high things.
-E9: They boast of what is not in them; they have called lands by their names [Ps 49:12].
-E10: A generation that seeks after blood and deceits [Ps 5:7].
-E11: A generation{104} [in which there are no more] of those who search the chambers [Prov 20:27] of the Torah and of those who interpret the hidden hints [Sanhedrin 104b].
-E12: A generation of seekers of trouble and iniquity [Ps 10:7], only evil all the day [Gen 6:5], every sickness [Exod 15:26].
-E13: Such a one lifts up his head [Ps 110:7], greatly exalted [Ps 47:10]; but he of his generation who seeks the Lord [Exod 33:7] and seeks to find words of delight [Eccl 12:10], his soul has pined away [Ps 84:3]; he has passed on and gone by [Isa 8:8], he is pulled up and removed [Isa 38:12].
+E1: How hard are these destinies:
+E2: that, with the hiding
+E3: of the understanding
+E4: of our men
+E5: of understanding [Isa 29:14],
+E6: the Jews should be ready [Esth 8:13]
+E7: thus. They do not know
+E8: and do not understand [Ps 82:5];
+E9: they are
+E10: like the horse,
+E11: like the mule [Ps 32:9],
+E12: like a silly dove [Hos 7:11],
+E13: like the hinds
+E14: of the field [Song 2:7],
+E15: like the ostriches
+E16: in the wilderness [Lam 4:3],
+E17: like wild goats{99}.
+E18: Alas for those
+E19: who are lost{100}:
+E20: men who were whole,
+E21: and likewise many [Nah 1:12],
+E22: wise men made wise [Prov 30:24],
+E23: who knew law
+E24: and judgment [Esth 1:13].
+E25: A pure generation
+E26: in the eyes
+E27: of God
+E28: and man [Prov 3:4],
+E29: men of truth [Exod 18:21],
+E30: trained to fear the Name [Deut 28:58]:
+E31: a generation has gone [Eccl 1:4]
+E32: on its way
+E33: to the sanctuaries
+E34: of God [Ps 73:17];
+E35: it was given ⚠1 a place
+E36: to walk
+E37: among those
+E38: who stand [Zech 3:7].
+E39: And a generation comes [Eccl 1:4],
+E40: wicked and coarse
+E41: of spirit;
+E42: would that they were
+E43: in error
+E44: and were not wilful.{101}
+E45: A generation
+E46: that goes
+E47: on backsliding
+E48: in the way
+E49: of its heart [Isa 57:17];
+E50: a generation,
+E51: how lofty are its eyes [Prov 30:13],
+E52: haughty of eyes
+E53: and proud
+E54: of heart [Ps 101:5];
+E55: a generation
+E56: whose heart is gross
+E57: like fat [Ps 119:70],
+E58: and its face is
+E59: like the face{102}
+E60: of the dog.
+E61: A generation crooked
+E62: and twisted [Deut 32:5],
+E63: and whoever wishes
+E64: to take the name takes it.{103}
+E65: A generation
+E66: of perversities [Deut 32:20],
+E67: which seeks great things [Jer 45:5]
+E68: and high things.
+E69: They boast
+E70: of what is not
+E71: in them;
+E72: they have called lands
+E73: by their names [Ps 49:12].
+E74: A generation
+E75: that seeks
+E76: after blood
+E77: and deceits [Ps 5:7].
+E78: A generation{104} [in which there are no more]
+E79: of those
+E80: who search the chambers [Prov 20:27]
+E81: of the Torah
+E82: and of those
+E83: who interpret the hidden hints [Sanhedrin 104b].
+E84: A generation
+E85: of seekers
+E86: of trouble
+E87: and iniquity [Ps 10:7],
+E88: only evil all the day [Gen 6:5],
+E89: every sickness [Exod 15:26].
+E90: Such a one lifts up his head [Ps 110:7],
+E91: greatly exalted [Ps 47:10];
+E92: but he
+E93: of his generation
+E94: who seeks the Lord [Exod 33:7]
+E95: and seeks
+E96: to find words
+E97: of delight [Eccl 12:10],
+E98: his soul has pined away [Ps 84:3];
+E99: he has passed
+E100: on and gone
+E101: by [Isa 8:8],
+E102: he is pulled up
+E103: and removed [Isa 38:12].
 
-======== u3  (19 H, 13 E)
-H1: מי האמין לשמועות דור נהפכו על ארצו שמיו.
-H2: אבדה חכמת חכמיו. אפס מוסר סף.
-H3: הצדק נאסף. הכבוד אל עמיו.
-H4: כמעט כמהו לא היה לפניו דור שכך עלה בימיו.
-H5: כי עושה שלום במרומיו שלח ידו בשלומיו.
-H6: י"י איש מלחמה הוא נלחם בם במלחמות תנופה.
-H7: י"י וכלי זעמו חצי שדי גירי דידיה וחרבו שלופה.
-H8: במות בשרושי בשבי ובביזה בחרבה וגדופה.
-H9: בסערה יחילהו ישופהו בסופה.
-H10: ואף גם זאת לא ימיש מעשות נאצות ולא ימנע.
-H11: ומגאותו וגאונו לא יכנע.
-H12: לגלות כי יארך. ובהיותו לרגלי צר ומצוק מדרך לא ירפה קשיו ולבב לא ירך.
-H13: אי שמים כמה עזים פני דור שכלו חייב⟦105⟧ אין איש שם על לב בראותו חמת המציק ירמוס לארץ חייו.
-H14: אם בשרירות לבו ילך למלאת מאוייו.
-H15: בבא עליהם צרות חוברות תחת שואה התגלגלו.
-H16: ולא ייראו ולא יזחלו.
-H17: מכת אכזרי הוכו ולא חלו.
-H18: ולא שתו לבם גם לזאת איש לבצעו מקצהו.
-H19: והעם לא שב עד המכהו.
+======== u3  (41 H, 94 E)
+H1: מי האמין לשמועות
+H2: דור נהפכו על ארצו שמיו.
+H3: אבדה חכמת חכמיו.
+H4: אפס מוסר סף.
+H5: הצדק נאסף.
+H6: הכבוד אל עמיו.
+H7: כמעט כמהו לא היה לפניו
+H8: דור שכך עלה בימיו.
+H9: כי עושה שלום במרומיו
+H10: שלח ידו בשלומיו.
+H11: י"י איש מלחמה
+H12: הוא נלחם בם במלחמות תנופה.
+H13: י"י וכלי זעמו
+H14: חצי שדי גירי דידיה
+H15: וחרבו שלופה.
+H16: במות בשרושי
+H17: בשבי ובביזה
+H18: בחרבה וגדופה.
+H19: בסערה יחילהו
+H20: ישופהו בסופה.
+H21: ואף גם זאת לא ימיש מעשות נאצות
+H22: ולא ימנע.
+H23: ומגאותו וגאונו לא יכנע.
+H24: לגלות כי יארך.
+H25: ובהיותו לרגלי צר ומצוק מדרך
+H26: לא ירפה קשיו
+H27: ולבב לא ירך.
+H28: אי שמים
+H29: כמה עזים פני דור שכלו חייב⟦105⟧
+H30: אין איש שם על לב
+H31: בראותו חמת המציק
+H32: ירמוס לארץ חייו.
+H33: אם בשרירות לבו ילך
+H34: למלאת מאוייו.
+H35: בבא עליהם צרות חוברות
+H36: תחת שואה התגלגלו.
+H37: ולא ייראו ולא יזחלו.
+H38: מכת אכזרי הוכו ולא חלו.
+H39: ולא שתו לבם גם לזאת
+H40: איש לבצעו מקצהו.
+H41: והעם לא שב עד המכהו.
 
-E1: Who has believed the reports [Isa 53:1] of a generation whose heavens were turned over upon its earth?
-E2: The wisdom of its wise men has perished [Isa 29:14]; discipline is no more, it is at an end; righteousness has been gathered, and honour, to its people [Gen 25:8].
-E3: There has hardly been one like it before it [2 Kgs 23:25], a generation in whose days such a thing has come about [a talmudic phrase].
-E4: For He who makes peace in His high places [Job 25:2] has put out His hand against those at peace with Him [Ps 55:21].
-E5: The Lord is a man of war [Exod 15:3]; He has fought against them in battles of brandishing [Isa 30:32]: the Lord and the weapons of His indignation [Isa 13:5], the arrows of the Almighty [Job 6:4], His own arrows, and His sword drawn [Num 22:23]; with death, with banishment [Ezra 7:26], with captivity and with plunder [Dan 11:33], with ruin ⚠2 and reviling [Ezek 5:15].
-E6: With a tempest He makes it writhe; He crushes it with a storm [Job 9:17; Ps 83:16].
-E7: And yet for all that [Lev 26:44] it does not cease from doing [Jer 17:8] blasphemies [Neh 9:18] and does not hold back, and from its pride and its arrogance [Isa 16:6] it is not humbled, however long the exile lasts ⚠3.
-E8: And while it is trodden under the feet of distress and anguish [Ps 119:143], it does not loosen its stubbornness, and its heart does not grow soft [Deut 20:3].
-E9: O heavens! How bold-faced is a generation that is wholly guilty!{105}
-E10: No man lays it to heart [Jer 12:11] when he sees the fury of the oppressor [Isa 51:13] trampling his life to the ground [Ps 7:6]; rather he walks in the stubbornness of his heart [Deut 29:18], to fill his desires.
-E11: When troubles came upon them, joined one to another, they rolled on under the ruin [Job 30:14], and they are not afraid and do not shrink back [Job 32:6].
-E12: They were struck with the blow of a cruel one [Jer 30:14], and they felt no pain [Jer 5:3].
-E13: They did not set their heart even to this [Exod 7:23], each one to his gain, from his own end [Isa 56:11]; and the people has not turned back to Him who strikes it [Isa 9:12].
+E1: Who has believed the reports [Isa 53:1]
+E2: of a generation
+E3: whose heavens were turned
+E4: over upon its earth?
+E5: The wisdom
+E6: of its wise men has perished [Isa 29:14];
+E7: discipline is no more,
+E8: it is
+E9: at an end;
+E10: righteousness has been gathered,
+E11: and honour,
+E12: to its people [Gen 25:8].
+E13: There has hardly been one
+E14: like it
+E15: before it [2 Kgs 23:25],
+E16: a generation
+E17: in whose days such a thing has come about [a talmudic phrase].
+E18: For He
+E19: who makes peace
+E20: in His high places [Job 25:2]
+E21: has put out His hand against those
+E22: at peace
+E23: with Him [Ps 55:21].
+E24: The Lord is a man
+E25: of war [Exod 15:3];
+E26: He has fought against them
+E27: in battles
+E28: of brandishing [Isa 30:32]:
+E29: the Lord
+E30: and the weapons
+E31: of His indignation [Isa 13:5],
+E32: the arrows
+E33: of the Almighty [Job 6:4],
+E34: His own arrows,
+E35: and His sword drawn [Num 22:23];
+E36: with death,
+E37: with banishment [Ezra 7:26],
+E38: with captivity
+E39: and with plunder [Dan 11:33],
+E40: with ruin ⚠2
+E41: and reviling [Ezek 5:15].
+E42: With a tempest He makes it writhe;
+E43: He crushes it
+E44: with a storm [Job 9:17; Ps 83:16].
+E45: And yet
+E46: for all
+E47: that [Lev 26:44]
+E48: it does not cease
+E49: from doing [Jer 17:8]
+E50: blasphemies [Neh 9:18]
+E51: and does not hold back,
+E52: and from its pride
+E53: and its arrogance [Isa 16:6]
+E54: it is not humbled,
+E55: however long the exile lasts ⚠3.
+E56: And while it is trodden
+E57: under the feet
+E58: of distress
+E59: and anguish [Ps 119:143],
+E60: it does not loosen its stubbornness,
+E61: and its heart does not grow soft [Deut 20:3].
+E62: O heavens!
+E63: How bold-faced is a generation
+E64: that is wholly guilty!{105}
+E65: No man lays it
+E66: to heart [Jer 12:11]
+E67: when he sees the fury
+E68: of the oppressor [Isa 51:13]
+E69: trampling his life
+E70: to the ground [Ps 7:6];
+E71: rather he walks
+E72: in the stubbornness
+E73: of his heart [Deut 29:18],
+E74: to fill his desires.
+E75: When troubles came
+E76: upon them,
+E77: joined one
+E78: to another,
+E79: they rolled
+E80: on under the ruin [Job 30:14],
+E81: and they are not afraid
+E82: and do not shrink back [Job 32:6].
+E83: They were struck
+E84: with the blow
+E85: of a cruel one [Jer 30:14],
+E86: and they felt no pain [Jer 5:3].
+E87: They did not set their heart even
+E88: to this [Exod 7:23],
+E89: each one
+E90: to his gain,
+E91: from his own end [Isa 56:11];
+E92: and the people has not turned back
+E93: to Him
+E94: who strikes it [Isa 9:12].
 
-======== u4  (15 H, 16 E)
-H1: בהנתן דת בפמליא של מעלה⟦106⟧ מפי עליון.
-H2: לשלח ישראל על רשעו ועל חטאתו לכלה וחרץ להכנעה ובזיון.
-H3: לקעקע הגלות מפנה לפנה יחד עשיר ואביון.
-H4: וימכרנו ביד אדונים קשה ומלך עז בר מריון⟦107⟧ אשמדאי וסיעתו ארי נוהם ודוב שוקק לביא וליש מהם ובר גוריון⟦108⟧ ושם אשתו לילית.
-H5: תהפך ידה זוטו של ים והשלולית.⟦109⟧ בת מטרד בן טמיון⟦110⟧ ושם שני בניו מחלון וכליון צבאו ופקודיו ממדבר באו מארץ גזרה הרי חול נהר סבטיון⟦111⟧ ראשים עליהם גבורי כח לעקור את הכל יוסף בן שודא⟦112⟧ ובן תמליון⟦113⟧ ויכתוב את כל תוקף ספר המקנה בגליון.
-H6: בצפורן שמיר די פרזלא מרעע בעט ברזל פרזלא הנדואה ויורד גללא בזע⟦114⟧ ונעשה המכר על תנאי.
-H7: שיקיפו הארץ בכל גבול ישראל עיר בלהבות כתנורו של עכנאי⟦115⟧ וכן קימו וקבלו למלאת.
-H8: ככל הנמצא כתוב בספר החמורות והקלות.
-H9: פשט גדוד וישטחו להם שטוח בבית ובשדה.
-H10: לא ימעט הבית מהיות סיפיו שני משחיתים זה יעט אל השלל וזה הנפש צודה.
-H11: וכל מתא לא פחיתא משיתין שידי⟦116⟧ והנשארים בהם אין מהם חולק מהרה תשובה עוזב ומודה.
-H12: אלה מפה להרג ואבדן שתין תיכלי⟦117⟧ מרי נפש ונוגי ואלה מפה בהך גיסא הלולי וחינגי⟦118⟧ אלה מפה נודדים ללחם איה לחרפות.
-H13: ואלה מפה כסעודת שלמה⟦119⟧ שפות הסיר הגדולה שפות אלה מפה נצרפו בחרב ובלהבה על אשר לא פשעו ועוו.
-H14: ואלה מפה לא נבעתו מן החרב ומגחלתם לא יכוו⟦120⟧ חזקו פניהם מסלע כאלו תו תחיה על מצחם התוו.
-H15: ישומו ישרים על זאת מקנאים לי"י ועל דבר זה כל הדווים ידוו⟦121⟧
+======== u4  (55 H, 141 E)
+H1: בהנתן דת בפמליא של מעלה⟦106⟧
+H2: מפי עליון.
+H3: לשלח ישראל על רשעו ועל חטאתו
+H4: לכלה וחרץ להכנעה ובזיון.
+H5: לקעקע הגלות מפנה לפנה
+H6: יחד עשיר ואביון.
+H7: וימכרנו ביד אדונים קשה
+H8: ומלך עז בר מריון⟦107⟧
+H9: אשמדאי וסיעתו
+H10: ארי נוהם ודוב שוקק
+H11: לביא וליש מהם
+H12: ובר גוריון⟦108⟧
+H13: ושם אשתו לילית.
+H14: תהפך ידה זוטו של ים והשלולית.⟦109⟧
+H15: בת מטרד בן טמיון⟦110⟧
+H16: ושם שני בניו מחלון וכליון
+H17: צבאו ופקודיו ממדבר באו
+H18: מארץ גזרה הרי חול
+H19: נהר סבטיון⟦111⟧
+H20: ראשים עליהם גבורי כח
+H21: לעקור את הכל
+H22: יוסף בן שודא⟦112⟧ ובן תמליון⟦113⟧
+H23: ויכתוב את כל תוקף
+H24: ספר המקנה בגליון.
+H25: בצפורן שמיר
+H26: די פרזלא מרעע
+H27: בעט ברזל
+H28: פרזלא הנדואה ויורד גללא בזע⟦114⟧
+H29: ונעשה המכר על תנאי.
+H30: שיקיפו הארץ בכל גבול ישראל
+H31: עיר בלהבות כתנורו של עכנאי⟦115⟧
+H32: וכן קימו וקבלו למלאת.
+H33: ככל הנמצא כתוב בספר החמורות והקלות.
+H34: פשט גדוד
+H35: וישטחו להם שטוח בבית ובשדה.
+H36: לא ימעט הבית מהיות סיפיו שני משחיתים
+H37: זה יעט אל השלל
+H38: וזה הנפש צודה.
+H39: וכל מתא לא פחיתא משיתין שידי⟦116⟧
+H40: והנשארים בהם אין מהם חולק מהרה תשובה
+H41: עוזב ומודה.
+H42: אלה מפה להרג ואבדן
+H43: שתין תיכלי⟦117⟧ מרי נפש ונוגי
+H44: ואלה מפה בהך גיסא הלולי וחינגי⟦118⟧
+H45: אלה מפה נודדים ללחם איה לחרפות.
+H46: ואלה מפה כסעודת שלמה⟦119⟧
+H47: שפות הסיר הגדולה שפות
+H48: אלה מפה נצרפו בחרב ובלהבה
+H49: על אשר לא פשעו ועוו.
+H50: ואלה מפה לא נבעתו מן החרב
+H51: ומגחלתם לא יכוו⟦120⟧
+H52: חזקו פניהם מסלע
+H53: כאלו תו תחיה על מצחם התוו.
+H54: ישומו ישרים על זאת מקנאים לי"י
+H55: ועל דבר זה כל הדווים ידוו⟦121⟧
 
-E1: When a decree was given [Esth 3:14] in the household on high{106}, from the mouth of the Most High [Lam 3:38], to send Israel away for its wickedness and for its sin, to destruction decreed [Isa 10:23], to subjection and contempt [Esth 1:18], to raze the exile from corner to corner, rich and poor together [Ps 49:3]: He sold it into the hand of a hard master and a fierce king [Isa 19:4], Bar Marion{107}: Ashmedai and his company, a growling lion and a prowling bear [Prov 28:15], the lioness and the lion among them [Isa 30:6], and Bar Gurion{108}.
-E2: And the name of his wife was Lilith (her hand overturns the bed of the sea and the channel{109}), daughter of Matred [Gen 36:39], son of Timyon{110}; and the names of his two sons were Mahlon and Chilion [Ruth 1:2; the names are used for their sense: sickness (*maḥalah*) and destruction (*killayon*)].
-E3: His host and those numbered of it [Num 2:4] came from the wilderness [Isa 21:1], from a land cut off [Lev 16:22], the mountains of sand, the river Sabbation{111}.
-E4: The heads over them [Exod 18:25], mighty in strength [Ps 103:20], ready to uproot everything [the Passover Haggadah]: Joseph ben Shuda ⚠4{112} and Ben Temalion{113}.
-E5: And he wrote with all authority [Esth 9:29] the deed of purchase [Jer 32:11] on a tablet [Isa 8:1], with a point of diamond [Jer 17:1], of iron that shatters [Dan 2:40], with a pen of iron [Jer 17:1], Indian iron [Avodah Zarah 16a], that goes down and splits marble{114}.
-E6: And the sale was made on a condition: that they should encircle the land, in all the territory of Israel, with anguish ⚠5 in flames [Jer 15:8], like the oven of Akhnai{115}.
-E7: And so they confirmed and took upon themselves [Esth 9:27] to fulfil it, according to all that is found written in the book [2 Chr 34:21], the grave things and the light.
-E8: A troop made a raid [Hos 7:1], and they spread themselves out [Num 11:32] in the house and in the field [Gen 39:5].
-E9: No house is too small to have [Exod 12:4] at its thresholds two destroyers: this one swoops on the spoil [1 Sam 14:32], and this one hunts the soul [1 Sam 24:12].
-E10: And there is no town with fewer than sixty demons{116}.
-E11: And of those who are left in them, none of them takes a share ⚠6 in speedy repentance, forsaking and confessing [Prov 28:13].
-E12: These on this side are for slaughter and destruction [Esth 9:5], sixty pains{117}, bitter of soul [Judg 18:25] and grieved [Zeph 3:18]; and these on that side, on the other hand, have wedding feasts and dances{118}.
-E13: These on this side wander for bread, where is it?
-E14: [Job 15:23], to reproaches [Dan 12:2]; and these on that side have the like of Solomon's banquet{119}: set on the great pot [2 Kgs 4:38], set it on [Ezek 24:3].
-E15: These on this side were refined by sword and by flame [Dan 11:33] for what they did not transgress and did not do wrong; and these on that side were not terrified by the sword [1 Chr 21:30], and by their glowing coal they are not burned{120}; they have made their faces harder than rock [Jer 5:3], as if the *tav* of "you shall live" had been marked on their foreheads [Ezek 9:4].
-E16: The upright are appalled at this [Job 17:8], those who are zealous for the Lord; and over this thing all who grieve will grieve{121}.
+E1: When a decree was given [Esth 3:14]
+E2: in the household
+E3: on high{106},
+E4: from the mouth
+E5: of the Most High [Lam 3:38],
+E6: to send Israel away
+E7: for its wickedness
+E8: and for its sin,
+E9: to destruction decreed [Isa 10:23],
+E10: to subjection
+E11: and contempt [Esth 1:18],
+E12: to raze the exile
+E13: from corner
+E14: to corner,
+E15: rich and poor together [Ps 49:3]:
+E16: He sold it
+E17: into the hand
+E18: of a hard master
+E19: and a fierce king [Isa 19:4],
+E20: Bar Marion{107}:
+E21: Ashmedai and his company,
+E22: a growling lion
+E23: and a prowling bear [Prov 28:15],
+E24: the lioness
+E25: and the lion
+E26: among them [Isa 30:6],
+E27: and Bar Gurion{108}.
+E28: And the name
+E29: of his wife was Lilith (her hand overturns the bed of the sea and the channel{109}),
+E30: daughter of Matred [Gen 36:39],
+E31: son of Timyon{110};
+E32: and the names
+E33: of his two sons were Mahlon
+E34: and Chilion [Ruth 1:2; the names are used for their sense: sickness (*maḥalah*) and destruction (*killayon*)].
+E35: His host
+E36: and those numbered
+E37: of it [Num 2:4]
+E38: came from the wilderness [Isa 21:1],
+E39: from a land cut off [Lev 16:22],
+E40: the mountains
+E41: of sand,
+E42: the river Sabbation{111}.
+E43: The heads
+E44: over them [Exod 18:25],
+E45: mighty in strength [Ps 103:20],
+E46: ready to uproot everything [the Passover Haggadah]:
+E47: Joseph ben Shuda ⚠4{112}
+E48: and Ben Temalion{113}.
+E49: And he wrote
+E50: with all authority [Esth 9:29]
+E51: the deed
+E52: of purchase [Jer 32:11]
+E53: on a tablet [Isa 8:1],
+E54: with a point
+E55: of diamond [Jer 17:1],
+E56: of iron
+E57: that shatters [Dan 2:40],
+E58: with a pen
+E59: of iron [Jer 17:1],
+E60: Indian iron [Avodah Zarah 16a],
+E61: that goes down
+E62: and splits marble{114}.
+E63: And the sale was made
+E64: on a condition:
+E65: that they should encircle the land,
+E66: in all the territory
+E67: of Israel,
+E68: with anguish ⚠5
+E69: in flames [Jer 15:8],
+E70: like the oven
+E71: of Akhnai{115}.
+E72: And so they confirmed
+E73: and took
+E74: upon themselves [Esth 9:27]
+E75: to fulfil it,
+E76: according to all
+E77: that is found written
+E78: in the book [2 Chr 34:21],
+E79: the grave things
+E80: and the light.
+E81: A troop made a raid [Hos 7:1],
+E82: and they spread themselves out [Num 11:32]
+E83: in the house
+E84: and in the field [Gen 39:5].
+E85: No house is too small
+E86: to have [Exod 12:4]
+E87: at its thresholds two destroyers:
+E88: this one swoops
+E89: on the spoil [1 Sam 14:32],
+E90: and this one hunts the soul [1 Sam 24:12].
+E91: And there is no town
+E92: with fewer
+E93: than sixty demons{116}.
+E94: And of those
+E95: who are left
+E96: in them,
+E97: none of them takes a share ⚠6
+E98: in speedy repentance,
+E99: forsaking and confessing [Prov 28:13].
+E100: These on this side are
+E101: for slaughter
+E102: and destruction [Esth 9:5],
+E103: sixty pains{117},
+E104: bitter of soul [Judg 18:25]
+E105: and grieved [Zeph 3:18];
+E106: and these
+E107: on that side,
+E108: on the other hand,
+E109: have wedding feasts
+E110: and dances{118}.
+E111: These on this side wander
+E112: for bread,
+E113: where is it?
+E114: [Job 15:23],
+E115: to reproaches [Dan 12:2];
+E116: and these
+E117: on that side have the
+E118: like of Solomon's banquet{119}:
+E119: set on the great pot [2 Kgs 4:38],
+E120: set it
+E121: on [Ezek 24:3].
+E122: These on this side were refined
+E123: by sword
+E124: and by flame [Dan 11:33]
+E125: for what they did not transgress
+E126: and did not do wrong;
+E127: and these
+E128: on that side were not terrified
+E129: by the sword [1 Chr 21:30],
+E130: and by their glowing coal they are not burned{120};
+E131: they have made their faces harder
+E132: than rock [Jer 5:3],
+E133: as if the *tav*
+E134: of "you shall live" had been marked
+E135: on their foreheads [Ezek 9:4].
+E136: The upright are appalled
+E137: at this [Job 17:8],
+E138: those who are zealous
+E139: for the Lord;
+E140: and over this thing all
+E141: who grieve will grieve{121}.
 
-======== u5  (24 H, 22 E)
-H1: כן ארזות הדור הזה רבו משובותיו ומעליו.
-H2: עצמו הרוגיו קטולי⟦122⟧ ורבו חלליו.
-H3: בלתי יחידים סגולות מתי מספר כמעט למיעוטם בטלים.
-H4: כחטה בכרי אחד בתוך עשרת אלפים סכלים אולי ימצאון ביגיעה רבה זער שם זער שם כמלקט שבלים.
-H5: כביכול מך ערכם נבזים ושפלים.
-H6: נותרו נדחים שוממים ונאנחים.
-H7: כשושנה בין החוחים. המת מהם מת ועמו תמות חכמתו ירד אחריו כבודו יקח הכל במותו.
-H8: ויצא חטר מגזעו ונצר משרשיו שוא תהיה תמורתו.
-H9: עוד מעט ונשאר הדור נעור ורק שליח וערטיל⟦123⟧ מעט מעט מתנונה והולך⟦124⟧ קמא קמא בטיל⟦125⟧ ואחריהם ראיתי את הארץ והנה תהו ובהו וחשך ומשואה.
-H10: יראה הרואה אותה לא תחטיא הנה באה.
-H11: אראנו ולא רחוק. יום חשך ואפלה יום ההוא ירחק חק.
-H12: העולם שומם והדור יתום.
-H13: יפשה הנגע מראשו ועד רגליו אין בו מתום.
-H14: בהרתו תתפשט וצרעתו תפרח וחכמת סופריו תסרח.⟦126⟧ והמשתכר משתכר לשאוב מים ועצים לחטוב.
-H15: לא ללמד ולא לכתוב.
-H16: וכי ימצא הלל רשע באדמה ימלא רוח חכמה.
-H17: בהנהגת המדינה ובמילי דעלמא.
-H18: ואשר כח בו לעשות חיל בכל מאמצי כח ביד רמה.
-H19: יהיה להם לראש יעשוהו במה.
-H20: האיש הזה קדוש יאמר לו.
-H21: אליו יכרעו אומיא ולישניא.
-H22: יעבדוהו עמים יהון פלחין ליה דריא.
-H23: והחכם כי ידבר נפלאות אתיא ותמהיא מוכיח בשער על עובדיהן בישיא.
-H24: סנו ליה בני מתיה משום דמוכח להו במילי דשמיא⟦127⟧ כאלו חס ושלום בימים ההמה תאבד חכמה תפוג תורה ותשתכח מישראל⟦128⟧ אוי מי יחיה משומו אל.
+======== u5  (60 H, 138 E)
+H1: כן ארזות הדור הזה
+H2: רבו משובותיו ומעליו.
+H3: עצמו הרוגיו קטולי⟦122⟧
+H4: ורבו חלליו.
+H5: בלתי יחידים סגולות מתי מספר
+H6: כמעט למיעוטם בטלים.
+H7: כחטה בכרי
+H8: אחד בתוך עשרת אלפים סכלים
+H9: אולי ימצאון ביגיעה רבה
+H10: זער שם זער שם
+H11: כמלקט שבלים.
+H12: כביכול מך ערכם
+H13: נבזים ושפלים.
+H14: נותרו נדחים שוממים ונאנחים.
+H15: כשושנה בין החוחים.
+H16: המת מהם מת
+H17: ועמו תמות חכמתו
+H18: ירד אחריו כבודו
+H19: יקח הכל במותו.
+H20: ויצא חטר מגזעו ונצר משרשיו
+H21: שוא תהיה תמורתו.
+H22: עוד מעט ונשאר הדור נעור ורק
+H23: שליח וערטיל⟦123⟧
+H24: מעט מעט מתנונה והולך⟦124⟧
+H25: קמא קמא בטיל⟦125⟧
+H26: ואחריהם ראיתי את הארץ
+H27: והנה תהו ובהו וחשך ומשואה.
+H28: יראה הרואה אותה
+H29: לא תחטיא הנה באה.
+H30: אראנו ולא רחוק.
+H31: יום חשך ואפלה
+H32: יום ההוא ירחק חק.
+H33: העולם שומם והדור יתום.
+H34: יפשה הנגע מראשו ועד רגליו
+H35: אין בו מתום.
+H36: בהרתו תתפשט וצרעתו תפרח
+H37: וחכמת סופריו תסרח.⟦126⟧
+H38: והמשתכר משתכר
+H39: לשאוב מים ועצים לחטוב.
+H40: לא ללמד ולא לכתוב.
+H41: וכי ימצא הלל רשע באדמה
+H42: ימלא רוח חכמה.
+H43: בהנהגת המדינה ובמילי דעלמא.
+H44: ואשר כח בו לעשות חיל
+H45: בכל מאמצי כח ביד רמה.
+H46: יהיה להם לראש
+H47: יעשוהו במה.
+H48: האיש הזה קדוש יאמר לו.
+H49: אליו יכרעו אומיא ולישניא.
+H50: יעבדוהו עמים
+H51: יהון פלחין ליה דריא.
+H52: והחכם כי ידבר נפלאות
+H53: אתיא ותמהיא
+H54: מוכיח בשער על עובדיהן בישיא.
+H55: סנו ליה בני מתיה
+H56: משום דמוכח להו במילי דשמיא⟦127⟧
+H57: כאלו חס ושלום בימים ההמה
+H58: תאבד חכמה תפוג תורה
+H59: ותשתכח מישראל⟦128⟧
+H60: אוי מי יחיה משומו אל.
 
-E1: Such are the paths ⚠7 of this generation [Job 8:13]: its backslidings and its trespasses are many [Jer 5:6]; its slain, the killed{122}, are mighty in number, and its fallen are many [Prov 7:26].
-E2: Except for single treasured ones, men few in number, almost [Ps 105:12] null because of their fewness: like a grain of wheat in a heap, one among ten thousand fools.
-E3: Perhaps they will be found with great toil, a little here, a little there [Isa 28:10], as one who gleans ears of grain [Isa 17:5].
-E4: Their value, as it were, is low [Lev 27:8]; they are despised and lowly.
-E5: They are left outcast, desolate and sighing, like a lily among the thorns [Song 2:2].
-E6: He of them who dies, dies, and with him his wisdom dies [Job 12:2]; his glory goes down after him, and he takes everything at his death [against Ps 49:18].
-E7: And a shoot comes out from his stock, and a branch from his roots [Isa 11:1]: emptiness will be his exchange [Job 15:31].
-E8: A little longer, and the generation is left shaken out and empty [Neh 5:13], stripped and naked{123}; little by little [Exod 23:30] it goes on wasting away{124}; the first, as each one comes, is annulled{125}.
-E9: And after them I looked at the earth, and behold, it was waste and void [Jer 4:23], and darkness and devastation [Zeph 1:15].
-E10: Let him who sees see it: it will not miss; behold, it comes [Ezek 7:10].
-E11: I see it, and it is not far off [Num 24:17, where: "but not near"]: a day of darkness and gloom [Zeph 1:15]; on that day the boundary will be far removed [Mic 7:11].
-E12: The world is desolate, and the generation is orphaned [Chagigah 3b].
-E13: The plague will spread; from its head to its feet [Lev 13:12] there is no soundness in it [Isa 1:6].
-E14: Its bright spot will spread and its leprosy will break out [Lev 13:12], and the wisdom of its scribes will rot.{126}
-E15: And he who earns wages earns them [Hag 1:6] to draw water and to hew wood [Josh 9:21], not to teach and not to write.
-E16: And when a wicked man who boasts [Ps 10:3] ⚠8 is found on the earth, he is filled with the spirit of wisdom [Deut 34:9] in the governing of the state and in the matters of the world.
-E17: And he who has strength in him to do mightily, with all the forces of strength [Job 36:19], with a high hand [Exod 14:8], will be their head [Judg 11:8]; they will make him a high place.
-E18: This man will be called holy [Isa 4:3].
-E19: To him nations and tongues [Dan 3:7] will bow; peoples will serve him [Gen 27:29]; the generations will worship him [Dan 7:14].
-E20: But the wise man, when he speaks wonders [Dan 11:36], signs and marvels [Dan 3:33], and reproves in the gate [Amos 5:10] for their evil deeds: the people of his town hate him, because he rebukes them in matters of Heaven{127}.
-E21: It is as if, God forbid, in those days wisdom will perish [Isa 29:14], and the Torah will grow numb [Hab 1:4] and be forgotten in Israel{128}.
-E22: Alas, who will live when God does this [Num 24:23]?
+E1: Such are the paths ⚠7
+E2: of this generation [Job 8:13]:
+E3: its backslidings
+E4: and its trespasses are many [Jer 5:6];
+E5: its slain,
+E6: the killed{122},
+E7: are mighty
+E8: in number,
+E9: and its fallen are many [Prov 7:26].
+E10: Except for single treasured ones,
+E11: men few
+E12: in number,
+E13: almost [Ps 105:12]
+E14: null because
+E15: of their fewness:
+E16: like a grain
+E17: of wheat
+E18: in a heap,
+E19: one among ten thousand fools.
+E20: Perhaps they will be found
+E21: with great toil,
+E22: a little here,
+E23: a little there [Isa 28:10],
+E24: as one
+E25: who gleans ears
+E26: of grain [Isa 17:5].
+E27: Their value,
+E28: as it were,
+E29: is low [Lev 27:8];
+E30: they are despised
+E31: and lowly.
+E32: They are left outcast,
+E33: desolate and sighing,
+E34: like a lily
+E35: among the thorns [Song 2:2].
+E36: He of them
+E37: who dies,
+E38: dies, and
+E39: with him his wisdom dies [Job 12:2];
+E40: his glory goes down
+E41: after him,
+E42: and he takes everything
+E43: at his death [against Ps 49:18].
+E44: And a shoot comes out
+E45: from his stock,
+E46: and a branch
+E47: from his roots [Isa 11:1]:
+E48: emptiness will be his exchange [Job 15:31].
+E49: A little longer,
+E50: and the generation is left shaken out
+E51: and empty [Neh 5:13],
+E52: stripped and naked{123};
+E53: little by little [Exod 23:30]
+E54: it goes
+E55: on wasting away{124};
+E56: the first,
+E57: as each one comes,
+E58: is annulled{125}.
+E59: And after them I looked
+E60: at the earth,
+E61: and behold,
+E62: it was waste
+E63: and void [Jer 4:23],
+E64: and darkness
+E65: and devastation [Zeph 1:15].
+E66: Let him
+E67: who sees see it:
+E68: it will not miss;
+E69: behold, it comes [Ezek 7:10].
+E70: I see it,
+E71: and it is not far off [Num 24:17, where: "but not near"]:
+E72: a day
+E73: of darkness
+E74: and gloom [Zeph 1:15];
+E75: on that day the boundary will be far removed [Mic 7:11].
+E76: The world is desolate,
+E77: and the generation is orphaned [Chagigah 3b].
+E78: The plague will spread;
+E79: from its head
+E80: to its feet [Lev 13:12]
+E81: there is no soundness
+E82: in it [Isa 1:6].
+E83: Its bright spot will spread
+E84: and its leprosy will break out [Lev 13:12],
+E85: and the wisdom
+E86: of its scribes will rot.{126}
+E87: And he
+E88: who earns wages earns them [Hag 1:6]
+E89: to draw water
+E90: and to hew wood [Josh 9:21],
+E91: not to teach
+E92: and not
+E93: to write.
+E94: And when a wicked man
+E95: who boasts [Ps 10:3] ⚠8 is found
+E96: on the earth,
+E97: he is filled
+E98: with the spirit
+E99: of wisdom [Deut 34:9]
+E100: in the governing
+E101: of the state
+E102: and in the matters
+E103: of the world.
+E104: And he
+E105: who has strength
+E106: in him
+E107: to do mightily,
+E108: with all the forces
+E109: of strength [Job 36:19],
+E110: with a high hand [Exod 14:8],
+E111: will be their head [Judg 11:8];
+E112: they will make him a high place.
+E113: This man will be called holy [Isa 4:3].
+E114: To him nations
+E115: and tongues [Dan 3:7]
+E116: will bow;
+E117: peoples will serve him [Gen 27:29];
+E118: the generations will worship him [Dan 7:14].
+E119: But the wise man,
+E120: when he speaks wonders [Dan 11:36],
+E121: signs and marvels [Dan 3:33],
+E122: and reproves
+E123: in the gate [Amos 5:10]
+E124: for their evil deeds:
+E125: the people
+E126: of his town hate him,
+E127: because he rebukes them
+E128: in matters
+E129: of Heaven{127}.
+E130: It is
+E131: as if,
+E132: God forbid,
+E133: in those days wisdom will perish [Isa 29:14],
+E134: and the Torah will grow numb [Hab 1:4]
+E135: and be forgotten
+E136: in Israel{128}.
+E137: Alas, who will live
+E138: when God does this [Num 24:23]?

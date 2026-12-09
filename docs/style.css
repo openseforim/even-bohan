@@ -1,0 +1,6 @@
+/* Even Boḥan: the editor's line division of the Hebrew (scripts/lines.py). In the Sentences view one row is one
+   line, beside the English of that line; a pair that holds two lines shows them one under the other. */
+.row p.he br.vl,.row p.he .vgap{display:none}
+.os-sent .row.segd.lined p.he br.vl{display:inline}
+.os-sent .row.segd.lined .os-pair + .os-pair > p{border-top:0;padding-top:0;margin-top:.1em}
+@media (max-width:720px){.os-sent .row.segd.lined .os-pair + .os-pair{border-top:0;padding-top:0;margin-top:.5em}}

@@ -1,189 +1,693 @@
 # Part 3: The wish to be a woman
 # Write the alignment to part-03.align.txt (see scripts/seg_align.py)
 
-======== u1  (9 H, 7 E)
-H1: אוי לי אמי ילידתני בן זכר הפסדתי⟦68⟧ הפסד מרובה ויצא כל שכר שתום העין אטום הלב נוסדתי.
-H2: ערל לב וערל בשר נולדתי.
-H3: לשלשת ימים כרת שרי ולשמנה ערלת בשרי.
-H4: אך אמנה שתי אזני ולבי ורעיוני.
-H5: לא קדמו לבא בברית י"י.
-H6: לא גלו חרפה מעליהם ולא הסירוה מקרבם.
-H7: ערלתם בהם מום בם.
-H8: לשקר שמרו עד הלום ולריק עמלו.
-H9: כי מיום צאתם לאויר העולם שכלו חשך לא מלו.
+======== u1  (15 H, 37 E)
+H1: אוי לי אמי ילידתני בן זכר
+H2: הפסדתי⟦68⟧ הפסד מרובה ויצא כל שכר
+H3: שתום העין אטום הלב נוסדתי.
+H4: ערל לב וערל בשר נולדתי.
+H5: לשלשת ימים כרת שרי
+H6: ולשמנה ערלת בשרי.
+H7: אך אמנה שתי אזני ולבי ורעיוני.
+H8: לא קדמו לבא בברית י"י.
+H9: לא גלו חרפה מעליהם
+H10: ולא הסירוה מקרבם.
+H11: ערלתם בהם מום בם.
+H12: לשקר שמרו עד הלום
+H13: ולריק עמלו.
+H14: כי מיום צאתם לאויר העולם
+H15: שכלו חשך לא מלו.
 
-E1: Woe to me, my mother, that you bore me [Jer 15:10] a male child [Jer 20:15]!
-E2: I have lost{68}: a great loss, and all gain is gone.
-E3: Blind of eye [Num 24:3], closed of heart was I founded; uncircumcised in heart and uncircumcised in flesh [Ezek 44:9] was I born.
-E4: At three days my navel cord was cut [Ezek 16:4], and at eight the foreskin of my flesh [Lev 12:3].
-E5: But truly my two ears, my heart and my thoughts were not early to enter the covenant of the Lord [Deut 29:11].
-E6: They did not roll the reproach from off them [Josh 5:9] and did not remove it from within them; their foreskin is in them, a blemish is in them [Lev 22:25, with "their foreskin" for "their corruption"].
-E7: In vain they have kept watch [1 Sam 25:21] until now, and for nothing they have laboured [Isa 49:4]; for from the day they came out into the air of the world, which is all darkness ⚠1, they were not circumcised [Josh 5:5].
+E1: Woe to me,
+E2: my mother,
+E3: that you bore me [Jer 15:10]
+E4: a male child [Jer 20:15]!
+E5: I have lost{68}:
+E6: a great loss,
+E7: and all gain is gone.
+E8: Blind of eye [Num 24:3],
+E9: closed of heart was I founded;
+E10: uncircumcised in heart
+E11: and uncircumcised
+E12: in flesh [Ezek 44:9]
+E13: was I born.
+E14: At three days my navel cord was cut [Ezek 16:4],
+E15: and at eight the foreskin
+E16: of my flesh [Lev 12:3].
+E17: But truly my two ears,
+E18: my heart
+E19: and my thoughts were not early
+E20: to enter the covenant
+E21: of the Lord [Deut 29:11].
+E22: They did not roll the reproach
+E23: from off them [Josh 5:9]
+E24: and did not remove it
+E25: from within them;
+E26: their foreskin is
+E27: in them,
+E28: a blemish is
+E29: in them [Lev 22:25, with "their foreskin" for "their corruption"].
+E30: In vain they have kept watch [1 Sam 25:21]
+E31: until now,
+E32: and for nothing they have laboured [Isa 49:4];
+E33: for from the day they came out
+E34: into the air
+E35: of the world,
+E36: which is all darkness ⚠1,
+E37: they were not circumcised [Josh 5:5].
 
-======== u2  (9 H, 5 E)
+======== u2  (15 H, 48 E)
 H1: ארור האיש בשר את אבי.
-H2: יולד לך בן חכם ועדיף מנביא⟦69⟧ עבדת הקדש עליו כישמעאל בן פאבי⟦70⟧ על הרי בשמים ירוץ למהר כאיל וכצבי לא יטמא בהם בגלולי עמו להחלו.
-H3: יבנה היכל המדע על תלוי.
-H4: נר דלוק על ראשו⟦71⟧ ההולכים בחשך לאורו ילכו בהלו.
-H5: דם יחשב לאיש ההוא המבשר קללה תחשב לו.
-H6: כמה נתעותו נתיבות גלגלו.
-H7: וכמה טעה באצטגנינות שלו⟦72⟧ לשון שקר פי כסיל מחתה לו.
-H8: כי הפך לראש משפט ושטה.
-H9: שנה הדין והחליף השטה.⟦73⟧
+H2: יולד לך בן חכם ועדיף מנביא⟦69⟧
+H3: עבדת הקדש עליו כישמעאל בן פאבי⟦70⟧
+H4: על הרי בשמים ירוץ למהר כאיל וכצבי
+H5: לא יטמא בהם בגלולי עמו להחלו.
+H6: יבנה היכל המדע על תלוי.
+H7: נר דלוק על ראשו⟦71⟧
+H8: ההולכים בחשך לאורו ילכו בהלו.
+H9: דם יחשב לאיש ההוא המבשר
+H10: קללה תחשב לו.
+H11: כמה נתעותו נתיבות גלגלו.
+H12: וכמה טעה באצטגנינות שלו⟦72⟧
+H13: לשון שקר פי כסיל מחתה לו.
+H14: כי הפך לראש משפט ושטה.
+H15: שנה הדין והחליף השטה.⟦73⟧
 
-E1: Cursed be the man who brought the news to my father: A son is born to you [Jer 20:15], a wise man, and better than a prophet{69}; the service of the holy things is upon him [Num 7:9] like Ishmael ben Phabi{70}; on the mountains of spices he will run, swift as a deer and a gazelle [Song 8:14]; he will not defile himself with them, with the idols of his people, to profane himself [Lev 21:4; Ezek 20:7]; he will build the temple of knowledge on its mound ⚠2 [Jer 30:18]; a lamp is lit on his head{71}; those who walk in darkness [Isa 9:1] will walk by his light when it shines [Job 29:3].
-E2: Blood shall be reckoned to that man [Lev 17:4], the bringer of news; it shall be counted a curse to him [Prov 27:14].
-E3: How crooked ⚠3 were the paths of his sphere, and how he erred in his astrology{72}!
-E4: A lying tongue [Prov 26:28], a fool's mouth is his ruin [Prov 18:7].
-E5: For he turned justice to gall [Amos 6:12] and went astray; he changed the ruling and reversed the opinion{73}.
+E1: Cursed be the man
+E2: who brought the news
+E3: to my father:
+E4: A son is born
+E5: to you [Jer 20:15],
+E6: a wise man,
+E7: and better
+E8: than a prophet{69};
+E9: the service
+E10: of the holy things is
+E11: upon him [Num 7:9]
+E12: like Ishmael ben Phabi{70};
+E13: on the mountains
+E14: of spices he will run,
+E15: swift as a deer
+E16: and a gazelle [Song 8:14];
+E17: he will not defile himself
+E18: with them,
+E19: with the idols
+E20: of his people,
+E21: to profane himself [Lev 21:4; Ezek 20:7];
+E22: he will build the temple
+E23: of knowledge
+E24: on its mound ⚠2 [Jer 30:18];
+E25: a lamp is lit
+E26: on his head{71};
+E27: those who walk
+E28: in darkness [Isa 9:1]
+E29: will walk
+E30: by his light
+E31: when it shines [Job 29:3].
+E32: Blood shall be reckoned
+E33: to that man [Lev 17:4],
+E34: the bringer
+E35: of news;
+E36: it shall be counted a curse
+E37: to him [Prov 27:14].
+E38: How crooked ⚠3 were the paths
+E39: of his sphere,
+E40: and how he erred
+E41: in his astrology{72}!
+E42: A lying tongue [Prov 26:28],
+E43: a fool's mouth is his ruin [Prov 18:7].
+E44: For he turned justice
+E45: to gall [Amos 6:12]
+E46: and went astray;
+E47: he changed the ruling
+E48: and reversed the opinion{73}.
 
-======== u3  (23 H, 10 E)
+======== u3  (37 H, 84 E)
 H1: אוי למי שבניו זכרים⟦74⟧.
 H2: הוטל עליהם עול כבד סיגים וגדרים.
-H3: מהן בצינעא מהם בפרהסיא מהן במראית העין מהן בחדרי חדרים.
-H4: חקים חזקים ומצות נוראות.
-H5: שלשה עשר ושש מאות.
-H6: ומי האיש הלזה. שיקיים מה שכתוב בזה⟦75⟧ והיך יוכל להנצל.
-H7: זריז או עצל. שלא יכשל ויחת.
-H8: או לא יפול באחת.
-H9: ואף גם זאת לא יצא ידי חובתו הרשומה.
-H10: כי יצר תושיה ומזמה.
-H11: אם לא יעסוק בתורה ויפלפל בחכמה⟦76⟧ פירושי תורה ותעודה.
-H12: ספרא וספרי תוספתא וכלא תלמודא.
-H13: והחכמה עמודיה שבעה. אל על ינשאו מהר וגבעה.
-H14: הנה ההגיון. עמק עיון וגיא חזיון.
-H15: וחדוד חכמת המספר. לא יאמינו כי יסופר וחכמת המדות.
-H16: לא ישיגוה ענוגי העם בשדה ושדות.
-H17: בה ידע החוקר אם יהום.
-H18: גבהי שמים וחקר תהום.
-H19: ולא ימצאו יושבי במלונה.
-H20: קצה לתכונה. ואם גלגל חוזר ומזלות קבועים⟦77⟧ אם הם נדים ונעים.
-H21: ובחכמת הטבע. מעלות בסלם שבע.
-H22: ובחכמות האלהות. והצורות הטהורות.
-H23: והמה עשרה שהן עשר ספירות. מי ימלל גבורות.
+H3: מהן בצינעא מהם בפרהסיא
+H4: מהן במראית העין מהן בחדרי חדרים.
+H5: חקים חזקים ומצות נוראות.
+H6: שלשה עשר ושש מאות.
+H7: ומי האיש הלזה.
+H8: שיקיים מה שכתוב בזה⟦75⟧
+H9: והיך יוכל להנצל.
+H10: זריז או עצל.
+H11: שלא יכשל ויחת.
+H12: או לא יפול באחת.
+H13: ואף גם זאת לא יצא ידי חובתו הרשומה.
+H14: כי יצר תושיה ומזמה.
+H15: אם לא יעסוק בתורה ויפלפל בחכמה⟦76⟧
+H16: פירושי תורה ותעודה.
+H17: ספרא וספרי תוספתא וכלא תלמודא.
+H18: והחכמה עמודיה שבעה.
+H19: אל על ינשאו מהר וגבעה.
+H20: הנה ההגיון.
+H21: עמק עיון וגיא חזיון.
+H22: וחדוד חכמת המספר.
+H23: לא יאמינו כי יסופר
+H24: וחכמת המדות.
+H25: לא ישיגוה ענוגי העם בשדה ושדות.
+H26: בה ידע החוקר אם יהום.
+H27: גבהי שמים וחקר תהום.
+H28: ולא ימצאו יושבי במלונה.
+H29: קצה לתכונה.
+H30: ואם גלגל חוזר ומזלות קבועים⟦77⟧
+H31: אם הם נדים ונעים.
+H32: ובחכמת הטבע.
+H33: מעלות בסלם שבע.
+H34: ובחכמות האלהות.
+H35: והצורות הטהורות.
+H36: והמה עשרה שהן עשר ספירות.
+H37: מי ימלל גבורות.
 
-E1: Woe to him whose children are males{74}!
-E2: A heavy yoke [1 Kgs 12:4] has been laid on them, fences and hedges, some in private, some in public, some for appearance's sake, some in the innermost chambers: strong statutes and awesome commandments, six hundred and thirteen.
-E3: And who is that man [Gen 24:65] who will fulfil what is written in this{75}?
-E4: And how can he be saved, the quick or the lazy, so as not to stumble and be dismayed, or not to fall at once [Prov 28:18]?
-E5: And yet for all that [Lev 26:44] he has not discharged his recorded duty, though he keep sound wisdom and discretion [Prov 3:21], unless he occupies himself with the Torah and argues keenly in wisdom{76}: the commentaries of Torah and testimony [Isa 8:20], *Sifra* and *Sifrei*, Tosefta and all the Talmud [Shevuot 41b].
-E6: And wisdom, her pillars are seven [Prov 9:1]; on high they are lifted above mountain and hill [Isa 40:4].
-E7: Here is logic, a valley of study and a ravine of vision [Isa 22:5]; and the sharpness of the science of number: they will not believe it when it is told [Hab 1:5]; and the science of measures: the pampered of the people will not attain it in field after field [Eccl 2:8; the words are taken as "field and fields"].
-E8: By it the inquirer will know, if he is stirred to it ⚠4, the heights of heaven [Job 11:8] and the recesses of the deep [Job 38:16]; and those who sit in a hut ⚠5 will not find an end to astronomy [Nah 2:10; *tekhunah*, "store", is also the word for astronomy]: whether the sphere revolves and the constellations are fixed{77}, or whether they move and wander.
-E9: And in natural science there are seven steps on the ladder; and in the divine sciences, the pure forms, and they are ten, which are the ten *sefirot*.
-E10: Who can utter the mighty deeds [Ps 106:2]?
+E1: Woe to him
+E2: whose children are males{74}!
+E3: A heavy yoke [1 Kgs 12:4]
+E4: has been laid
+E5: on them,
+E6: fences and hedges,
+E7: some in private,
+E8: some in public,
+E9: some for appearance's sake,
+E10: some in the innermost chambers:
+E11: strong statutes
+E12: and awesome commandments,
+E13: six hundred
+E14: and thirteen.
+E15: And who is
+E16: that man [Gen 24:65]
+E17: who will fulfil what is written
+E18: in this{75}?
+E19: And how can he be saved,
+E20: the quick
+E21: or the lazy,
+E22: so as not
+E23: to stumble
+E24: and be dismayed,
+E25: or not
+E26: to fall
+E27: at once [Prov 28:18]?
+E28: And yet
+E29: for all
+E30: that [Lev 26:44]
+E31: he has not discharged his recorded duty,
+E32: though he keep sound wisdom
+E33: and discretion [Prov 3:21],
+E34: unless he occupies himself
+E35: with the Torah
+E36: and argues keenly
+E37: in wisdom{76}:
+E38: the commentaries
+E39: of Torah
+E40: and testimony [Isa 8:20],
+E41: *Sifra* and *Sifrei*,
+E42: Tosefta and all the Talmud [Shevuot 41b].
+E43: And wisdom,
+E44: her pillars are seven [Prov 9:1];
+E45: on high they are lifted above mountain
+E46: and hill [Isa 40:4].
+E47: Here is logic,
+E48: a valley
+E49: of study
+E50: and a ravine
+E51: of vision [Isa 22:5];
+E52: and the sharpness
+E53: of the science
+E54: of number:
+E55: they will not believe it
+E56: when it is told [Hab 1:5];
+E57: and the science
+E58: of measures:
+E59: the pampered
+E60: of the people will not attain it
+E61: in field
+E62: after field [Eccl 2:8; the words are taken as "field and fields"].
+E63: By it the inquirer will know,
+E64: if he is stirred
+E65: to it ⚠4,
+E66: the heights
+E67: of heaven [Job 11:8]
+E68: and the recesses
+E69: of the deep [Job 38:16];
+E70: and those
+E71: who sit
+E72: in a hut ⚠5 will not find an end
+E73: to astronomy [Nah 2:10; *tekhunah*, "store", is also the word for astronomy]:
+E74: whether the sphere revolves
+E75: and the constellations are fixed{77},
+E76: or whether they move
+E77: and wander.
+E78: And in natural science there are seven steps
+E79: on the ladder;
+E80: and in the divine sciences,
+E81: the pure forms,
+E82: and they are ten,
+E83: which are the ten *sefirot*.
+E84: Who can utter the mighty deeds [Ps 106:2]?
 
-======== u4  (27 H, 17 E)
-H1: כמה לקה באצבע. וכמה בחרפה ישבע.
-H2: אשר במטבע הזכרים נטבע.
-H3: נסתחפה שדהו⟦78⟧ טוב ישאהו עושהו.
-H4: אלו בראני אומן שעשאני.
-H5: אשה הגונה. היום הייתי חכמת לב ובעלת בינה.
-H6: בידיה טוו אני ורעותי מחזיקות בפלך⟦79⟧ מוזרות בלבנה.
-H7: מספרות זו עם זו פעם באור פעם באפילות.
-H8: דברי הימים והבלי הטפלות ואולי כי חכמתי ביותר מהטויה ואמרתי אשרי.
-H9: לדעת מעשה פשתים שריקות ואורגים חורי שפת כוס ופטורי ציצים כרובים ותימורות וכל הני מילי מעליתא⟦80⟧ צבע רקמתים ומחטא דתלמיותא⟦81⟧ ולעתים מזומנות. כדרך נשים כמשפט הבנות.
-H10: בתוך האפר אשכבה בין שפתים.
-H11: מקום שפיתת הקדרות בין תנור וכירים.
-H12: חוטבה עצים וחותה בגחלים.
-H13: וטועמת מיני תבשילים. ולמועדים ורגלים.
-H14: הנזם על אפי והעגילים.
-H15: את התוף בידי מנענעים וצלצלים.
-H16: ולקץ ימים בהגיע פרקי ומזלי.
-H17: בחור וטוב יעלה בגורלי.
-H18: יאהבני אישי יושיבני בקתדרא⟦82⟧ יעדה עדי זהב על מעילי הנטיפות והשירות וגם כל חלי.
-H19: וביום מועד בעדן חדוא והכנסת כלה ובשבוע הבן תרבה שמחתי וגילי והיה כי ארעב יאכילני פת עמלה⟦83⟧ ולצמאי ישקני יין גדלי או יין חרדלי⟦84⟧ חק ומוסר לא יפרע, ועונתי לא יגרע.
-H20: שבת בשבתו וחדש בחדשו.
-H21: עלי יניח צדיק ראשו.
-H22: שלש אלה יעשה לי כמצות שוכן מעונה.
-H23: שאר כסות ועונה. גם אני שלש כנגד שלש אשמור ואקים.
-H24: שלשה המה לא נפלאו ממני ולא רחוקים.
-H25: דם ואש וחלת להם מה נמרצו שלשתן מנפת ערבו מדבש מתוקים.
-H26: עליהם אין להוסיף מספר ומנין.
-H27: אין לשאול אחריהן הני נשי במאי זכיין.⟦85⟧
+======== u4  (50 H, 136 E)
+H1: כמה לקה באצבע.
+H2: וכמה בחרפה ישבע.
+H3: אשר במטבע הזכרים נטבע.
+H4: נסתחפה שדהו⟦78⟧
+H5: טוב ישאהו עושהו.
+H6: אלו בראני אומן שעשאני.
+H7: אשה הגונה.
+H8: היום הייתי חכמת לב ובעלת בינה.
+H9: בידיה טוו אני ורעותי מחזיקות בפלך⟦79⟧
+H10: מוזרות בלבנה.
+H11: מספרות זו עם זו פעם באור פעם באפילות.
+H12: דברי הימים והבלי הטפלות
+H13: ואולי כי חכמתי ביותר מהטויה
+H14: ואמרתי אשרי.
+H15: לדעת מעשה פשתים שריקות ואורגים חורי
+H16: שפת כוס ופטורי ציצים כרובים ותימורות
+H17: וכל הני מילי מעליתא⟦80⟧
+H18: צבע רקמתים ומחטא דתלמיותא⟦81⟧
+H19: ולעתים מזומנות.
+H20: כדרך נשים כמשפט הבנות.
+H21: בתוך האפר אשכבה בין שפתים.
+H22: מקום שפיתת הקדרות בין תנור וכירים.
+H23: חוטבה עצים וחותה בגחלים.
+H24: וטועמת מיני תבשילים.
+H25: ולמועדים ורגלים.
+H26: הנזם על אפי והעגילים.
+H27: את התוף בידי מנענעים וצלצלים.
+H28: ולקץ ימים בהגיע פרקי ומזלי.
+H29: בחור וטוב יעלה בגורלי.
+H30: יאהבני אישי יושיבני בקתדרא⟦82⟧
+H31: יעדה עדי זהב על מעילי
+H32: הנטיפות והשירות וגם כל חלי.
+H33: וביום מועד בעדן חדוא
+H34: והכנסת כלה ובשבוע הבן
+H35: תרבה שמחתי וגילי
+H36: והיה כי ארעב יאכילני פת עמלה⟦83⟧
+H37: ולצמאי ישקני יין גדלי או יין חרדלי⟦84⟧
+H38: חק ומוסר לא יפרע,
+H39: ועונתי לא יגרע.
+H40: שבת בשבתו וחדש בחדשו.
+H41: עלי יניח צדיק ראשו.
+H42: שלש אלה יעשה לי כמצות שוכן מעונה.
+H43: שאר כסות ועונה.
+H44: גם אני שלש כנגד שלש אשמור ואקים.
+H45: שלשה המה לא נפלאו ממני ולא רחוקים.
+H46: דם ואש וחלת להם
+H47: מה נמרצו שלשתן
+H48: מנפת ערבו מדבש מתוקים.
+H49: עליהם אין להוסיף מספר ומנין.
+H50: אין לשאול אחריהן הני נשי במאי זכיין.⟦85⟧
 
-E1: How greatly he was struck by the finger [the Passover Haggadah: "How many plagues were they struck with by the finger?"], and how he is filled with disgrace [Lam 3:30], he who was stamped in the mould of males!
-E2: His field was flooded{78}; it were good that his Maker should carry him off [Job 32:22].
-E3: If the craftsman who made me [Ta'anit 20b] had created me a decent woman, today I would be wise of heart [Exod 35:25] and a woman of understanding.
-E4: With her hands she spun [Exod 35:25]: I and my companions [Judg 11:37], holding the spindle [2 Sam 3:29]{79}, spinning by moonlight [Sotah 6:1], telling one another, now in the light and now in the dark, the events of the days and silly trifles.
-E5: And perhaps I would have been wise in more than spinning, and I would have said, Happy am I!, knowing the work of combed flax and of the weavers of white cloth [Isa 19:9], the brim of a cup [1 Kgs 7:26], open flowers, cherubim and palm trees [1 Kgs 6:29], and all those fine things{80}, dyed embroidery on both sides [Judg 5:30] and the needle of furrows{81}.
-E6: And at appointed times [Ezra 10:14], in the way of women [Gen 31:35], after the manner of daughters [Exod 21:9], I would lie in the ashes, among the hearthstones [Ps 68:14], the place where the pots are set, between oven and stove [Lev 11:35], chopping wood and raking coals [Prov 25:22], and tasting all kinds of dishes.
-E7: And on festivals and pilgrim feasts, the ring on my nose and the earrings [Ezek 16:12], the timbrel in my hand [Exod 15:20], sistrums and cymbals [2 Sam 6:5].
-E8: And at the end of days, when my time and my star arrived, a fine young man [1 Sam 9:2] would fall to my lot.
-E9: My husband would love me [Gen 29:32]; he would seat me on a chair of state{82}; he would put ornaments of gold on my robe [2 Sam 1:24], the pendants and the bracelets [Isa 3:19], and also every jewel [Deut 28:61, where *ḥoli* is "sickness"; here *ḥali*, "ornament"].
-E10: And on a festival day, at a time of joy, at the bringing in of a bride and at the week of the son, my joy and my gladness would be great.
-E11: And when I was hungry he would feed me kneaded bread{83}, and for my thirst he would give me to drink [Ps 69:22] Gadli wine ⚠6 or Ḥardali wine{84}.
-E12: He would not neglect rule and discipline [Prov 13:18], and he would not diminish my conjugal right [Exod 21:10], Sabbath by Sabbath and new moon by new moon [Isa 66:23].
-E13: On me the righteous man would lay his head [Chullin 91b].
-E14: These three he would do for me [Exod 21:11], according to the commandment of Him who dwells on high: food, clothing and conjugal right [Exod 21:10].
-E15: I too would keep and fulfil three for three: three that are not too wonderful for me [Prov 30:18] and not far off [Deut 30:11]: blood and fire [Joel 3:3] and hallah [Shabbat 2:6: menstruation, the hallah portion and the lighting of the Sabbath lamp].
-E16: How forceful they are [Job 6:25], the three of them; they are sweeter than the honeycomb, sweeter than honey [Ps 19:11].
-E17: To them there is no adding [Eccl 3:14] of number and count; after them there is no asking, "These women, by what do they gain merit?"{85}
+E1: How greatly he was struck
+E2: by the finger [the Passover Haggadah: "How many plagues were they struck with by the finger?"],
+E3: and how he is filled
+E4: with disgrace [Lam 3:30],
+E5: he who was stamped
+E6: in the mould
+E7: of males!
+E8: His field was flooded{78};
+E9: it were good
+E10: that his Maker should carry him off [Job 32:22].
+E11: If the craftsman
+E12: who made me [Ta'anit 20b]
+E13: had created me a decent woman,
+E14: today I would be wise
+E15: of heart [Exod 35:25]
+E16: and a woman
+E17: of understanding.
+E18: With her hands she spun [Exod 35:25]:
+E19: I and my companions [Judg 11:37],
+E20: holding the spindle [2 Sam 3:29]{79},
+E21: spinning by moonlight [Sotah 6:1],
+E22: telling one another,
+E23: now in the light
+E24: and now
+E25: in the dark,
+E26: the events
+E27: of the days
+E28: and silly trifles.
+E29: And perhaps I would have been wise
+E30: in more
+E31: than spinning,
+E32: and I would have said,
+E33: Happy am I!,
+E34: knowing the work
+E35: of combed flax
+E36: and of the weavers
+E37: of white cloth [Isa 19:9],
+E38: the brim
+E39: of a cup [1 Kgs 7:26],
+E40: open flowers,
+E41: cherubim and palm trees [1 Kgs 6:29],
+E42: and all those fine things{80},
+E43: dyed embroidery
+E44: on both sides [Judg 5:30]
+E45: and the needle
+E46: of furrows{81}.
+E47: And at appointed times [Ezra 10:14],
+E48: in the way
+E49: of women [Gen 31:35],
+E50: after the manner
+E51: of daughters [Exod 21:9],
+E52: I would lie
+E53: in the ashes,
+E54: among the hearthstones [Ps 68:14],
+E55: the place
+E56: where the pots are set,
+E57: between oven
+E58: and stove [Lev 11:35],
+E59: chopping wood
+E60: and raking coals [Prov 25:22],
+E61: and tasting all kinds
+E62: of dishes.
+E63: And on festivals
+E64: and pilgrim feasts,
+E65: the ring
+E66: on my nose
+E67: and the earrings [Ezek 16:12],
+E68: the timbrel
+E69: in my hand [Exod 15:20],
+E70: sistrums and cymbals [2 Sam 6:5].
+E71: And at the end
+E72: of days,
+E73: when my time
+E74: and my star arrived,
+E75: a fine young man [1 Sam 9:2]
+E76: would fall
+E77: to my lot.
+E78: My husband would love me [Gen 29:32];
+E79: he would seat me
+E80: on a chair
+E81: of state{82};
+E82: he would put ornaments
+E83: of gold
+E84: on my robe [2 Sam 1:24],
+E85: the pendants
+E86: and the bracelets [Isa 3:19],
+E87: and also every jewel [Deut 28:61, where *ḥoli* is "sickness"; here *ḥali*, "ornament"].
+E88: And on a festival day,
+E89: at a time
+E90: of joy,
+E91: at the bringing
+E92: in of a bride
+E93: and at the week
+E94: of the son,
+E95: my joy
+E96: and my gladness would be great.
+E97: And when I was hungry he would feed me kneaded bread{83},
+E98: and for my thirst he would give me
+E99: to drink [Ps 69:22]
+E100: Gadli wine ⚠6
+E101: or Ḥardali wine{84}.
+E102: He would not neglect rule
+E103: and discipline [Prov 13:18],
+E104: and he would not diminish my conjugal right [Exod 21:10],
+E105: Sabbath by Sabbath
+E106: and new moon
+E107: by new moon [Isa 66:23].
+E108: On me the righteous man would lay his head [Chullin 91b].
+E109: These three he would do
+E110: for me [Exod 21:11],
+E111: according to the commandment
+E112: of Him
+E113: who dwells
+E114: on high:
+E115: food, clothing
+E116: and conjugal right [Exod 21:10].
+E117: I too would keep
+E118: and fulfil three
+E119: for three:
+E120: three that are not too wonderful
+E121: for me [Prov 30:18]
+E122: and not far off [Deut 30:11]:
+E123: blood and fire [Joel 3:3]
+E124: and hallah [Shabbat 2:6: menstruation, the hallah portion and the lighting of the Sabbath lamp].
+E125: How forceful they are [Job 6:25],
+E126: the three
+E127: of them;
+E128: they are sweeter
+E129: than the honeycomb,
+E130: sweeter than honey [Ps 19:11].
+E131: To them there is no adding [Eccl 3:14]
+E132: of number
+E133: and count;
+E134: after them there is no asking,
+E135: "These women,
+E136: by what do they gain merit?"{85}
 
-======== u5  (16 H, 10 E)
-H1: אבינו שבשמים. שעשית נסים לאבותינו באש ובמים.
-H2: הפכת אור כשדים לבל תשרף בחימה.
-H3: והפכת דינה במעי אמה⟦86⟧ והפכת המטה נחש לעיני אלפי רבבן.
-H4: והפכת היד הטהורה לבן.
-H5: והפכת ים סוף ליבשה.
-H6: וקרקע הירדן ארץ נגובה וקשה.
-H7: ההופכי הצור אגם מים.
-H8: חלמיש למעינו מים. מי יתן ותהפכני מזכר לנקבה.
-H9: אלו זכיתי לכך כמה חננתני טובה.
-H10: גברת הבית הייתי וחניתי לביתי מצבא.
-H11: ומה אדבר ומה אומר למה אבכה ולמה אתמרמר.
-H12: אם אבי שבשמים גזר עלי⟦87⟧ ונתן בי מום קבוע אי אפשי להסירו מעלי.
-H13: והדאגה במה שאי אפשר כאב אנוש וחבל ולא יועילו בה תנחומין של הבל.
-H14: אמרתי אשא ואסבול עד אגוע ואבול.
-H15: ואחר שכך למדתי מפי השמועה.
-H16: שמברכין על הטובה ועל הרעה⟦88⟧ אברך בקול נמוך בשפה חלושה ברוך אתה י"י שלא עשני אשה.
+======== u5  (27 H, 73 E)
+H1: אבינו שבשמים.
+H2: שעשית נסים לאבותינו באש ובמים.
+H3: הפכת אור כשדים לבל תשרף בחימה.
+H4: והפכת דינה במעי אמה⟦86⟧
+H5: והפכת המטה נחש לעיני אלפי רבבן.
+H6: והפכת היד הטהורה לבן.
+H7: והפכת ים סוף ליבשה.
+H8: וקרקע הירדן ארץ נגובה וקשה.
+H9: ההופכי הצור אגם מים.
+H10: חלמיש למעינו מים.
+H11: מי יתן ותהפכני מזכר לנקבה.
+H12: אלו זכיתי לכך כמה חננתני טובה.
+H13: גברת הבית הייתי וחניתי לביתי מצבא.
+H14: ומה אדבר ומה אומר
+H15: למה אבכה ולמה אתמרמר.
+H16: אם אבי שבשמים גזר עלי⟦87⟧
+H17: ונתן בי מום קבוע
+H18: אי אפשי להסירו מעלי.
+H19: והדאגה במה שאי אפשר
+H20: כאב אנוש וחבל
+H21: ולא יועילו בה תנחומין של הבל.
+H22: אמרתי אשא ואסבול
+H23: עד אגוע ואבול.
+H24: ואחר שכך למדתי מפי השמועה.
+H25: שמברכין על הטובה ועל הרעה⟦88⟧
+H26: אברך בקול נמוך בשפה חלושה
+H27: ברוך אתה י"י שלא עשני אשה.
 
-E1: Our Father in heaven, who did miracles for our fathers by fire and by water: You turned the fire of the Chaldeans, so that it should not burn in its heat; and You turned Dinah in her mother's womb{86}; and You turned the staff into a serpent before the eyes of thousands of myriads; and You turned the pure hand white; and You turned the Red Sea into dry land [Ps 66:6], and the floor of the Jordan into ground dried up and hard; You who turn the rock into a pool of water, the flint into a spring of water [Ps 114:8].
-E2: Who would grant that You turn me from a male into a female!
-E3: Had I merited this, how much good You would have granted me.
-E4: I would have been the mistress of the house, and I would have encamped about my house against an army [Zech 9:8].
-E5: But what shall I speak and what shall I say [Isa 38:15]?
-E6: Why should I weep, and why should I be bitter?
-E7: If my Father in heaven has decreed it upon me{87} and has put in me a permanent blemish, I cannot remove it from me.
-E8: And worry over what is impossible is an incurable pain [Isa 17:11] and a pang, and consolations of vanity [Job 21:34] are of no use in it.
-E9: I said: I will bear and I will carry [Isa 46:4] until I expire and wither.
-E10: And since I have learned thus from the tradition, that one says a blessing over the good and over the evil{88}, I will say the blessing in a low voice, with a weak lip: Blessed are You, O Lord, who has not made me a woman [the morning blessings].
+E1: Our Father
+E2: in heaven,
+E3: who did miracles
+E4: for our fathers
+E5: by fire
+E6: and by water:
+E7: You turned the fire
+E8: of the Chaldeans,
+E9: so that it should not burn
+E10: in its heat;
+E11: and You turned Dinah
+E12: in her mother's womb{86};
+E13: and You turned the staff
+E14: into a serpent
+E15: before the eyes
+E16: of thousands
+E17: of myriads;
+E18: and You turned the pure hand white;
+E19: and You turned the Red Sea
+E20: into dry land [Ps 66:6],
+E21: and the floor
+E22: of the Jordan
+E23: into ground dried up
+E24: and hard;
+E25: You who turn the rock
+E26: into a pool
+E27: of water,
+E28: the flint
+E29: into a spring
+E30: of water [Ps 114:8].
+E31: Who would grant
+E32: that You turn me
+E33: from a male
+E34: into a female!
+E35: Had I merited this,
+E36: how much good You would have granted me.
+E37: I would have been the mistress
+E38: of the house,
+E39: and I would have encamped about my house against an army [Zech 9:8].
+E40: But what shall I speak
+E41: and what shall I say [Isa 38:15]?
+E42: Why should I weep,
+E43: and why should I be bitter?
+E44: If my Father
+E45: in heaven has decreed it
+E46: upon me{87}
+E47: and has put
+E48: in me a permanent blemish,
+E49: I cannot remove it
+E50: from me.
+E51: And worry
+E52: over what is impossible is an incurable pain [Isa 17:11]
+E53: and a pang,
+E54: and consolations
+E55: of vanity [Job 21:34]
+E56: are of no use
+E57: in it.
+E58: I said:
+E59: I will bear
+E60: and I will carry [Isa 46:4]
+E61: until I expire
+E62: and wither.
+E63: And since I have learned thus
+E64: from the tradition,
+E65: that one says a blessing
+E66: over the good
+E67: and over the evil{88},
+E68: I will say the blessing
+E69: in a low voice,
+E70: with a weak lip:
+E71: Blessed are You,
+E72: O Lord,
+E73: who has not made me a woman [the morning blessings].
 
-======== u6  (22 H, 14 E)
-H1: אוי להם לבריות⟦89⟧ מעלבון שכלם הזר והדעות הלא נכריות.
-H2: לכל זכר ישמחו לכל נקבה יצוחו.
-H3: כאלו כל הבן הילוד.
-H4: כרבי יהודה בנציבין⟦90⟧ כרבי אליעזר בן עזריה בלוד⟦91⟧ וכל הבת, תנחיל במשפחה עמל וכעס אלפים בת.
-H5: ואנחנו פעמים רבות בכמה יצורים.
-H6: מצאנו ראינו הפך הדברים.
-H7: כמה בנים כחשים חללו קדש חמסו תורה.
-H8: על יום טוב באו יום בשורה.
-H9: ביום הולדם כוננו זבח ומנחה וכל זני זמרא.
-H10: ונתמלא הבית כלו אורה.⟦92⟧ וכמה נשים צדקניות בגיחם מרחם אל עולם התמורה רעמו פנים אבות והיום יום צרה.
-H11: השיגה המשפחה יגון ואנחה נארו במארה והבית ימלא עשן מקרקע הצפון עד עלית המקרה.
-H12: כי יהיה לאיש בן סורר ומורה בן דרוסאי⟦93⟧ ושבתאי אוצר פירי.⟦94⟧ בצאתו לאויר העולם שמחו בו אביו ואמו.
-H13: אף גילת ורנן לאמר בן יולד לנו תהי המשרה אל שכמו.
-H14: בננו זה ירום מאברהם וגבה ממשה⟦95⟧ יגדל מרבן שמו⟦96⟧ וכמה נשים הגונות עת באנה.
-H15: אב ואם הקלו בם יניעו ראשם אנה ואנה.
-H16: ואמרו מפני חטאינו חלה בנו אשם זאת המחלה.
-H17: רביה נולדה לנו ושמה מחלה.
-H18: אליה יאנח והמר עליה תמרור.
-H19: ופניהם קבצו פארור. אני ראיתי אויל ביום חתונות דמיו רבו שמחות.
-H20: בישרה שבתי וראיתי גברת ממלכות.
-H21: יולדיה עגמים והמה הומים.
-H22: בלדתה הוי אריאל אריאל.
+======== u6  (42 H, 109 E)
+H1: אוי להם לבריות⟦89⟧
+H2: מעלבון שכלם הזר והדעות הלא נכריות.
+H3: לכל זכר ישמחו
+H4: לכל נקבה יצוחו.
+H5: כאלו כל הבן הילוד.
+H6: כרבי יהודה בנציבין⟦90⟧
+H7: כרבי אליעזר בן עזריה בלוד⟦91⟧
+H8: וכל הבת, תנחיל במשפחה עמל וכעס אלפים בת.
+H9: ואנחנו פעמים רבות בכמה יצורים.
+H10: מצאנו ראינו הפך הדברים.
+H11: כמה בנים כחשים חללו קדש חמסו תורה.
+H12: על יום טוב באו יום בשורה.
+H13: ביום הולדם כוננו זבח ומנחה וכל זני זמרא.
+H14: ונתמלא הבית כלו אורה.⟦92⟧
+H15: וכמה נשים צדקניות
+H16: בגיחם מרחם אל עולם התמורה
+H17: רעמו פנים אבות והיום יום צרה.
+H18: השיגה המשפחה יגון ואנחה
+H19: נארו במארה
+H20: והבית ימלא עשן
+H21: מקרקע הצפון עד עלית המקרה.
+H22: כי יהיה לאיש בן סורר ומורה
+H23: בן דרוסאי⟦93⟧ ושבתאי אוצר פירי.⟦94⟧
+H24: בצאתו לאויר העולם
+H25: שמחו בו אביו ואמו.
+H26: אף גילת ורנן לאמר
+H27: בן יולד לנו תהי המשרה אל שכמו.
+H28: בננו זה ירום מאברהם וגבה ממשה⟦95⟧
+H29: יגדל מרבן שמו⟦96⟧
+H30: וכמה נשים הגונות עת באנה.
+H31: אב ואם הקלו בם
+H32: יניעו ראשם אנה ואנה.
+H33: ואמרו מפני חטאינו
+H34: חלה בנו אשם זאת המחלה.
+H35: רביה נולדה לנו ושמה מחלה.
+H36: אליה יאנח והמר עליה תמרור.
+H37: ופניהם קבצו פארור.
+H38: אני ראיתי אויל
+H39: ביום חתונות דמיו רבו שמחות.
+H40: בישרה שבתי וראיתי גברת ממלכות.
+H41: יולדיה עגמים והמה הומים.
+H42: בלדתה הוי אריאל אריאל.
 
-E1: Woe to mankind{89} for the affront of their strange understanding, and their opinions, are they not alien?
-E2: Over every male they rejoice, over every female they cry out; as if every son that is born [Exod 1:22] were like R. Judah in Nisibis{90}, like R. Eliezer ben Azariah in Lod{91}, and every daughter [Exod 1:22] brought to the family, as its inheritance, trouble and vexation [Ps 10:14], two thousand baths [1 Kgs 7:26; *bat* is "daughter" and "bath", the measure].
-E3: But we, many times and in many creatures, have found and have seen the reverse of these things.
-E4: How many lying sons [Isa 30:9] have profaned what is holy and done violence to the Torah [Zeph 3:4]!
-E5: They came on a good day [1 Sam 25:8], a day of good tidings [2 Kgs 7:9].
-E6: On the day they were born, sacrifice and offering were made ready, and every kind of music [Dan 3:5], and the whole house was filled with light.{92}
-E7: And how many righteous women: when they burst out of the womb [Job 38:8] into the world of change, the fathers were troubled in countenance [Ezek 27:35], and the day was a day of distress [2 Kgs 19:3].
-E8: Sorrow and sighing overtook the family [Isa 35:10]; they were cursed with the curse [Mal 3:9], and the house was filled with smoke [Isa 6:4] from the floor to the ceiling ⚠7 [1 Kgs 6:15], up to the cool upper chamber [Judg 3:20].
-E9: When a man has a stubborn and rebellious son [Deut 21:18], a Ben Derosai{93} and a Shabbetai the hoarder of produce:{94} when he came out into the air of the world his father and his mother rejoiced over him, yes, with joy and singing [Isa 35:2], saying: A son is born to us; the government shall be on his shoulder [Isa 9:5].
-E10: This son of ours [Deut 21:20] will be higher than Abraham and loftier than Moses{95}; his own name will be greater than "Rabban"{96}.
-E11: And how many worthy women: at the time they came, father and mother made light of them [Ezek 22:7]; they wag their heads [Ps 22:8] this way and that, and they said: Because of our sins the guilt of this sickness has fallen on us; a girl has been born to us, and her name is Mahlah [Num 26:33; the name is used for its sound: *maḥalah*, "sickness"].
-E12: Over her he sighs and makes bitter lamentation for her [Zech 12:10; Jer 6:26], and their faces gathered blackness [Joel 2:6].
-E13: I have seen a fool [Job 5:3]: on the day of his wedding [Song 3:11] the rejoicings over him ⚠8 were many.
-E14: In her uprightness ⚠9 I saw, again, a lady of kingdoms [Isa 47:5]: those who begot her are grieved, and they moan; at her birth it was "Woe, Ariel, Ariel" [Isa 29:1].
+E1: Woe to mankind{89}
+E2: for the affront
+E3: of their strange understanding,
+E4: and their opinions,
+E5: are they not alien?
+E6: Over every male they rejoice,
+E7: over every female they cry out;
+E8: as if every son
+E9: that is born [Exod 1:22]
+E10: were like R. Judah
+E11: in Nisibis{90},
+E12: like R. Eliezer ben Azariah
+E13: in Lod{91},
+E14: and every daughter [Exod 1:22]
+E15: brought to the family,
+E16: as its inheritance,
+E17: trouble and vexation [Ps 10:14],
+E18: two thousand baths [1 Kgs 7:26; *bat* is "daughter" and "bath", the measure].
+E19: But we,
+E20: many times
+E21: and in many creatures,
+E22: have found
+E23: and have seen the reverse
+E24: of these things.
+E25: How many lying sons [Isa 30:9]
+E26: have profaned what is holy
+E27: and done violence
+E28: to the Torah [Zeph 3:4]!
+E29: They came
+E30: on a good day [1 Sam 25:8],
+E31: a day
+E32: of good tidings [2 Kgs 7:9].
+E33: On the day they were born,
+E34: sacrifice and offering were made ready,
+E35: and every kind
+E36: of music [Dan 3:5],
+E37: and the whole house was filled
+E38: with light.{92}
+E39: And how many righteous women:
+E40: when they burst out
+E41: of the womb [Job 38:8]
+E42: into the world
+E43: of change,
+E44: the fathers were troubled
+E45: in countenance [Ezek 27:35],
+E46: and the day was a day
+E47: of distress [2 Kgs 19:3].
+E48: Sorrow and sighing overtook the family [Isa 35:10];
+E49: they were cursed
+E50: with the curse [Mal 3:9],
+E51: and the house was filled
+E52: with smoke [Isa 6:4]
+E53: from the floor
+E54: to the ceiling ⚠7 [1 Kgs 6:15],
+E55: up to the cool upper chamber [Judg 3:20].
+E56: When a man has a stubborn
+E57: and rebellious son [Deut 21:18],
+E58: a Ben Derosai{93}
+E59: and a Shabbetai the hoarder
+E60: of produce:{94}
+E61: when he came out
+E62: into the air
+E63: of the world his father
+E64: and his mother rejoiced
+E65: over him,
+E66: yes, with joy
+E67: and singing [Isa 35:2],
+E68: saying: A son is born
+E69: to us;
+E70: the government shall be
+E71: on his shoulder [Isa 9:5].
+E72: This son
+E73: of ours [Deut 21:20]
+E74: will be higher
+E75: than Abraham
+E76: and loftier
+E77: than Moses{95};
+E78: his own name will be greater
+E79: than "Rabban"{96}.
+E80: And how many worthy women:
+E81: at the time they came,
+E82: father and mother made light
+E83: of them [Ezek 22:7];
+E84: they wag their heads [Ps 22:8]
+E85: this way
+E86: and that,
+E87: and they said:
+E88: Because of our sins the guilt
+E89: of this sickness has fallen
+E90: on us;
+E91: a girl has been born
+E92: to us,
+E93: and her name is Mahlah [Num 26:33; the name is used for its sound: *maḥalah*, "sickness"].
+E94: Over her he sighs
+E95: and makes bitter lamentation
+E96: for her [Zech 12:10; Jer 6:26],
+E97: and their faces gathered blackness [Joel 2:6].
+E98: I have seen a fool [Job 5:3]:
+E99: on the day
+E100: of his wedding [Song 3:11]
+E101: the rejoicings
+E102: over him ⚠8 were many.
+E103: In her uprightness ⚠9 I saw,
+E104: again, a lady
+E105: of kingdoms [Isa 47:5]:
+E106: those who begot her are grieved,
+E107: and they moan;
+E108: at her birth it was "Woe,
+E109: Ariel, Ariel" [Isa 29:1].
