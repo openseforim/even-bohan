@@ -1,0 +1,131 @@
+# Part 2: oversized pairs. Answer in part-02.refine.txt, one line per job:
+#   J1: E1 > first 4-6 Hebrew words | E2-3 > first 4-6 Hebrew words of the next group | ...
+
+======== J1  (u1, 2 E)
+Hebrew:
+ולא תקח צר תעודה לכרות ערלתך. ולאסוף חרפתך. אם בימי עדנה ועת רצון נעו מעגלותיך. מה יהיה בבא הקץ אליך? 
+
+E1: And will you not take a flint of testimony [Exod 4:25; *tsar*, "flint", joined to "bind up (*tsor*) the testimony", Isa 8:16], to cut off your foreskin [Exod 4:25] and to take away your reproach [Gen 30:23]?
+E2: If in the days of delight and the time of favour your paths have wandered [Prov 5:6], what will be when the end comes upon you [Ezek 7:6]?
+
+======== J2  (u2, 4 E)
+Hebrew:
+לבי בינה שמעה זאת הלא ידעת לא לנצח עלמות סוף אדם למות⟦22⟧ אח לא פדה יפדה אין שלטון לא יועיל הון זהב שבא ותועפות הרים. 
+
+E1: My heart, if you have understanding, hear this [Job 34:16].
+E2: Do you not know that youth is not for ever?
+E3: The end of man is to die.{22}
+E4: A brother can by no means redeem [Ps 49:8]; there is no authority [Eccl 8:8]; wealth does not profit [Prov 11:4], the gold of Sheba [Ps 72:15] and the heights of the mountains [Ps 95:4].
+
+======== J3  (u3, 3 E)
+Hebrew:
+לבי חזור בך ויירש אלהים בקרבך רב לך הגלות נגלות כאחד הרקים סוב אל אחריך ועתה יש מקוה. 
+
+E1: My heart, turn back, and let God take possession within you ⚠1.
+E2: Enough for you of uncovering yourself as one of the worthless fellows uncovers himself [2 Sam 6:20].
+E3: Turn back [2 Kgs 9:18], and now there is hope [Ezra 10:2].
+
+======== J4  (u5, 2 E)
+Hebrew:
+הן אני מחומר קורצתי כונני הטבע כאריח בלבנה⟦28⟧ פני פני אדם ולא פני נשר שיחדשו נעורים לעת זקנה! 
+
+E1: See, I was nipped from clay [Job 33:6]; nature set me up like a half-brick on a brick.{28}
+E2: My face is the face of a man, and not the face of an eagle [Ezek 1:10], whose youth is renewed [Ps 103:5] in the time of old age!
+
+======== J5  (u5, 2 E)
+Hebrew:
+פני קמטו בלא עת קורמי קורמי⟦29⟧ ונעשו תלמים, ראשי שהיה כתם פז בהיותו באבו שער צהוב צמח בו. 
+
+E1: My face has wrinkled [Job 16:8] before its time, crust upon crust,{29} and has become furrows.
+E2: My head, which was fine gold [Song 5:11] when it was in its greenness [Job 8:12]: yellow hair has grown in it [Lev 13:30, 37].
+
+======== J6  (u6, 5 E)
+Hebrew:
+הנה ימים באים נחליף כח ונתעודד. בצל החכמה נתעלסה באהבים נשכון בטח בדד. כבוצר על סלסלות כדורך בגת בזמירות נריע הידד, אמרתי גם זה הבל בין כך ובין כך ויהי ערב ויהי בקר שמש באה זרחה ונודד. עד כה ועד כה המקרים ליום רע נוגשים לקשה יום ראו תלאותי לימי הרע הגעתי לזמן אעגן חזו דאתאי חזו דאתאי⟦32⟧ ואם בתוחלת ממושכה יכלו ימותי. ובשהי פהי⟦33⟧ יעברו חדשי ויתמו שנותי איככה נעשית תורתי ואימתי. 
+
+E1: See, days are coming when we shall renew strength [Isa 40:31] and stand upright [Ps 20:9]; in the shade of wisdom [Eccl 7:12] we shall delight ourselves with loves [Prov 7:18]; we shall dwell in safety, alone [Deut 33:28]; like a grape gatherer over the baskets [Jer 6:9], like one who treads in the winepress [Isa 63:2], with songs we shall raise [Ps 95:2] the shout [Jer 25:30]": I said, This too is vanity [Eccl 2:15].
+E2: Meanwhile there was evening and there was morning [Gen 1:5]; the sun has set, it has risen [Eccl 1:5], and it has fled [Nah 3:17].
+E3: In a little while [1 Kgs 18:45] the accidents press on to the evil day [Amos 6:3], upon him whose day is hard [Job 30:25].
+E4: See my hardships: I have reached the days of evil [Eccl 12:1]; at the appointed time I am held fast ⚠6: "See that I have come, see that I have come!"{32}
+E5: And if my days end in hope deferred [Prov 13:12], and in *shehi pehi*{33} [idling] my months pass and my years come to an end [Ps 102:28], how will my Torah be done [Berakhot 32b], and when?
+
+======== J7  (u6, 2 E)
+Hebrew:
+ומסורת בידי וכך מקובלני מרבותי אל תאמר לכשאפנה אשנה⟦34⟧. שמא לא תפנה ולבי לב כסיל לא יאמין כבא המונעים בחנות עלי מחנה. 
+
+E1: There is a tradition in my hand, and so I have received from my teachers: Do not say, "When I have leisure I will study";{34} perhaps you will not have leisure.
+E2: But my heart, the heart of a fool [Eccl 10:2], will not believe it when the hindrances come ⚠7, when a host encamps against me [Ps 27:3].
+
+======== J8  (u7, 2 E)
+Hebrew:
+ולפעמים בשנוי יין מפנינים אדום. ירום ונשא בראש כל אדם הטועמו. למעצבה ישכב וירדם. ובמיני מטעמים משחת בשרי כל הימים. 
+
+E1: And at times, for a change, wine redder than corals [Lam 4:7]: it is exalted and lifted up [Isa 52:13] in the head of every man who tastes it; he lies down in sorrow [Isa 50:11] and falls fast asleep [Jonah 1:5].
+E2: And with kinds of delicacies I ruined ⚠9 my flesh all my days.
+
+======== J9  (u9, 2 E)
+Hebrew:
+המן הפלא אם אשר מדעת נבער. יצרו לא יבער. כלפיד אש בעמיר ואם יחזק לבו מצור ומשמיר. האתמה איך ולמה כבודו בקלון ימיר.
+
+E1: Is it a wonder if one who is brutish, without knowledge [Jer 10:14], does not burn out his inclination ⚠14, which is like a torch of fire among sheaves [Zech 12:6]?
+E2: And even if his heart were stronger than flint and adamant [Ezek 3:9], shall I wonder how and why he exchanges his glory for shame [Hos 4:7]?
+
+======== J10  (u10, 2 E)
+Hebrew:
+לבי מה עכרתני בשומי מגמת פני. וכל מחמד עיני. לכנוס הון עתק ורבוי הממונות. עושר וכבוד וסגלת מלכים והמדינות כסף צרוף מזוקק שבעתים. דינרי זהב טוב אלפי רבותים כלי יקר וחמדת שכיות. אבנים טובות ומרגליות כסף נבחר משא צמד פרדים נדניא חורתא⟦50⟧ ובבית האוצר דהבא פריכא במטרתא⟦51⟧ כונתי באלה לבנות. או לקנות בתי מדות ומיטב משכנותי. היכלי עונג וארמונות. אנוח בהמה ליום צרה במנוחות שאננות. לעשות אשנבים בין השלבים ואקרע חלונות. צהר וחרכים. להאיר מחשכים. חדרים מפותחים. ועליות מרוחים. מגדלי עופל וברניות⟦52⟧ בורות חצובים וגלות עליות. ומסביב גן ירק וגנת ביתן לצאת ולבוא אליהם ומהם אל נוה איתן. 
+
+E1: My heart, why have you troubled me [Josh 7:25], when I set the bent of my face [Hab 1:9] and all the desire of my eyes [Ezek 24:16] on gathering enduring wealth [Prov 8:18] and a multitude of moneys: riches and honour, and the treasure of kings and the provinces [Eccl 2:8]; silver refined, purified seven times [Ps 12:7]; dinars of good gold, thousands upon myriads [Ps 68:18]; precious vessels [Prov 20:15] and desirable ornaments [Isa 2:16]; precious stones and pearls; choice silver [Prov 10:20], the load of a pair of mules [2 Kgs 5:17], white ones ⚠15{50}; and in the treasury gold dust in sacks{51}.
+E2: With these I meant to build, or to buy, spacious houses [Jer 22:14] and the best of dwellings, palaces of pleasure [Isa 13:22] and mansions, that I might rest in them on the day of trouble [Hab 3:16] in quiet resting places [Isa 32:18]; to make lattices between the ledges [1 Kgs 7:28], and I would cut out windows [Jer 22:14], a skylight and slits, to light up dark places; open chambers and airy upper rooms [Jer 22:14]; towers of a citadel and castles{52} [2 Chr 27:4]; hewn cisterns [Deut 6:11] and upper springs [Josh 15:19]; and around them a garden of herbs [Deut 11:10] and a palace garden [Esth 1:5], to go out and come in to them, and from them to a lasting abode [Jer 49:19].
+
+======== J11  (u11, 2 E)
+Hebrew:
+כל מחשבותי לאכול ולשתות ולשמוח סעודה מאין תמצא ואי זה מקום צלי וקלי ברבורים ושור ושה אים איפה חברים שמחים. והרבות מחים. ואי זה הוא מקומן של זבחים. 
+
+E1: All my thoughts were to eat and to drink and to be merry [Eccl 8:15]: where shall a banquet be found, and where is the place [Job 28:12] of roast and parched grain, fattened fowl [1 Kgs 5:3], ox and sheep?
+E2: Where then [Isa 19:12] are merry companions and plenty of fatlings [Ps 66:15], and which is the place of the sacrifices [Zevachim 5:1; here the beasts slaughtered for the table]?
+
+======== J12  (u11, 2 E)
+Hebrew:
+בצל דליותיו יין של צהרים את ילדי ואת נשי שגלתא ולחנתא. וכל מלבושי דקים ונאין. הכלך והשיראין⟦54⟧ שש ומשי מפני החום ותקופתו. ולהסתר מחמתו. ובחרף ביום סגריר לקרח הנורא. אכול ושתה עד לשכרה. לחם רב בבית המוקד האח מבוערת כנגד המדורה לבוש לחום מפיש בכסו⟦55⟧ מחלצות סרבלא בסתוא⟦56⟧ יהי עליו לסתרה.
+
+E1: In the shade of its branches [Ezek 17:23], wine of midday [Avot 3:10], with my children and my wives [Gen 30:26], consort and concubine [Dan 5:2]; and all my garments fine and handsome, floss silk and silk{54}, fine linen and silk [Ezek 16:13], because of the heat and its circuit, and to be hidden from its heat [Ps 19:7].
+E2: And in winter, on a day of steady rain [Prov 27:15], against the terrible ice [Ezek 1:22]: eating and drinking to drunkenness [Hag 1:6], a great feast [Dan 5:1] in the chamber of the hearth [Middot 1:1], the brazier burning [Jer 36:22], facing the fire; clothing for warmth [Hag 1:6, where there is drink without drunkenness and clothing without warmth], many a covering{55}, festal robes [Isa 3:22], a cloak in winter{56}: let it be a shelter over him [Deut 32:38].
+
+======== J13  (u13, 2 E)
+Hebrew:
+ומכל אלה רע ומר כי הטעיתני לחדש שנאות. לבקש שררות וקנאות. ללכת בגדולות ונפלאות. לאלפים ולמאות. הן הנה היו לי למוקש הדיחו עלי כמה תלאות. 
+
+E1: And worse and more bitter than all these [Jer 2:19]: that you led me astray to renew hatreds, to seek offices of rule and jealousies, to walk in great things and wonders [Ps 131:1], among thousands and hundreds [1 Sam 29:2].
+E2: See, these were [Num 31:16] a snare to me; they brought down on me [2 Sam 15:14] so many hardships.
+
+======== J14  (u13, 2 E)
+Hebrew:
+השגגות כזדונות ינקמו בדבור ובמעשה מכנה גמלא⟦61⟧ ותסיתני להתנשא ולהשתרר. לחרחר ריב מדינים לעורר. במקום גדולים לדבר גבוהות ולהתהלל. ומלין לצד עילאה למלל. 
+
+E1: Unwitting faults were avenged like wilful ones, in word and in deed, with the nickname *gamla*{61}.
+E2: And you incited me to exalt myself and to lord it [Num 16:13], to kindle strife [Prov 26:21], to stir up quarrels [Prov 10:12]; in the place of the great [Prov 25:6] to talk loftily [1 Sam 2:3] and to boast, and to speak words against the Most High [Dan 7:25].
+
+======== J15  (u13, 3 E)
+Hebrew:
+ותצוני יום ביומו הוי שקוד. לחתות אש מיקוד. לא תדקדק אם הכתב רבה על הנקוד⟦62⟧ ולא תחוש לשבת ודינים במרה אפקוד.⟦63⟧ רוץ מצא החצים והקשת. והשבכה והרשת. וצוד ציד שלל הזמן מפתרוס ומכוש מאנשי קיר חרשת. 
+
+E1: And you commanded me day by day: Be diligent [Avot 2:14] to take fire from the hearth [Isa 30:14].
+E2: You need not be exact whether the writing is more than the dotting{62}, and you need not care for "Sabbath and civil laws were commanded at Marah"{63}.
+E3: Run, find the arrows [1 Sam 20:36] and the bow, the mesh and the net, and hunt game [Gen 27:3], the spoil of Time, from Pathros and from Cush [Isa 11:11], from the men of Kir-heres [Jer 48:31].
+
+======== J16  (u13, 4 E)
+Hebrew:
+ביום טובה היה בטוב ואכלת ושבעת בהאי עלמא זיל ואתהני⟦64⟧ ובלילה וערבה שנתך מוך שקיך וגני⟦65⟧ והיית כגן רוה. שתול על מים ואבי שקיא רוי⟦66⟧ תטיב גהה והיית דשן ושמן ומראך נאוה. 
+
+E1: In the day of prosperity be joyful [Eccl 7:14], and you shall eat and be satisfied [Deut 8:10]; in this world go and enjoy yourself{64}.
+E2: And at night your sleep shall be sweet [Prov 3:24]: fold your sack and lie down{65}.
+E3: And you shall be like a watered garden [Isa 58:11], planted by water [Jer 17:8], and a well-watered, drenched meadow ⚠19{66}.
+E4: You will be in good health [Prov 17:22] and be fat and sleek [Deut 31:20], and your appearance comely [Song 2:14].
+
+======== J17  (u14, 3 E)
+Hebrew:
+אלה דברי הברית והחסד שעשה עמי לבי חבר רע ועמית להחיותי שולח בי ונתכון להמית. בעקבה בערמה ובתרמית ולכן קראתי בריתו ברית מלח סדומית מסמא עינים⟦67⟧. מחרשת אזנים מקהה שנים. 
+
+E1: These are the words of the covenant [Deut 28:69] and the kindness [Deut 7:12] that my heart did with me, an evil companion and fellow.
+E2: To keep me alive it was sent into me, and it meant to kill, with cunning [2 Kgs 10:19], with guile and with deceit.
+E3: Therefore I have called its covenant a covenant of salt [Num 18:19], salt of Sodom, which blinds the eyes{67}, deafens the ears and sets the teeth on edge [Jer 31:29].

@@ -1,0 +1,70 @@
+# Part 3: oversized pairs. Answer in part-03.refine.txt, one line per job:
+#   J1: E1 > first 4-6 Hebrew words | E2-3 > first 4-6 Hebrew words of the next group | ...
+
+======== J1  (u1, 3 E)
+Hebrew:
+אוי לי אמי ילידתני בן זכר הפסדתי⟦68⟧ הפסד מרובה ויצא כל שכר שתום העין אטום הלב נוסדתי. ערל לב וערל בשר נולדתי. 
+
+E1: Woe to me, my mother, that you bore me [Jer 15:10] a male child [Jer 20:15]!
+E2: I have lost{68}: a great loss, and all gain is gone.
+E3: Blind of eye [Num 24:3], closed of heart was I founded; uncircumcised in heart and uncircumcised in flesh [Ezek 44:9] was I born.
+
+======== J2  (u3, 2 E)
+Hebrew:
+ומי האיש הלזה. שיקיים מה שכתוב בזה⟦75⟧ והיך יוכל להנצל. זריז או עצל. שלא יכשל ויחת. או לא יפול באחת. 
+
+E1: And who is that man [Gen 24:65] who will fulfil what is written in this{75}?
+E2: And how can he be saved, the quick or the lazy, so as not to stumble and be dismayed, or not to fall at once [Prov 28:18]?
+
+======== J3  (u4, 4 E)
+Hebrew:
+בידיה טוו אני ורעותי מחזיקות בפלך⟦79⟧ מוזרות בלבנה. מספרות זו עם זו פעם באור פעם באפילות. דברי הימים והבלי הטפלות ואולי כי חכמתי ביותר מהטויה ואמרתי אשרי. לדעת מעשה פשתים שריקות ואורגים חורי שפת כוס ופטורי ציצים כרובים ותימורות וכל הני מילי מעליתא⟦80⟧ צבע רקמתים ומחטא דתלמיותא⟦81⟧ ולעתים מזומנות. כדרך נשים כמשפט הבנות. בתוך האפר אשכבה בין שפתים. מקום שפיתת הקדרות בין תנור וכירים. חוטבה עצים וחותה בגחלים. וטועמת מיני תבשילים. ולמועדים ורגלים. הנזם על אפי והעגילים. את התוף בידי מנענעים וצלצלים. 
+
+E1: With her hands she spun [Exod 35:25]: I and my companions [Judg 11:37], holding the spindle [2 Sam 3:29]{79}, spinning by moonlight [Sotah 6:1], telling one another, now in the light and now in the dark, the events of the days and silly trifles.
+E2: And perhaps I would have been wise in more than spinning, and I would have said, Happy am I!, knowing the work of combed flax and of the weavers of white cloth [Isa 19:9], the brim of a cup [1 Kgs 7:26], open flowers, cherubim and palm trees [1 Kgs 6:29], and all those fine things{80}, dyed embroidery on both sides [Judg 5:30] and the needle of furrows{81}.
+E3: And at appointed times [Ezra 10:14], in the way of women [Gen 31:35], after the manner of daughters [Exod 21:9], I would lie in the ashes, among the hearthstones [Ps 68:14], the place where the pots are set, between oven and stove [Lev 11:35], chopping wood and raking coals [Prov 25:22], and tasting all kinds of dishes.
+E4: And on festivals and pilgrim feasts, the ring on my nose and the earrings [Ezek 16:12], the timbrel in my hand [Exod 15:20], sistrums and cymbals [2 Sam 6:5].
+
+======== J4  (u4, 3 E)
+Hebrew:
+וביום מועד בעדן חדוא והכנסת כלה ובשבוע הבן תרבה שמחתי וגילי והיה כי ארעב יאכילני פת עמלה⟦83⟧ ולצמאי ישקני יין גדלי או יין חרדלי⟦84⟧ חק ומוסר לא יפרע, ועונתי לא יגרע. שבת בשבתו וחדש בחדשו. 
+
+E1: And on a festival day, at a time of joy, at the bringing in of a bride and at the week of the son, my joy and my gladness would be great.
+E2: And when I was hungry he would feed me kneaded bread{83}, and for my thirst he would give me to drink [Ps 69:22] Gadli wine ⚠6 or Ḥardali wine{84}.
+E3: He would not neglect rule and discipline [Prov 13:18], and he would not diminish my conjugal right [Exod 21:10], Sabbath by Sabbath and new moon by new moon [Isa 66:23].
+
+======== J5  (u4, 3 E)
+Hebrew:
+שלש אלה יעשה לי כמצות שוכן מעונה. שאר כסות ועונה. גם אני שלש כנגד שלש אשמור ואקים. שלשה המה לא נפלאו ממני ולא רחוקים. דם ואש וחלת להם מה נמרצו שלשתן מנפת ערבו מדבש מתוקים. 
+
+E1: These three he would do for me [Exod 21:11], according to the commandment of Him who dwells on high: food, clothing and conjugal right [Exod 21:10].
+E2: I too would keep and fulfil three for three: three that are not too wonderful for me [Prov 30:18] and not far off [Deut 30:11]: blood and fire [Joel 3:3] and hallah [Shabbat 2:6: menstruation, the hallah portion and the lighting of the Sabbath lamp].
+E3: How forceful they are [Job 6:25], the three of them; they are sweeter than the honeycomb, sweeter than honey [Ps 19:11].
+
+======== J6  (u5, 2 E)
+Hebrew:
+אבינו שבשמים. שעשית נסים לאבותינו באש ובמים. הפכת אור כשדים לבל תשרף בחימה. והפכת דינה במעי אמה⟦86⟧ והפכת המטה נחש לעיני אלפי רבבן. והפכת היד הטהורה לבן. והפכת ים סוף ליבשה. וקרקע הירדן ארץ נגובה וקשה. ההופכי הצור אגם מים. חלמיש למעינו מים. מי יתן ותהפכני מזכר לנקבה. 
+
+E1: Our Father in heaven, who did miracles for our fathers by fire and by water: You turned the fire of the Chaldeans, so that it should not burn in its heat; and You turned Dinah in her mother's womb{86}; and You turned the staff into a serpent before the eyes of thousands of myriads; and You turned the pure hand white; and You turned the Red Sea into dry land [Ps 66:6], and the floor of the Jordan into ground dried up and hard; You who turn the rock into a pool of water, the flint into a spring of water [Ps 114:8].
+E2: Who would grant that You turn me from a male into a female!
+
+======== J7  (u6, 2 E)
+Hebrew:
+ביום הולדם כוננו זבח ומנחה וכל זני זמרא. ונתמלא הבית כלו אורה.⟦92⟧ וכמה נשים צדקניות בגיחם מרחם אל עולם התמורה רעמו פנים אבות והיום יום צרה. 
+
+E1: On the day they were born, sacrifice and offering were made ready, and every kind of music [Dan 3:5], and the whole house was filled with light.{92}
+E2: And how many righteous women: when they burst out of the womb [Job 38:8] into the world of change, the fathers were troubled in countenance [Ezek 27:35], and the day was a day of distress [2 Kgs 19:3].
+
+======== J8  (u6, 2 E)
+Hebrew:
+בננו זה ירום מאברהם וגבה ממשה⟦95⟧ יגדל מרבן שמו⟦96⟧ וכמה נשים הגונות עת באנה. אב ואם הקלו בם יניעו ראשם אנה ואנה. ואמרו מפני חטאינו חלה בנו אשם זאת המחלה. רביה נולדה לנו ושמה מחלה. 
+
+E1: This son of ours [Deut 21:20] will be higher than Abraham and loftier than Moses{95}; his own name will be greater than "Rabban"{96}.
+E2: And how many worthy women: at the time they came, father and mother made light of them [Ezek 22:7]; they wag their heads [Ps 22:8] this way and that, and they said: Because of our sins the guilt of this sickness has fallen on us; a girl has been born to us, and her name is Mahlah [Num 26:33; the name is used for its sound: *maḥalah*, "sickness"].
+
+======== J9  (u6, 2 E)
+Hebrew:
+אליה יאנח והמר עליה תמרור. ופניהם קבצו פארור. אני ראיתי אויל ביום חתונות דמיו רבו שמחות. 
+
+E1: Over her he sighs and makes bitter lamentation for her [Zech 12:10; Jer 6:26], and their faces gathered blackness [Joel 2:6].
+E2: I have seen a fool [Job 5:3]: on the day of his wedding [Song 3:11] the rejoicings over him ⚠8 were many.
