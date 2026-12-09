@@ -48,3 +48,8 @@ another edition (Cremona 1558, Venice 1546, Lemberg's own errata) fill these pla
 Their text (https://benyehuda.org/author/749) differs in single words from the Lemberg print, for example "בלע בן
 פלג" there and "ברע בן פלג" here (p. 37), "שיתפאר" and "שיתפארו" (p. 36). Where the two differ in Parts 3, 5, 6, 7
 and 8, which reading is better, and does it change the English?
+
+**State after review round 1 (09-Dec-2026; results in `data/review/gpt1-result.tsv`).** Settled: A1 (the manuscripts
+read והעולם; the year is 5083), A3 (the burning is possibly Toulouse 1319), A4, A5 (read וחלת לחם), A9 (note 322 =
+Gittin 62a). Still open: A2 (only the eighth man has a lead: Don Hasdai Crescas of Barcelona, by P. Roth, *Sefarad*
+82.2, p. 217 n. 36, not checked), A6, A8 (each reference one by one), A10 (a full comparison with the other edition).

@@ -1,14 +1,26 @@
 {
  "unit": 4,
- "pages": ["p038", "p039", "p040", "p041", "p042"],
+ "pages": [
+  "p038",
+  "p039",
+  "p040",
+  "p041",
+  "p042"
+ ],
  "rows": [
   {
    "start": "p038:15",
    "kind": "p",
    "en": "Such are the paths ⚠1 of this generation [Job 8:13]: its backslidings and its trespasses are many [Jer 5:6]; its slain, the killed{p038:122}, are mighty in number, and its fallen are many [Prov 7:26]. Except for single treasured ones, men few in number, almost [Ps 105:12] null because of their fewness: like a grain of wheat in a heap, one among ten thousand fools. Perhaps they will be found with great toil, a little here, a little there [Isa 28:10], as one who gleans ears of grain [Isa 17:5]. Their value, as it were, is low [Lev 27:8]; they are despised and lowly. They are left outcast, desolate and sighing, like a lily among the thorns [Song 2:2]. He of them who dies, dies, and with him his wisdom dies [Job 12:2]; his glory goes down after him, and he takes everything at his death [against Ps 49:18]. And a shoot comes out from his stock, and a branch from his roots [Isa 11:1]: emptiness will be his exchange [Job 15:31]. A little longer, and the generation is left shaken out and empty [Neh 5:13], stripped and naked{p039:123}; little by little [Exod 23:30] it goes on wasting away{p039:124}; the first, as each one comes, is annulled{p039:125}. And after them I looked at the earth, and behold, it was waste and void [Jer 4:23], and darkness and devastation [Zeph 1:15]. Let him who sees see it: it will not miss; behold, it comes [Ezek 7:10]. I see it, and it is not far off [Num 24:17, where: \"but not near\"]: a day of darkness and gloom [Zeph 1:15]; on that day the boundary will be far removed [Mic 7:11]. The world is desolate, and the generation is orphaned [Chagigah 3b]. The plague will spread; from its head to its feet [Lev 13:12] there is no soundness in it [Isa 1:6]. Its bright spot will spread and its leprosy will break out [Lev 13:12], and the wisdom of its scribes will rot.{p039:126} And he who earns wages earns them [Hag 1:6] to draw water and to hew wood [Josh 9:21], not to teach and not to write. And when a wicked man who boasts [Ps 10:3] ⚠2 is found on the earth, he is filled with the spirit of wisdom [Deut 34:9] in the governing of the state and in the matters of the world. And he who has strength in him to do mightily, with all the forces of strength [Job 36:19], with a high hand [Exod 14:8], will be their head [Judg 11:8]; they will make him a high place. This man will be called holy [Isa 4:3]. To him nations and tongues [Dan 3:7] will bow; peoples will serve him [Gen 27:29]; the generations will worship him [Dan 7:14]. But the wise man, when he speaks wonders [Dan 11:36], signs and marvels [Dan 3:33], and reproves in the gate [Amos 5:10] for their evil deeds: the people of his town hate him, because he rebukes them in matters of Heaven{p039:127}. It is as if, God forbid, in those days wisdom will perish [Isa 29:14], and the Torah will grow numb [Hab 1:4] and be forgotten in Israel{p039:128}. Alas, who will live when God does this [Num 24:23]?",
    "notes": {
-    "1": {"he": "כן ארזות הדור הזה", "note": "So printed (\"cedars\"?). Read as ארחות, \"paths\", after Job 8:13; ז and ח are alike in this type."},
-    "2": {"he": "וכי ימצא הלל רשע באדמה", "note": "Not certain. הלל רשע is read after Ps 10:3, \"the wicked man boasts\"; another reading: \"one who praises the wicked\"."}
+    "1": {
+     "he": "כן ארזות הדור הזה",
+     "note": "So printed (\"cedars\"?). Read as ארחות, \"paths\", after Job 8:13; ז and ח are alike in this type."
+    },
+    "2": {
+     "he": "וכי ימצא הלל רשע באדמה",
+     "note": "Not certain. הלל רשע is read after Ps 10:3, \"the wicked man boasts\"; another reading: \"one who praises the wicked\"."
+    }
    }
   },
   {
@@ -16,7 +28,10 @@
    "kind": "p",
    "en": "I will tell of the statute of the Lord [Ps 2:7]: how it is kept in the hands of the children of Israel, as it was received from Sinai. Great zeal is found in them in keeping the commandments, with exactness and leisure{p040:129}. Their new moons and their appointed festivals: to honour them as is fitting is no burden upon them [against Isa 1:14]. Their feet run [Isa 59:7] to be in good cheer on the day of good [Eccl 7:14], like a strong man to run his course [Ps 19:6]. Festival and Sabbath [Lam 2:6] are a testimony ⚠1 to their longing to prepare sacrifice and offering [Ps 40:7], each man according to the gift of his hand [Deut 16:17]: beast and fowl, cattle and sheep for slaughter. How wondrous are their faces, faces of flames [Isa 13:8], on the eves of Sabbaths and festival days, when they seek early for prey [Job 24:5] while they are in pain [Gen 34:25], to search out for themselves every good piece [Ezek 24:4] in the slaughterhouse. And they prepare what they bring in [Exod 16:5]: he who gives less may not give less than two cooked dishes, and he who adds, he is to be praised [a talmudic phrase]. Royal dainties [Gen 49:20] by day and by night: for the congregation there is one statute [Num 15:15], the attestation. And when their belly is full, their sufficiency [Job 20:22] is kinds of sweet things at the end of the meal{p040:130}. And so that the righteous acts [Mic 6:5] of our people and the skill of their deeds [Eccl 4:4] may be known, I will tell their custom on their feasts and on their festivals: how they conduct themselves and what they are used to do in all the festivals of the year, the small with the great, to remove from them reproach and insult; one by one, to find the reckoning [Eccl 7:27].",
    "notes": {
-    "1": {"he": "מועד ושבת לעדות בכוסף", "note": "So printed. The syntax is not clear; read as \"[are] for a testimony, in longing\". The word לעדות may be an error of the print."}
+    "1": {
+     "he": "מועד ושבת לעדות בכוסף",
+     "note": "So printed. The syntax is not clear; read as \"[are] for a testimony, in longing\". The word לעדות may be an error of the print."
+    }
    }
   },
   {
@@ -36,42 +51,216 @@
    "kind": "p",
    "en": "On the Day of Atonement, a great and holy day, to rest on it and to be at ease from vanities and words [Eccl 5:6], a day for a man to afflict his soul [Isa 58:5]: he who has his eyes in his head [Eccl 2:14] will gasp and spread out his hands [Jer 4:31], lest he receive from the hand of the Lord double for his sin [Isa 40:2]; and He who repays those who hate Him to their face [Deut 7:10] will repay sevenfold [Ps 79:12]. A day when, for the wicked and for the blameless, He seals up [Job 9:7] their judgments with the King's ring [Esth 8:8]; him who has sinned against Him He blots out of His book [Exod 32:33], and He shuts out his prayer [Lam 3:8]. A day on which those who are at odds ⚠1, such as one whose spirit is estranged [Job 19:17] from his fellow, had the custom to ask peace of one another. But there are some of the scrupulous on whom an evil spirit is poured out [against Isa 32:15]: on the eve of the Day of Atonement they separate, to stir up strife and contention [Hab 1:3], families and families [Zech 12:14, where the families mourn apart]. Mean of soul and coarse of spirit, in their own eyes they are the satraps and the governors [Esth 8:9]. Then they wink their eyes [Prov 10:10], they gnash their teeth [Ps 37:12], and one whispers to another in the ear. Then the people is divided [1 Kgs 16:21] in two. One exalts himself and lifts himself up: he will be the one to rise to the seat. And one boasts and glories: he will be the one to stand and pray [Ps 106:30]. And one says: \"As my tongue shall not rot [Zech 14:12] and my steps shall not slip [Ps 37:31], through my kinsmen I will be sanctified [Lev 10:3, \"through those who are near Me\"], and So-and-so, my kinsman, will make atonement for us [Lev 16:6].\" And one speaks for the destroyers, those who entice and incite ⚠2: \"No, but Arioch, the chief of the executioners [Dan 2:14]: let us set him up, the greatest of the company.\" Meanwhile the strife grows and the quarrel becomes great; quiet departs and peace dwindles; the daily offering ceases [Ta'anit 26b] and the service stops. It has happened that there was strife and contention [Isa 58:4] at the *yotzer* prayer: many holy vessels were broken, like the breaking of a potter's [*yotzer*] jar [Isa 30:14], like a potter's vessel [Ps 2:9]. And at the additional [*musaf*] prayer, joy and gladness are taken away [*ne'esaf*; Isa 16:10]. And at the afternoon prayer, all joy is darkened [Isa 24:11]. And at the closing prayer [*ne'ilah*], they have acted corruptly and abominably in their deed [*alilah*; Ps 14:1]. And at the evening prayer [*arvit*], trembling seizes them [Exod 15:15]; a convulsion [*avit*] has taken hold of them. And on the morrow each wanders off his own way [Isa 47:15], to the right or to the left [Gen 24:49]. They do not remember the holiness of the day that has passed, and they do not care for yesterday [Ps 90:4]. No assembly and no confession, no thanksgiving and no repentance: it all goes to the food ⚠3, as if the Day of Atonement were like Hanukkah and Purim. On its day you give it [Deut 24:15] with the publishing of the miracle and the reading of the Scroll, and on the day after there is no concern for remembering it, for blame or for praise, until it stands in its lot at the end of the days [Dan 12:13], and they go round again.",
    "notes": {
-    "1": {"he": "החולפים בשמן", "note": "So printed; the words are not clear. Read by the context (\"to ask peace of one another\") as החולקים, \"those who are at odds\"; the second word is left out of the English."},
-    "2": {"he": "וזה יאמר בעד המשחיתים. אלו למפתים ומסיתים", "note": "The sense is not certain: one man speaks for the worst candidates. אלו למפתים ומסיתים is read as a description of them."},
-    "3": {"he": "ולא תשובה ההולכת למאכל", "note": "Not certain. Another reading: \"no repentance that lasts as far as the meal\" (the meal after the fast)."}
+    "1": {
+     "he": "החולפים בשמן",
+     "note": "So printed; the words are not clear. Read by the context (\"to ask peace of one another\") as החולקים, \"those who are at odds\"; the second word is left out of the English."
+    },
+    "2": {
+     "he": "וזה יאמר בעד המשחיתים. אלו למפתים ומסיתים",
+     "note": "The sense is not certain: one man speaks for the worst candidates. אלו למפתים ומסיתים is read as a description of them."
+    },
+    "3": {
+     "he": "ולא תשובה ההולכת למאכל",
+     "note": "Not certain. Another reading: \"no repentance that lasts as far as the meal\" (the meal after the fast)."
+    }
    }
   }
  ],
  "footnotes": [
-  {"page": "p038", "n": "113", "en": "Me'ilah 17b.", "notes": {}},
-  {"page": "p038", "n": "114", "en": "*Gelala* (*Marmor* [German: marble]), *beza* (*spalte* [German: split]). \"A stylus splits the stone, and a foot knows its fellow\" (Avodah Zarah 22a ⚠1). Just as the craftsman's iron pen pierces and splits the stone, which is marble, so a foot knows its fellow. That is: a man who is appointed over the customs and goes around after those who come in and go out senses those who steal the customs. *Arukh*.", "notes": {"1": {"he": "ע\"ז כ\"ב א'", "note": "In the Sefaria text of the Talmud the saying is at Avodah Zarah 22b."}}},
-  {"page": "p038", "n": "115", "en": "Bava Metzia 59b.", "notes": {}},
-  {"page": "p038", "n": "116", "en": "\"Not fewer than sixty demons\" (Pesachim 111b).", "notes": {}},
-  {"page": "p038", "n": "117", "en": "Bava Kamma 92b.", "notes": {}},
-  {"page": "p038", "n": "118", "en": "Gittin 60b ⚠1.", "notes": {"1": {"he": "גיטין ס' ב'", "note": "So printed. In the Sefaria text of the Talmud the phrase (ובהך גיסא הלולי וחנגי) is at Gittin 57a."}}},
-  {"page": "p038", "n": "119", "en": "Bava Metzia 86b.", "notes": {}},
-  {"page": "p038", "n": "120", "en": "Avot 2:15 ⚠1.", "notes": {"1": {"he": "אבות ב' ט\"ו", "note": "In the Sefaria count the saying (\"be careful of their coal, that you are not burned\") is Avot 2:10."}}},
-  {"page": "p038", "n": "121", "en": "\"Over this matter let the sorrowful sorrow\" (Nazir 23a).", "notes": {}},
-  {"page": "p038", "n": "122", "en": "\"Those killed by the pot are more than those swollen by hunger\" (Shabbat 33a).", "notes": {}},
-  {"page": "p039", "n": "123", "en": "\"Stripped, naked, and wearing shoes\" (Sotah 8b).", "notes": {}},
-  {"page": "p039", "n": "124", "en": "\"She goes on wasting away\" (ibid. 6a): \"she goes on growing lean\", Rashi.", "notes": {}},
-  {"page": "p039", "n": "125", "en": "Times without number in the Talmud.", "notes": {}},
-  {"page": "p039", "n": "126", "en": "Sotah 49b.", "notes": {}},
-  {"page": "p039", "n": "127", "en": "He means the words of Abaye: \"A young scholar whom the people of his town love: it is not because he is so excellent, but because he does not rebuke them in matters of Heaven\" (Ketubot 105b). From the negative you learn the positive. And see (Avot de-Rabbi Natan, ch. 29 ⚠1). I have written of this at length in a sermon, and this is not the place for it.", "notes": {"1": {"he": "אדר\"נ פ\": כ\"ט", "note": "The print is damaged here; read as פ' כ\"ט, \"chapter 29\"."}}},
-  {"page": "p039", "n": "128", "en": "\"The Torah is destined to be forgotten in Israel\" (Shabbat 138b).", "notes": {}},
-  {"page": "p040", "n": "129", "en": "Read *u-tenai* [\"and condition\"].", "notes": {}},
-  {"page": "p040", "n": "130", "en": "Pesachim 57a.", "notes": {}},
-  {"page": "p040", "n": "131", "en": "Shabbat 32a. And Rashi explains: \"When it [the flock] comes before the sheepfolds, there he speaks with it, to flog it for its offence.\"", "notes": {}},
-  {"page": "p040", "n": "132", "en": "Rosh Hashanah 16a, in the Mishnah.", "notes": {}},
-  {"page": "p040", "n": "133", "en": "He means the exposition that is also cited in Rashi (Genesis 32:9): \"He prepared himself for three things: for a gift, for prayer and for war.\"", "notes": {}},
-  {"page": "p041", "n": "134", "en": "At first I would have said that he means their saying \"I would say to Satan: An arrow in your eye\" (Kiddushin 30a). But afterwards I saw that he meant their saying \"This is an arrow in the eye of Satan\" (Sukkah 38a), and the words of Pelimo, who used to say every day \"An arrow in the eye of Satan\" (Kiddushin 81a).", "notes": {}},
-  {"page": "p041", "n": "135", "en": "\"Because Satan dances between its horns\" (Pesachim 112b).", "notes": {}},
-  {"page": "p041", "n": "136", "en": "Avodah Zarah 3b.", "notes": {}},
-  {"page": "p041", "n": "137", "en": "\"There is a presumption that a man does not toil over a meal and then lose it\" (Ketubot 10a).", "notes": {}},
-  {"page": "p041", "n": "138", "en": "Rosh Hashanah 18a, according to the reading of Alfasi and the Rosh; see the glosses of R. Isaiah Berlin [הגרי\"ב] there.", "notes": {}},
-  {"page": "p042", "n": "139", "en": "Berakhot 5a.", "notes": {}},
-  {"page": "p042", "n": "140", "en": "\"Rava expounded: The winepress, scald it\" (Avodah Zarah 74b).", "notes": {}},
-  {"page": "p042", "n": "141", "en": "The Mishnah at the beginning of Pesachim.", "notes": {}}
+  {
+   "page": "p038",
+   "n": "113",
+   "en": "Me'ilah 17b.",
+   "notes": {}
+  },
+  {
+   "page": "p038",
+   "n": "114",
+   "en": "*Gelala* (*Marmor* [German: marble]), *beza* (*spalte* [German: split]). \"A stylus splits the stone, and a foot knows its fellow\" (Avodah Zarah 22a ⚠1). Just as the craftsman's iron pen pierces and splits the stone, which is marble, so a foot knows its fellow. That is: a man who is appointed over the customs and goes around after those who come in and go out senses those who steal the customs. *Arukh*.",
+   "notes": {
+    "1": {
+     "he": "ע\"ז כ\"ב א'",
+     "note": "In the Sefaria text of the Talmud the saying is at Avodah Zarah 22b."
+    }
+   }
+  },
+  {
+   "page": "p038",
+   "n": "115",
+   "en": "Bava Metzia 59b.",
+   "notes": {}
+  },
+  {
+   "page": "p038",
+   "n": "116",
+   "en": "\"Not fewer than sixty demons\" (Pesachim 111b).",
+   "notes": {}
+  },
+  {
+   "page": "p038",
+   "n": "117",
+   "en": "Bava Kamma 92b.",
+   "notes": {}
+  },
+  {
+   "page": "p038",
+   "n": "118",
+   "en": "Gittin 60b ⚠1.",
+   "notes": {
+    "1": {
+     "he": "גיטין ס' ב'",
+     "note": "So printed. In the Sefaria text of the Talmud the phrase (ובהך גיסא הלולי וחנגי) is at Gittin 57a."
+    }
+   }
+  },
+  {
+   "page": "p038",
+   "n": "119",
+   "en": "Bava Metzia 86b.",
+   "notes": {}
+  },
+  {
+   "page": "p038",
+   "n": "120",
+   "en": "Avot 2:15 ⚠1.",
+   "notes": {
+    "1": {
+     "he": "אבות ב' ט\"ו",
+     "note": "In the Sefaria count the saying (\"be careful of their coal, that you are not burned\") is Avot 2:10."
+    }
+   }
+  },
+  {
+   "page": "p038",
+   "n": "121",
+   "en": "\"Over this matter let the sorrowful sorrow\" (Nazir 23a).",
+   "notes": {}
+  },
+  {
+   "page": "p038",
+   "n": "122",
+   "en": "\"Those killed by the pot are more than those swollen by hunger\" (Shabbat 33a).",
+   "notes": {}
+  },
+  {
+   "page": "p039",
+   "n": "123",
+   "en": "\"Stripped, naked, and wearing shoes\" (Sotah 8b).",
+   "notes": {}
+  },
+  {
+   "page": "p039",
+   "n": "124",
+   "en": "\"She goes on wasting away\" (ibid. 6a): \"she goes on growing lean\", Rashi.",
+   "notes": {}
+  },
+  {
+   "page": "p039",
+   "n": "125",
+   "en": "Times without number in the Talmud.",
+   "notes": {}
+  },
+  {
+   "page": "p039",
+   "n": "126",
+   "en": "Sotah 49b.",
+   "notes": {}
+  },
+  {
+   "page": "p039",
+   "n": "127",
+   "en": "He means the words of Abaye: \"A young scholar whom the people of his town love: it is not because he is so excellent, but because he does not rebuke them in matters of Heaven\" (Ketubot 105b). From the negative you learn the positive. And see (Avot de-Rabbi Natan, ch. 29 ⚠1). I have written of this at length in a sermon, and this is not the place for it.",
+   "notes": {
+    "1": {
+     "he": "אדר\"נ פ\": כ\"ט",
+     "note": "The print is damaged here; read as פ' כ\"ט, \"chapter 29\"."
+    }
+   }
+  },
+  {
+   "page": "p039",
+   "n": "128",
+   "en": "\"The Torah is destined to be forgotten in Israel\" (Shabbat 138b).",
+   "notes": {}
+  },
+  {
+   "page": "p040",
+   "n": "129",
+   "en": "Read *u-tenai* [\"and condition\"].",
+   "notes": {}
+  },
+  {
+   "page": "p040",
+   "n": "130",
+   "en": "Pesachim 57a.",
+   "notes": {}
+  },
+  {
+   "page": "p040",
+   "n": "131",
+   "en": "Shabbat 32a. And Rashi explains: \"When it [the flock] comes before the sheepfolds, there he speaks with it, to flog it for its offence.\"",
+   "notes": {}
+  },
+  {
+   "page": "p040",
+   "n": "132",
+   "en": "Rosh Hashanah 16a, in the Mishnah.",
+   "notes": {}
+  },
+  {
+   "page": "p040",
+   "n": "133",
+   "en": "He means the exposition that is also cited in Rashi (Genesis 32:9): \"He prepared himself for three things: for a gift, for prayer and for war.\"",
+   "notes": {}
+  },
+  {
+   "page": "p041",
+   "n": "134",
+   "en": "At first I would have said that he means their saying \"I would say to Satan: An arrow in your eye\" (Kiddushin 30a). But afterwards I saw that he meant their saying \"This is an arrow in the eye of Satan\" (Sukkah 38a), and the words of Pelimo, who used to say every day \"An arrow in the eye of Satan\" (Kiddushin 81a).",
+   "notes": {}
+  },
+  {
+   "page": "p041",
+   "n": "135",
+   "en": "\"Because Satan dances between its horns\" (Pesachim 112b).",
+   "notes": {}
+  },
+  {
+   "page": "p041",
+   "n": "136",
+   "en": "Avodah Zarah 3b.",
+   "notes": {}
+  },
+  {
+   "page": "p041",
+   "n": "137",
+   "en": "\"There is a presumption that a man does not toil over a meal and then lose it\" (Ketubot 10a).",
+   "notes": {}
+  },
+  {
+   "page": "p041",
+   "n": "138",
+   "en": "Rosh Hashanah 18a, according to the reading of Alfasi and the Rosh; see the glosses of R. Isaiah Berlin [הגרי\"ב] there.",
+   "notes": {}
+  },
+  {
+   "page": "p042",
+   "n": "139",
+   "en": "Berakhot 5a.",
+   "notes": {}
+  },
+  {
+   "page": "p042",
+   "n": "140",
+   "en": "\"Rava expounded: The winepress, scald it\" (Avodah Zarah 74b).",
+   "notes": {}
+  },
+  {
+   "page": "p042",
+   "n": "141",
+   "en": "The Mishnah at the beginning of Pesachim.",
+   "notes": {}
+  }
  ],
  "report": "Unit 04: pages p038-p042 (printed pp. 22-26) proofread against the images and translated; 5 rows (the end of the 'decline of the generation' section, the opening on the festivals, the New Year, the Ten Days, the Day of Atonement, finished on p043) and 29 notes (113-141). OCR errors fixed: ה/ח (ללחם, ההמה, בעיניהם), ג/נ (הגדולה, גגו, בגונבי), ם/ס (כרסם), ב'/בי and 3' in the note references, נ\"ט for נ\"ס, lost line-end word (טובים, p040 line 5), a doubled letter (ארזזות), wrong letters in the notes (גיטין, פעמים, תורה, ולמלחמה). The verse check removed or replaced 7 of about 190 references (Lev 13:22, Jer 51:34, Jer 6:13 replaced by Esth 1:5, Lam 3:30 replaced by Mic 4:14, Job 37:7 replaced by Job 9:7, 1 Sam 16:14, Prov 15:18). For the editor: p038 line 15 prints ארזות (read ארחות, Job 8:13); p042 line 21 החולפים בשמן is not clear; note 114 cites Avodah Zarah 22a (Sefaria 22b), note 118 Gittin 60b (the phrase is at 57a), note 120 Avot 2:15 (Sefaria 2:10); the reference in note 127 to Avot de-Rabbi Natan is damaged in the print."
 }

@@ -21,37 +21,41 @@
  },
  "6": {
   "he": "יין גדלי",
-  "note": "So printed on p. 17. The Talmud (Shabbat 62b–63a) and the edition's note 84 have גורדלי / גרדלי."
+  "note": "The print has גדלי on p. 17. Read גרדלי, with the edition's own note 84, the Talmud (Shabbat 62b) and the text of this passage at Project Ben-Yehuda (from another edition)."
  },
  "7": {
-  "he": "מקרקע הצפון",
-  "note": "So printed (\"from the floor of the north\"). Read as הספון, \"the ceiling\", after 1 Kgs 6:15."
+  "he": "וחלת להם",
+  "note": "The print has וחלת להם (\"and hallah for them\"). Read וחלת לחם, \"the hallah of bread\", with the text of this passage at Project Ben-Yehuda (from another edition): the third of the three commandments of women."
  },
  "8": {
+  "he": "מקרקע הצפון",
+  "note": "So printed (\"from the floor of the north\"). The phrase is after 1 Kgs 6:15, מקרקע הבית עד קירות הספן, \"from the floor of the house to the walls of the ceiling\"; perhaps read הספון. The upper end is the upper chamber of the next words."
+ },
+ "9": {
   "he": "ביום חתונות דמיו רבו שמחות",
   "note": "The word דמיו is not clear (\"his costs\"? \"those like him\"?); the English gives the general sense."
  },
- "9": {
+ "10": {
   "he": "בישרה שבתי וראיתי",
   "note": "So printed. בישרה is read as \"in her uprightness\"; the word may be corrupt."
  },
- "10": {
+ "11": {
   "he": "ב\"ב יו\"ד א'",
   "note": "In the Talmud \"a wise man is better than a prophet\" is at Bava Batra 12a."
  },
- "11": {
+ "12": {
   "he": "סנהדרין ק' א'",
   "note": "In the Sefaria text of the Talmud the saying is at Sanhedrin 100b."
  },
- "12": {
+ "13": {
   "he": "Stückkunst",
   "note": "So printed; the word meant is *Stickkunst*, \"the art of embroidery\"."
  },
- "13": {
+ "14": {
   "he": "קידושין פ\"ב סע\"א",
   "note": "In the Sefaria text of the Talmud the saying is at Kiddushin 82b. On p. 17 the note has תלמים שורות שורות ... של מחרישה; one word before של is not clear and is read as \"like the furrows\"."
  },
- "14": {
+ "15": {
   "he": "יומא פ\"ג ב'",
   "note": "In the Sefaria text of the Talmud the words are at Yoma 83a."
  }

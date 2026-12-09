@@ -65,6 +65,11 @@ Their text (https://benyehuda.org/author/749) differs in single words from the L
 פלג" there and "ברע בן פלג" here (p. 37), "שיתפאר" and "שיתפארו" (p. 36). Where the two differ in Parts 3, 5, 6, 7
 and 8, which reading is better, and does it change the English?
 
+**State after review round 1 (09-Dec-2026; results in `data/review/gpt1-result.tsv`).** Settled: A1 (the manuscripts
+read והעולם; the year is 5083), A3 (the burning is possibly Toulouse 1319), A4, A5 (read וחלת לחם), A9 (note 322 =
+Gittin 62a). Still open: A2 (only the eighth man has a lead: Don Hasdai Crescas of Barcelona, by P. Roth, *Sefarad*
+82.2, p. 217 n. 36, not checked), A6, A8 (each reference one by one), A10 (a full comparison with the other edition).
+
 ## B. Uncertain renderings, part by part
 
 The mark ⚠N in the English shows the place. `Hebrew` is the word or phrase in question as printed.
@@ -80,18 +85,18 @@ Note: So printed: "wanderings" (Job 7:4). Perhaps גדודים, "when I go out w
 
 **P01-W2** (reading of the Hebrew; row 3; p. 2, scan https://archive.org/details/evenboankalonymu01qalo/page/n17/mode/1up)  
 Hebrew: על עם עברתי אצום  
-English: …f hearts and kidneys. My weapons are upon me{3}: sword and spear, a bow of bronze [Ps 18:35] and horns of iron [1 Kgs 22:11]. Against the people of my wrath I am charged ⚠2 [Isa 10:6] to uproot and to pull down [Jer 1:10], to send i…  
-Note: Isa 10:6 has אצונו, "I charge him". The printed אצום is read here as a form of the same verb; the Venice 1544 edition was not compared.
+English: …hearts and kidneys. My weapons are upon me{3}: sword and spear, a bow of bronze [Ps 18:35] and horns of iron [1 Kgs 22:11]. Against the people of my wrath I command them ⚠2 [Isa 10:6] to uproot and to pull down [Jer 1:10], to send i…  
+Note: Isa 10:6 has אצונו, "I command him". The printed אצום is read "I command them": the weapons that he has just named. The Venice edition was not compared.
 
 **P01-W3** (sense or rendering; row 4; p. 2, scan https://archive.org/details/evenboankalonymu01qalo/page/n17/mode/1up)  
 Hebrew: ולתומו יבא כדוקר  
-English: … them zealots will learn to lie{4}. Perhaps he will take a sound sense in my exposition for an oversight [Gen 43:12], and what comes in innocence will be like a stabbing ⚠3. It may be that an unjust and ruthless man [Ps 71:4], who i…  
-Note: The subject is not clear. Another reading: "and he who comes in his innocence will be like one who stabs" (compare Prov 12:18).
+English: …hem zealots will learn to lie{4}. Perhaps he will take a sound sense in my exposition for an oversight [Gen 43:12], and he will come in all innocence, like one who stabs ⚠3. It may be that an unjust and ruthless man [Ps 71:4], who i…  
+Note: The subject is taken to be the reader of the clause before (יקח, "he will take"): he means no harm, and he wounds (compare Prov 12:18). Another reading: "and what comes in innocence will be like a stabbing".
 
 **P01-W4** (sense or rendering; row 5; p. 3, scan https://archive.org/details/evenboankalonymu01qalo/page/n18/mode/1up)  
 Hebrew: אהה חדל יחדל  
-English: … him hear who will hear [Ezek 3:27], who walks in his uprightness [Isa 57:2], who tests truth and falsehood, affirmation and negation. Alas, he who forbears will forbear ⚠4, from arrogant wrath [Prov 21:24] or out of madness. I will…  
-Note: Ezek 3:27 has והחדל יחדל, "and he who forbears, let him forbear". The print has אהה, "alas"; it may be an error for והחדל.
+English: … him hear who will hear [Ezek 3:27], who walks in his uprightness [Isa 57:2], who tests truth and falsehood, affirmation and negation. Alas, let him who forbears forbear ⚠4, from arrogant wrath [Prov 21:24] or out of madness. I will…  
+Note: Ezek 3:27 has והחדל יחדל, "and he who forbears, let him forbear"; the first half of the verse stands just before. The print has אהה, "alas", clearly; it may be an error for והחדל.
 
 **P01-W5** (reading of the Hebrew; row 6; p. 4, scan https://archive.org/details/evenboankalonymu01qalo/page/n19/mode/1up)  
 Hebrew: בינה מענוה  
@@ -255,7 +260,7 @@ Note: In the Sefaria text of the Talmud the saying is at Megillah 13b.
 **P02-W22** (reference of the 1865 notes; note 34 of the 1865 edition; p. 9, scan https://archive.org/details/evenboankalonymu01qalo/page/n24/mode/1up)  
 Hebrew: אבות פ"ב מ"ה  
 English: 34) Avot 2:5 ⚠22.  
-Note: In the Sefaria count the saying is Avot 2:4.
+Note: In the Sefaria count the saying (Hillel: "Do not say, When I have leisure I will study") is Avot 2:4. Other divisions of the chapter count it 2:5, as the note does.
 
 **P02-W23** (reference of the 1865 notes; note 39 of the 1865 edition; p. 10, scan https://archive.org/details/evenboankalonymu01qalo/page/n25/mode/1up)  
 Hebrew: עירובין ס"ה א'  
@@ -275,7 +280,7 @@ Note: The reference is read so in the print. In the Sefaria text of the Talmud t
 **P02-W26** (reference of the 1865 notes; note 55 of the 1865 edition; p. 13, scan https://archive.org/details/evenboankalonymu01qalo/page/n28/mode/1up)  
 Hebrew: ב"ר פ' ט"ו  
 English: …. He said to him: May the Merciful One save you from the cold. He said to him: Is that a prayer? One more covering, and the cold goes away! etc." (Genesis Rabbah, ch. 15 ⚠26); and see Tosafot (Ketubot 30a), s.v. *ha-kol*.  
-Note: The reference was not confirmed in the Sefaria text of Genesis Rabbah. The story is usually cited from Leviticus Rabbah 16:8 (not checked here).
+Note: The story of Antoninus and Rabbi is in Leviticus Rabbah 16:8 (found there in the Sefaria text). It was not found in Genesis Rabbah 15.
 
 **P02-W27** (reference of the 1865 notes; note 61 of the 1865 edition; p. 14, scan https://archive.org/details/evenboankalonymu01qalo/page/n29/mode/1up)  
 Hebrew: מגילה כ"ה א'  
@@ -287,7 +292,7 @@ Hebrew: נשעה
 English: 66) I admit and am not ashamed that for the moment ⚠28 its place has escaped me.  
 Note: So printed, as it seems. Read כשעה or לשעה, "for the moment".
 
-### Part 3: The wish to be a woman (pp. 15–19; 14 points)
+### Part 3: The wish to be a woman (pp. 15–19; 15 points)
 
 Reader: https://openseforim.org/even-bohan/part-03.html
 
@@ -318,47 +323,52 @@ Note: So printed, "those who sit in a hut" (compare Isa 1:8); the sense seems to
 
 **P03-W6** (reading of the Hebrew; row 4; p. 17, scan https://archive.org/details/evenboankalonymu01qalo/page/n32/mode/1up)  
 Hebrew: יין גדלי  
-English: …e son, my joy and my gladness would be great. And when I was hungry he would feed me kneaded bread{83}, and for my thirst he would give me to drink [Ps 69:22] Gadli wine ⚠6 or Ḥardali wine{84}. He would not neglect rule and discipli…  
-Note: So printed on p. 17. The Talmud (Shabbat 62b–63a) and the edition's note 84 have גורדלי / גרדלי.
+English: …n, my joy and my gladness would be great. And when I was hungry he would feed me kneaded bread{83}, and for my thirst he would give me to drink [Ps 69:22] *Gurdeli* wine ⚠6 or Ḥardali wine{84}. He would not neglect rule and discipli…  
+Note: The print has גדלי on p. 17. Read גרדלי, with the edition's own note 84, the Talmud (Shabbat 62b) and the text of this passage at Project Ben-Yehuda (from another edition).
 
-**P03-W7** (reading of the Hebrew; row 6; p. 18, scan https://archive.org/details/evenboankalonymu01qalo/page/n33/mode/1up)  
+**P03-W7** (reading of the Hebrew; row 4; p. 17, scan https://archive.org/details/evenboankalonymu01qalo/page/n32/mode/1up)  
+Hebrew: וחלת להם  
+English: …uld keep and fulfil three for three: three that are not too wonderful for me [Prov 30:18] and not far off [Deut 30:11]: blood and fire [Joel 3:3] and the hallah of bread ⚠7 [Shabbat 2:6: menstruation, the hallah portion and the ligh…  
+Note: The print has וחלת להם ("and hallah for them"). Read וחלת לחם, "the hallah of bread", with the text of this passage at Project Ben-Yehuda (from another edition): the third of the three commandments of women.
+
+**P03-W8** (reading of the Hebrew; row 6; p. 18, scan https://archive.org/details/evenboankalonymu01qalo/page/n33/mode/1up)  
 Hebrew: מקרקע הצפון  
-English: …orrow and sighing overtook the family [Isa 35:10]; they were cursed with the curse [Mal 3:9], and the house was filled with smoke [Isa 6:4] from the floor to the ceiling ⚠7 [1 Kgs 6:15], up to the cool upper chamber [Judg 3:20]. Whe…  
-Note: So printed ("from the floor of the north"). Read as הספון, "the ceiling", after 1 Kgs 6:15.
+English: …[2 Kgs 19:3]. Sorrow and sighing overtook the family [Isa 35:10]; they were cursed with the curse [Mal 3:9], and the house was filled with smoke [Isa 6:4] from the floor ⚠8 [1 Kgs 6:15] up to the cool upper chamber [Judg 3:20]. When…  
+Note: So printed ("from the floor of the north"). The phrase is after 1 Kgs 6:15, מקרקע הבית עד קירות הספן, "from the floor of the house to the walls of the ceiling"; perhaps read הספון. The upper end is the upper chamber of the next words.
 
-**P03-W8** (sense or rendering; row 6; p. 19, scan https://archive.org/details/evenboankalonymu01qalo/page/n34/mode/1up)  
+**P03-W9** (sense or rendering; row 6; p. 19, scan https://archive.org/details/evenboankalonymu01qalo/page/n34/mode/1up)  
 Hebrew: ביום חתונות דמיו רבו שמחות  
-English: …or her [Zech 12:10; Jer 6:26], and their faces gathered blackness [Joel 2:6]. I have seen a fool [Job 5:3]: on the day of his wedding [Song 3:11] the rejoicings over him ⚠8 were many. In her uprightness ⚠9 I saw, again, a lady of ki…  
+English: …or her [Zech 12:10; Jer 6:26], and their faces gathered blackness [Joel 2:6]. I have seen a fool [Job 5:3]: on the day of his wedding [Song 3:11] the rejoicings over him ⚠9 were many. In her uprightness ⚠10 I saw, again, a lady of k…  
 Note: The word דמיו is not clear ("his costs"? "those like him"?); the English gives the general sense.
 
-**P03-W9** (reading of the Hebrew; row 6; p. 19, scan https://archive.org/details/evenboankalonymu01qalo/page/n34/mode/1up)  
+**P03-W10** (reading of the Hebrew; row 6; p. 19, scan https://archive.org/details/evenboankalonymu01qalo/page/n34/mode/1up)  
 Hebrew: בישרה שבתי וראיתי  
-English: …d their faces gathered blackness [Joel 2:6]. I have seen a fool [Job 5:3]: on the day of his wedding [Song 3:11] the rejoicings over him ⚠8 were many. In her uprightness ⚠9 I saw, again, a lady of kingdoms [Isa 47:5]: those who bego…  
+English: …d their faces gathered blackness [Joel 2:6]. I have seen a fool [Job 5:3]: on the day of his wedding [Song 3:11] the rejoicings over him ⚠9 were many. In her uprightness ⚠10 I saw, again, a lady of kingdoms [Isa 47:5]: those who bego…  
 Note: So printed. בישרה is read as "in her uprightness"; the word may be corrupt.
 
-**P03-W10** (sense or rendering; note 69 of the 1865 edition; p. 15, scan https://archive.org/details/evenboankalonymu01qalo/page/n30/mode/1up)  
+**P03-W11** (sense or rendering; note 69 of the 1865 edition; p. 15, scan https://archive.org/details/evenboankalonymu01qalo/page/n30/mode/1up)  
 Hebrew: ב"ב יו"ד א'  
-English: 69) Bava Batra 10a ⚠10.  
+English: 69) Bava Batra 10a ⚠11.  
 Note: In the Talmud "a wise man is better than a prophet" is at Bava Batra 12a.
 
-**P03-W11** (reference of the 1865 notes; note 74 of the 1865 edition; p. 15, scan https://archive.org/details/evenboankalonymu01qalo/page/n30/mode/1up)  
+**P03-W12** (reference of the 1865 notes; note 74 of the 1865 edition; p. 15, scan https://archive.org/details/evenboankalonymu01qalo/page/n30/mode/1up)  
 Hebrew: סנהדרין ק' א'  
-English: 74) To write his phrase he changed the sense of the phrase of the sages (Kiddushin 82b and Sanhedrin 100a ⚠11): "Happy is he whose children are males, and woe to him who…  
+English: 74) To write his phrase he changed the sense of the phrase of the sages (Kiddushin 82b and Sanhedrin 100a ⚠12): "Happy is he whose children are males, and woe to him who…  
 Note: In the Sefaria text of the Talmud the saying is at Sanhedrin 100b.
 
-**P03-W12** (reading of the Hebrew; note 81 of the 1865 edition; pp. 15–19)  
+**P03-W13** (reading of the Hebrew; note 81 of the 1865 edition; pp. 15–19)  
 Hebrew: Stückkunst  
-English: 81) (*Stückkunst* [German: embroidery] ⚠12) "What is a clean craft? R. J[udah] said: The needle of fur…  
+English: 81) (*Stückkunst* [German: embroidery] ⚠13) "What is a clean craft? R. J[udah] said: The needle of fur…  
 Note: So printed; the word meant is *Stickkunst*, "the art of embroidery".
 
-**P03-W13** (reference of the 1865 notes; note 81 of the 1865 edition; p. 16, scan https://archive.org/details/evenboankalonymu01qalo/page/n31/mode/1up)  
+**P03-W14** (reference of the 1865 notes; note 81 of the 1865 edition; p. 16, scan https://archive.org/details/evenboankalonymu01qalo/page/n31/mode/1up)  
 Hebrew: קידושין פ"ב סע"א  
-English: 81) (*Stückkunst* [German: embroidery] ⚠12) "What is a clean craft? R. J[udah] said: The needle of furrows [*maḥta de-talmiyuta*]" (Kiddushin 82, end of side a ⚠13); and Rashi explained: "a furrowing needle ... for the stit…  
+English: 81) (*Stückkunst* [German: embroidery] ⚠13) "What is a clean craft? R. J[udah] said: The needle of furrows [*maḥta de-talmiyuta*]" (Kiddushin 82, end of side a ⚠14); and Rashi explained: "a furrowing needle ... for the stit…  
 Note: In the Sefaria text of the Talmud the saying is at Kiddushin 82b. On p. 17 the note has תלמים שורות שורות ... של מחרישה; one word before של is not clear and is read as "like the furrows".
 
-**P03-W14** (reference of the 1865 notes; note 94 of the 1865 edition; p. 18, scan https://archive.org/details/evenboankalonymu01qalo/page/n33/mode/1up)  
+**P03-W15** (reference of the 1865 notes; note 94 of the 1865 edition; p. 18, scan https://archive.org/details/evenboankalonymu01qalo/page/n33/mode/1up)  
 Hebrew: יומא פ"ג ב'  
-English: 94) "There came out of it: Shabbetai the hoarder of produce" (Yoma 83b ⚠14).  
+English: 94) "There came out of it: Shabbetai the hoarder of produce" (Yoma 83b ⚠15).  
 Note: In the Sefaria text of the Talmud the words are at Yoma 83a.
 
 ### Part 4: The decline of the generation (pp. 19–23; 14 points)
@@ -481,13 +491,13 @@ Note: Unclear; perhaps: men dressed as women dance together with men. Literal re
 
 **P05-W9** (sense or rendering; row 7; p. 29, scan https://archive.org/details/evenboankalonymu01qalo/page/n44/mode/1up)  
 Hebrew: ונכרת את זכר  
-English: …mos 6:6]; or the lovers of raisin cakes [Hos 3:1] recount; they shine like the brightness of the firmament, and like the stars [Dan 12:3]. And we will cut off the memory ⚠9: on that same night the wine house is searched with candles…  
-Note: The phrase stands at the end of a rhyme pair and has no object in the print (the next line begins ביה בלילא). Perhaps the memory of water (or of Amalek) is meant; literal rendering.
+English: …aisin cakes [Hos 3:1] recount; they shine like the brightness of the firmament, and like the stars [Dan 12:3]. And the memory [of the house of the Rechabites] is cut off ⚠9: on that same night the wine house is searched with candles…  
+Note: The print has ונכרת את זכר, with no object, at the end of a rhyme pair. The text of this passage at Project Ben-Yehuda (from another edition) reads ונכרת זכר בית הרכבים, "and the memory of the house of the Rechabites is cut off" (the family that drinks no wine, Jer 35), which completes the rhyme with ענבים and ככבים. Translated after that reading.
 
-**P05-W10** (reading of the Hebrew; row 7; p. 30, scan https://archive.org/details/evenboankalonymu01qalo/page/n45/mode/1up)  
+**P05-W10** (sense or rendering; row 7; p. 30, scan https://archive.org/details/evenboankalonymu01qalo/page/n45/mode/1up)  
 Hebrew: בין גבל לנבר  
-English: …he mighty man is mighty at drinking wine [Isa 5:22], and the stronger prevails [Bava Batra 34b]. The drunkard gets drunk until he cannot tell between *gaval* and *navar* ⚠10, and between future and past; until he does not know betwee…  
-Note: So printed (the first word with gimel, the second with nun; the type confuses ג and נ). Perhaps a play like נבל / גבר (a churl and a man); sense uncertain, the words are transliterated.
+English: …man is mighty at drinking wine [Isa 5:22], and the stronger prevails [Bava Batra 34b]. The drunkard gets drunk until he cannot tell between a churl [*naval*] and *navar* ⚠10, and between future and past; until he does not know betwee…  
+Note: The print has גבל לנבר (the type confuses ג and נ). The text of this passage at Project Ben-Yehuda (from another edition) reads נבל לנבר, so the first word is נבל, "a churl". The second word is obscure and stays in transliteration; perhaps a play on גבר, "a man".
 
 **P05-W11** (sense or rendering; row 7; p. 30, scan https://archive.org/details/evenboankalonymu01qalo/page/n45/mode/1up)  
 Hebrew: בני זמניו  
@@ -717,10 +727,10 @@ Hebrew: יזיח דעתו עליו יתן כל בשר תחתנה
 English: … boundaries [Deut 32:8], when he looks, skipping, in his times of leisure, at one line here and one line there. His mind grows haughty; he would set all flesh beneath it ⚠2. He wonders at himself and is astonished [Gen 24:21], sayin…  
 Note: The sense of the second clause is not certain: perhaps he holds all men beneath him. "Its mind grows haughty" follows the talmudic זחה דעתו עליו.
 
-**P07-W3** (sense or rendering; row 1; p. 41, scan https://archive.org/details/evenboankalonymu01qalo/page/n56/mode/1up)  
+**P07-W3** (reading of the Hebrew; row 1; p. 41, scan https://archive.org/details/evenboankalonymu01qalo/page/n56/mode/1up)  
 Hebrew: בפישתא ופלגא  
-English: …self and is astonished [Gen 24:21], saying: "How in a short time I have grown wise [Eccl 2:15]! I have become the wise man of the Jews{234} in a *pishta* and a half{235} ⚠3." He decides in his heart that no secret is too hard for hi…  
-Note: Note 235 reads בפוסתא and cites Gittin 58a; the word is not found by a search of the Sefaria Bavli. It seems to mean a very short time or a trifling amount; left in transliteration.
+English: …mself and is astonished [Gen 24:21], saying: "How in a short time I have grown wise [Eccl 2:15]! I have become the wise man of the Jews{234} in a *pusta* and a half{235} ⚠3." He decides in his heart that no secret is too hard for hi…  
+Note: The print has בפישתא; read בפוסתא, with the edition's note 235. In Gittin 58a a man asks, "How far am I from such a place?", and the answer is אינגד פוסתא ופלגא, "a stretch of a *pusta* and a half": a measure of distance. Here it measures the short way that the man went to become wise.
 
 **P07-W4** (reading of the Hebrew; row 1; p. 42, scan https://archive.org/details/evenboankalonymu01qalo/page/n57/mode/1up)  
 Hebrew: שנקה אותה מן הסיגים  
@@ -762,10 +772,10 @@ Hebrew: סכנת ערוקה הב הב דינרי זהב. תנה את המנה
 English: …ven if that sick man is inclined to death, a sick man in danger. The danger is that of the leech: "Give, give" [Prov 30:15] gold denarii; "give the portion" [1 Sam 9:23] ⚠11. Hear, you peoples [Mic 1:2], how faithfully this man condu…  
 Note: ערוקה is read as a play on עלוקה, the leech of Prov 30:15 that says "give, give". The sense of the clause is not certain.
 
-**P07-W12** (sense or rendering; row 2; p. 45, scan https://archive.org/details/evenboankalonymu01qalo/page/n60/mode/1up)  
+**P07-W12** (reading of the Hebrew; row 2; p. 45, scan https://archive.org/details/evenboankalonymu01qalo/page/n60/mode/1up)  
 Hebrew: עשה ממנו טריה  
 English: …]. Of each there shall be a like weight [Exod 30:34]. I trust in my Maker that by this compound he shall surely live [Ezek 18:9] from this illness. Make of it a poultice ⚠12 and place it for him opposite the heart, the place where th…  
-Note: The sense of טריה is not certain; perhaps a fresh plaster or poultice (טרי, "fresh").
+Note: The print has טריה. The text of this passage at Project Ben-Yehuda (from another edition) reads רטיה, the usual word for a plaster or poultice; two letters changed places in the print.
 
 **P07-W13** (reading of the Hebrew; row 2; p. 47, scan https://archive.org/details/evenboankalonymu01qalo/page/n62/mode/1up)  
 Hebrew: חלב המנעול ודמו  
@@ -839,8 +849,8 @@ Note: Printed טהורים, "pure" (on the next page, p068). Read טחורים, 
 
 **P07-W27** (reference of the 1865 notes; note 235 of the 1865 edition; p. 41, scan https://archive.org/details/evenboankalonymu01qalo/page/n56/mode/1up)  
 Hebrew: איגניד בפוסתא ופלגא  
-English: 235) Read *be-fusta*. "He said to him: *iggenid be-fusta u-felga* ⚠27" (Gittin 58a).  
-Note: The words are not found by a search of the Sefaria Bavli, and their sense is not clear; left in transliteration.
+English: 235) Read *be-fusta*. "He said to him: A stretch of a *pusta* and a half ⚠27" (Gittin 58a).  
+Note: The note quotes איגניד בפוסתא ופלגא. The Sefaria text of Gittin 58a has אינגד פוסתא ופלגא: the answer to the question "How far am I from such a place?"; פוסתא is a measure of distance.
 
 **P07-W28** (sense or rendering; note 241 of the 1865 edition; p. 42, scan https://archive.org/details/evenboankalonymu01qalo/page/n57/mode/1up)  
 Hebrew: שבת כ"ב א'  
@@ -938,8 +948,8 @@ Note: Read as a play on the talmudic תלי תלים, "heaps upon heaps" (Eruvin
 
 **P08-W10** (reading of the Hebrew; row 2; p. 55, scan https://archive.org/details/evenboankalonymu01qalo/page/n70/mode/1up)  
 Hebrew: זורו ברתת ובטהרה  
-English: …ows. And if a nest of meters chances upon him in his way [Deut 22:6], things that the ear has not heard{320}, all of them choice, winnowed with trembling and with purity ⚠10; not like those that are usual among the crowd of rhetorici…  
-Note: So printed. Perhaps a play on Isa 30:24 (זרה ברחת, "winnowed with the shovel"), with ברתת, "with trembling". Translated as printed.
+English: …s. And if a nest of meters chances upon him in his way [Deut 22:6], things that the ear has not heard{320}, all of them choice, winnowed with shovel and fork [Isa 30:24] ⚠10; not like those that are usual among the crowd of rhetorici…  
+Note: The print has זורו ברתת ובטהרה, "winnowed with trembling and with purity". The text of this passage at Project Ben-Yehuda (from another edition) reads זרו ברחת ובמזרה, the words of Isa 30:24, "winnowed with the shovel and the fork". Translated after that reading; the print may be a deliberate change or a misprint.
 
 **P08-W11** (reading of the Hebrew; row 2; p. 55, scan https://archive.org/details/evenboankalonymu01qalo/page/n70/mode/1up)  
 Hebrew: לפרסה  
@@ -1104,10 +1114,10 @@ Hebrew: וינצלו יושביה אהבי הבו
 English: …d against His word [Lam 1:18]. For we are killed all the day [Ps 44:23] while Israel dwells in that land [Gen 35:22], to destroy its men; and its inhabitants were spared ⚠4, lovers of "Give!" [Hos 4:18], of murder and stealing; bloo…  
 Note: Taken as the gentile inhabitants, who were spared though they were thieves and murderers; the subject is not certain.
 
-**P10-W5** (reading of the Hebrew; row 2; p. 103, scan https://archive.org/details/evenboankalonymu01qalo/page/n118/mode/1up)  
+**P10-W5** (sense or rendering; row 2; p. 103, scan https://archive.org/details/evenboankalonymu01qalo/page/n118/mode/1up)  
 Hebrew: דמי"ם בדמי"ם נגעו  
 English: …lls in that land [Gen 35:22], to destroy its men; and its inhabitants were spared ⚠4, lovers of "Give!" [Hos 4:18], of murder and stealing; blood touches blood [Hos 4:2] ⚠5 — instead of our being a righteous nation that keeps faith …  
-Note: So printed, with gershayim in both words; a marked word play is perhaps intended, not resolved.
+Note: Printed with gershayim in both words, the mark of a second sense. The first sense is that of Hos 4:2, bloodshed upon bloodshed. דמים is also "money": the love of "Give!" and the stealing stand just before.
 
 **P10-W6** (sense or rendering; row 3; p. 103, scan https://archive.org/details/evenboankalonymu01qalo/page/n118/mode/1up)  
 Hebrew: הקשיב עלינו לתומו הולך רכיל  
@@ -1127,7 +1137,7 @@ Note: After Isa 47:9 (שתי אלה) and Ps 38:5 (עברו ראשי); the sense 
 **P10-W9** (sense or rendering; row 4; p. 104, scan https://archive.org/details/evenboankalonymu01qalo/page/n119/mode/1up)  
 Hebrew: נקדשה ביום חתונתם והיתה לבער  
 English: …Isa 6:13; the verse has "a tenth"]: the perfect Torah of the Lord [Ps 19:8], which was sanctified on the day of their wedding [Song 3:11], was given to burning [Isa 5:5] ⚠9. Besides the weight of the exile and the hatred of the nati…  
-Note: The day of the wedding is the giving of the Torah at Sinai (so Mishnah Ta'anit 4:8 on Song 3:11). The third calamity is a burning of the Torah, probably the burning of the Talmud in these years.
+Note: The day of the wedding is the giving of the Torah at Sinai (so Mishnah Ta'anit 4:8 on Song 3:11). The third calamity is a burning of the Torah: possibly the burning of the Talmud at Toulouse in November and December 1319 (so T. Dunkelgrün, "Dating the Even Bohan of Qalonymos ben Qalonymos of Arles", p. 53). The passage names no place and no year.
 
 **P10-W10** (sense or rendering; row 4; p. 104, scan https://archive.org/details/evenboankalonymu01qalo/page/n119/mode/1up)  
 Hebrew: ולהשיג כלימות  
@@ -1144,7 +1154,7 @@ Hebrew: ולא יעמדו עליו דייגים
 English: …d guilt, and do not let my mouth cause my flesh to sin [Eccl 5:5]; and what I have sinned, cast into the depths of the sea [Mic 7:19], and let no fishermen stand over it ⚠12. Subdue my iniquities [Mic 7:19]; let the pit close its mou…  
 Note: Perhaps a rabbinic phrase (a place in the sea where fishermen do not come); not found in the Bavli.
 
-### Part 11: The author's closing note (pp. 106–107; 22 points)
+### Part 11: The author's closing note (pp. 106–107; 23 points)
 
 Reader: https://openseforim.org/even-bohan/part-11.html
 
@@ -1248,14 +1258,19 @@ Hebrew: אומר לי"י לא בי היא ... אומר אין עמדי
 English: …to the Lord, "It is not in me" [Job 28:14]; for, God willing, my spirit and my breath He will gather to Himself [Job 34:14]. I shall say, "It is not with me" [Job 28:14] ⚠20. In the matter of the mighty deeds of their excellences, wh…  
 Note: Job 28:14 ("the deep says, It is not in me; and the sea says, It is not with me"): the soul is not with the author but kept by the ten men. Read so; the sense is not certain.
 
-**P11-W21** (sense or rendering; row 14; p. 107, scan https://archive.org/details/evenboankalonymu01qalo/page/n122/mode/1up)  
+**P11-W21** (reading of the Hebrew; row 14; p. 107, scan https://archive.org/details/evenboankalonymu01qalo/page/n122/mode/1up)  
+Hebrew: אחר האלף החמישי בן שלש ושמנים שנה  
+English: …y-three years old [Exod 7:7; said of Aaron; here the year (5)083 after the fifth thousand, that is Tevet 5083, winter 1322–23, not the author's age: he was born in 1286] ⚠21. I am he whose thousand is the poorest [Judg 6:15] among th…  
+Note: The manuscripts have one word more: טבת והעולם אחר האלף החמישי בן שלש ושמנים שנה, "and the world, after the fifth thousand, is eighty-three years old", that is the year 5083 (Bodleian MS Michael 240 and others, quoted by T. Dunkelgrün, "Dating the Even Bohan of Qalonymos ben Qalonymos of Arles: A Microhistory of Scholarship", pp. 54–55). The printed editions lost the word והעולם, and the words were then read as the author's age.
+
+**P11-W22** (sense or rendering; row 14; p. 107, scan https://archive.org/details/evenboankalonymu01qalo/page/n122/mode/1up)  
 Hebrew: גזרה ונימוס  
-English: …reets [Isa 10:6], loads on his shoulder a burden of hardships and terrors; who makes prayer continually for the remnant, the treasure of his nation, by decree and custom ⚠21.  
+English: …reets [Isa 10:6], loads on his shoulder a burden of hardships and terrors; who makes prayer continually for the remnant, the treasure of his nation, by decree and custom ⚠22.  
 Note: Literally "decree and *nimus*" (Greek *nomos*, "law, custom"), set for the rhyme in -מוס; how it joins the sentence is not certain.
 
-**P11-W22** (sense or rendering; row 15; p. 107, scan https://archive.org/details/evenboankalonymu01qalo/page/n122/mode/1up)  
+**P11-W23** (sense or rendering; row 15; p. 107, scan https://archive.org/details/evenboankalonymu01qalo/page/n122/mode/1up)  
 Hebrew: עמ"י עש"ו  
-English: Kalonymus son of R. Kalonymus ⚠22.  
+English: Kalonymus son of R. Kalonymus ⚠23.  
 Note: Two abbreviations after the name, not resolved (a blessing or a motto).
 
 ## C. Doubtful line breaks (rhymed half)

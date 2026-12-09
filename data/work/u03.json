@@ -1,6 +1,12 @@
 {
  "unit": 3,
- "pages": ["p033", "p034", "p035", "p036", "p037"],
+ "pages": [
+  "p033",
+  "p034",
+  "p035",
+  "p036",
+  "p037"
+ ],
  "rows": [
   {
    "start": "p033:15",
@@ -11,11 +17,20 @@
   {
    "start": "p034:9",
    "kind": "p",
-   "en": "Woe to mankind{p034:89} for the affront of their strange understanding, and their opinions, are they not alien? Over every male they rejoice, over every female they cry out; as if every son that is born [Exod 1:22] were like R. Judah in Nisibis{p034:90}, like R. Eliezer ben Azariah in Lod{p034:91}, and every daughter [Exod 1:22] brought to the family, as its inheritance, trouble and vexation [Ps 10:14], two thousand baths [1 Kgs 7:26; *bat* is \"daughter\" and \"bath\", the measure]. But we, many times and in many creatures, have found and have seen the reverse of these things. How many lying sons [Isa 30:9] have profaned what is holy and done violence to the Torah [Zeph 3:4]! They came on a good day [1 Sam 25:8], a day of good tidings [2 Kgs 7:9]. On the day they were born, sacrifice and offering were made ready, and every kind of music [Dan 3:5], and the whole house was filled with light.{p034:92} And how many righteous women: when they burst out of the womb [Job 38:8] into the world of change, the fathers were troubled in countenance [Ezek 27:35], and the day was a day of distress [2 Kgs 19:3]. Sorrow and sighing overtook the family [Isa 35:10]; they were cursed with the curse [Mal 3:9], and the house was filled with smoke [Isa 6:4] from the floor to the ceiling ⚠1 [1 Kgs 6:15], up to the cool upper chamber [Judg 3:20]. When a man has a stubborn and rebellious son [Deut 21:18], a Ben Derosai{p034:93} and a Shabbetai the hoarder of produce:{p034:94} when he came out into the air of the world his father and his mother rejoiced over him, yes, with joy and singing [Isa 35:2], saying: A son is born to us; the government shall be on his shoulder [Isa 9:5]. This son of ours [Deut 21:20] will be higher than Abraham and loftier than Moses{p035:95}; his own name will be greater than \"Rabban\"{p035:96}. And how many worthy women: at the time they came, father and mother made light of them [Ezek 22:7]; they wag their heads [Ps 22:8] this way and that, and they said: Because of our sins the guilt of this sickness has fallen on us; a girl has been born to us, and her name is Mahlah [Num 26:33; the name is used for its sound: *maḥalah*, \"sickness\"]. Over her he sighs and makes bitter lamentation for her [Zech 12:10; Jer 6:26], and their faces gathered blackness [Joel 2:6]. I have seen a fool [Job 5:3]: on the day of his wedding [Song 3:11] the rejoicings over him ⚠2 were many. In her uprightness ⚠3 I saw, again, a lady of kingdoms [Isa 47:5]: those who begot her are grieved, and they moan; at her birth it was \"Woe, Ariel, Ariel\" [Isa 29:1].",
+   "en": "Woe to mankind{p034:89} for the affront of their strange understanding, and their opinions, are they not alien? Over every male they rejoice, over every female they cry out; as if every son that is born [Exod 1:22] were like R. Judah in Nisibis{p034:90}, like R. Eliezer ben Azariah in Lod{p034:91}, and every daughter [Exod 1:22] brought to the family, as its inheritance, trouble and vexation [Ps 10:14], two thousand baths [1 Kgs 7:26; *bat* is \"daughter\" and \"bath\", the measure]. But we, many times and in many creatures, have found and have seen the reverse of these things. How many lying sons [Isa 30:9] have profaned what is holy and done violence to the Torah [Zeph 3:4]! They came on a good day [1 Sam 25:8], a day of good tidings [2 Kgs 7:9]. On the day they were born, sacrifice and offering were made ready, and every kind of music [Dan 3:5], and the whole house was filled with light.{p034:92} And how many righteous women: when they burst out of the womb [Job 38:8] into the world of change, the fathers were troubled in countenance [Ezek 27:35], and the day was a day of distress [2 Kgs 19:3]. Sorrow and sighing overtook the family [Isa 35:10]; they were cursed with the curse [Mal 3:9], and the house was filled with smoke [Isa 6:4] from the floor ⚠1 [1 Kgs 6:15] up to the cool upper chamber [Judg 3:20]. When a man has a stubborn and rebellious son [Deut 21:18], a Ben Derosai{p034:93} and a Shabbetai the hoarder of produce:{p034:94} when he came out into the air of the world his father and his mother rejoiced over him, yes, with joy and singing [Isa 35:2], saying: A son is born to us; the government shall be on his shoulder [Isa 9:5]. This son of ours [Deut 21:20] will be higher than Abraham and loftier than Moses{p035:95}; his own name will be greater than \"Rabban\"{p035:96}. And how many worthy women: at the time they came, father and mother made light of them [Ezek 22:7]; they wag their heads [Ps 22:8] this way and that, and they said: Because of our sins the guilt of this sickness has fallen on us; a girl has been born to us, and her name is Mahlah [Num 26:33; the name is used for its sound: *maḥalah*, \"sickness\"]. Over her he sighs and makes bitter lamentation for her [Zech 12:10; Jer 6:26], and their faces gathered blackness [Joel 2:6]. I have seen a fool [Job 5:3]: on the day of his wedding [Song 3:11] the rejoicings over him ⚠2 were many. In her uprightness ⚠3 I saw, again, a lady of kingdoms [Isa 47:5]: those who begot her are grieved, and they moan; at her birth it was \"Woe, Ariel, Ariel\" [Isa 29:1].",
    "notes": {
-    "1": {"he": "מקרקע הצפון", "note": "So printed (\"from the floor of the north\"). Read as הספון, \"the ceiling\", after 1 Kgs 6:15."},
-    "2": {"he": "ביום חתונות דמיו רבו שמחות", "note": "The word דמיו is not clear (\"his costs\"? \"those like him\"?); the English gives the general sense."},
-    "3": {"he": "בישרה שבתי וראיתי", "note": "So printed. בישרה is read as \"in her uprightness\"; the word may be corrupt."}
+    "1": {
+     "he": "מקרקע הצפון",
+     "note": "So printed (\"from the floor of the north\"). The phrase is after 1 Kgs 6:15, מקרקע הבית עד קירות הספן, \"from the floor of the house to the walls of the ceiling\"; perhaps read הספון. The upper end is the upper chamber of the next words."
+    },
+    "2": {
+     "he": "ביום חתונות דמיו רבו שמחות",
+     "note": "The word דמיו is not clear (\"his costs\"? \"those like him\"?); the English gives the general sense."
+    },
+    "3": {
+     "he": "בישרה שבתי וראיתי",
+     "note": "So printed. בישרה is read as \"in her uprightness\"; the word may be corrupt."
+    }
    }
   },
   {
@@ -29,7 +44,10 @@
    "kind": "p",
    "en": "How hard are these destinies: that, with the hiding of the understanding of our men of understanding [Isa 29:14], the Jews should be ready [Esth 8:13] thus. They do not know and do not understand [Ps 82:5]; they are like the horse, like the mule [Ps 32:9], like a silly dove [Hos 7:11], like the hinds of the field [Song 2:7], like the ostriches in the wilderness [Lam 4:3], like wild goats{p036:99}. Alas for those who are lost{p036:100}: men who were whole, and likewise many [Nah 1:12], wise men made wise [Prov 30:24], who knew law and judgment [Esth 1:13]. A pure generation in the eyes of God and man [Prov 3:4], men of truth [Exod 18:21], trained to fear the Name [Deut 28:58]: a generation has gone [Eccl 1:4] on its way to the sanctuaries of God [Ps 73:17]; it was given ⚠1 a place to walk among those who stand [Zech 3:7]. And a generation comes [Eccl 1:4], wicked and coarse of spirit; would that they were in error and were not wilful.{p036:101} A generation that goes on backsliding in the way of its heart [Isa 57:17]; a generation, how lofty are its eyes [Prov 30:13], haughty of eyes and proud of heart [Ps 101:5]; a generation whose heart is gross like fat [Ps 119:70], and its face is like the face{p036:102} of the dog. A generation crooked and twisted [Deut 32:5], and whoever wishes to take the name takes it.{p036:103} A generation of perversities [Deut 32:20], which seeks great things [Jer 45:5] and high things. They boast of what is not in them; they have called lands by their names [Ps 49:12]. A generation that seeks after blood and deceits [Ps 5:7]. A generation{p036:104} [in which there are no more] of those who search the chambers [Prov 20:27] of the Torah and of those who interpret the hidden hints [Sanhedrin 104b]. A generation of seekers of trouble and iniquity [Ps 10:7], only evil all the day [Gen 6:5], every sickness [Exod 15:26]. Such a one lifts up his head [Ps 110:7], greatly exalted [Ps 47:10]; but he of his generation who seeks the Lord [Exod 33:7] and seeks to find words of delight [Eccl 12:10], his soul has pined away [Ps 84:3]; he has passed on and gone by [Isa 8:8], he is pulled up and removed [Isa 38:12].",
    "notes": {
-    "1": {"he": "נתנו לה מהלכים", "note": "So printed, \"they gave her\"; Zech 3:7 has ונתתי לך. Read as \"it [the generation] was given\"."}
+    "1": {
+     "he": "נתנו לה מהלכים",
+     "note": "So printed, \"they gave her\"; Zech 3:7 has ונתתי לך. Read as \"it [the generation] was given\"."
+    }
    }
   },
   {
@@ -37,8 +55,14 @@
    "kind": "p",
    "en": "Who has believed the reports [Isa 53:1] of a generation whose heavens were turned over upon its earth? The wisdom of its wise men has perished [Isa 29:14]; discipline is no more, it is at an end; righteousness has been gathered, and honour, to its people [Gen 25:8]. There has hardly been one like it before it [2 Kgs 23:25], a generation in whose days such a thing has come about [a talmudic phrase]. For He who makes peace in His high places [Job 25:2] has put out His hand against those at peace with Him [Ps 55:21]. The Lord is a man of war [Exod 15:3]; He has fought against them in battles of brandishing [Isa 30:32]: the Lord and the weapons of His indignation [Isa 13:5], the arrows of the Almighty [Job 6:4], His own arrows, and His sword drawn [Num 22:23]; with death, with banishment [Ezra 7:26], with captivity and with plunder [Dan 11:33], with ruin ⚠1 and reviling [Ezek 5:15]. With a tempest He makes it writhe; He crushes it with a storm [Job 9:17; Ps 83:16]. And yet for all that [Lev 26:44] it does not cease from doing [Jer 17:8] blasphemies [Neh 9:18] and does not hold back, and from its pride and its arrogance [Isa 16:6] it is not humbled, however long the exile lasts ⚠2. And while it is trodden under the feet of distress and anguish [Ps 119:143], it does not loosen its stubbornness, and its heart does not grow soft [Deut 20:3]. O heavens! How bold-faced is a generation that is wholly guilty!{p037:105} No man lays it to heart [Jer 12:11] when he sees the fury of the oppressor [Isa 51:13] trampling his life to the ground [Ps 7:6]; rather he walks in the stubbornness of his heart [Deut 29:18], to fill his desires. When troubles came upon them, joined one to another, they rolled on under the ruin [Job 30:14], and they are not afraid and do not shrink back [Job 32:6]. They were struck with the blow of a cruel one [Jer 30:14], and they felt no pain [Jer 5:3]. They did not set their heart even to this [Exod 7:23], each one to his gain, from his own end [Isa 56:11]; and the people has not turned back to Him who strikes it [Isa 9:12].",
    "notes": {
-    "1": {"he": "בחרבה וגדופה", "note": "So printed, \"with ruin\". Ezek 5:15 has חרפה וגדופה, \"a reproach and a reviling\"; the print may be an error for בחרפה."},
-    "2": {"he": "לגלות כי יארך", "note": "The construction is not clear; read as \"[even] at the exile, when it grows long\"."}
+    "1": {
+     "he": "בחרבה וגדופה",
+     "note": "So printed, \"with ruin\". Ezek 5:15 has חרפה וגדופה, \"a reproach and a reviling\"; the print may be an error for בחרפה."
+    },
+    "2": {
+     "he": "לגלות כי יארך",
+     "note": "The construction is not clear; read as \"[even] at the exile, when it grows long\"."
+    }
    }
   },
   {
@@ -46,44 +70,223 @@
    "kind": "p",
    "en": "When a decree was given [Esth 3:14] in the household on high{p037:106}, from the mouth of the Most High [Lam 3:38], to send Israel away for its wickedness and for its sin, to destruction decreed [Isa 10:23], to subjection and contempt [Esth 1:18], to raze the exile from corner to corner, rich and poor together [Ps 49:3]: He sold it into the hand of a hard master and a fierce king [Isa 19:4], Bar Marion{p037:107}: Ashmedai and his company, a growling lion and a prowling bear [Prov 28:15], the lioness and the lion among them [Isa 30:6], and Bar Gurion{p037:108}. And the name of his wife was Lilith (her hand overturns the bed of the sea and the channel{p037:109}), daughter of Matred [Gen 36:39], son of Timyon{p037:110}; and the names of his two sons were Mahlon and Chilion [Ruth 1:2; the names are used for their sense: sickness (*maḥalah*) and destruction (*killayon*)]. His host and those numbered of it [Num 2:4] came from the wilderness [Isa 21:1], from a land cut off [Lev 16:22], the mountains of sand, the river Sabbation{p037:111}. The heads over them [Exod 18:25], mighty in strength [Ps 103:20], ready to uproot everything [the Passover Haggadah]: Joseph ben Shuda ⚠1{p037:112} and Ben Temalion{p038:113}. And he wrote with all authority [Esth 9:29] the deed of purchase [Jer 32:11] on a tablet [Isa 8:1], with a point of diamond [Jer 17:1], of iron that shatters [Dan 2:40], with a pen of iron [Jer 17:1], Indian iron [Avodah Zarah 16a], that goes down and splits marble{p038:114}. And the sale was made on a condition: that they should encircle the land, in all the territory of Israel, with anguish ⚠2 in flames [Jer 15:8], like the oven of Akhnai{p038:115}. And so they confirmed and took upon themselves [Esth 9:27] to fulfil it, according to all that is found written in the book [2 Chr 34:21], the grave things and the light. A troop made a raid [Hos 7:1], and they spread themselves out [Num 11:32] in the house and in the field [Gen 39:5]. No house is too small to have [Exod 12:4] at its thresholds two destroyers: this one swoops on the spoil [1 Sam 14:32], and this one hunts the soul [1 Sam 24:12]. And there is no town with fewer than sixty demons{p038:116}. And of those who are left in them, none of them takes a share ⚠3 in speedy repentance, forsaking and confessing [Prov 28:13]. These on this side are for slaughter and destruction [Esth 9:5], sixty pains{p038:117}, bitter of soul [Judg 18:25] and grieved [Zeph 3:18]; and these on that side, on the other hand, have wedding feasts and dances{p038:118}. These on this side wander for bread, where is it? [Job 15:23], to reproaches [Dan 12:2]; and these on that side have the like of Solomon's banquet{p038:119}: set on the great pot [2 Kgs 4:38], set it on [Ezek 24:3]. These on this side were refined by sword and by flame [Dan 11:33] for what they did not transgress and did not do wrong; and these on that side were not terrified by the sword [1 Chr 21:30], and by their glowing coal they are not burned{p038:120}; they have made their faces harder than rock [Jer 5:3], as if the *tav* of \"you shall live\" had been marked on their foreheads [Ezek 9:4]. The upright are appalled at this [Job 17:8], those who are zealous for the Lord; and over this thing all who grieve will grieve{p038:121}.",
    "notes": {
-    "1": {"he": "יוסף בן שודא", "note": "So printed. The Talmud (Pesachim 110a) has יוסף שידא, \"Joseph the demon\"."},
-    "2": {"he": "עיר בלהבות", "note": "עיר is read as \"anguish\", after עיר ובהלות, \"anguish and terrors\" (Jer 15:8), with להבות, \"flames\", for בהלות. It can also be read simply as \"city\"."},
-    "3": {"he": "אין מהם חולק מהרה תשובה", "note": "The sense of חולק here is not certain (\"takes a share\"? \"dissents\"?)."}
+    "1": {
+     "he": "יוסף בן שודא",
+     "note": "So printed. The Talmud (Pesachim 110a) has יוסף שידא, \"Joseph the demon\"."
+    },
+    "2": {
+     "he": "עיר בלהבות",
+     "note": "עיר is read as \"anguish\", after עיר ובהלות, \"anguish and terrors\" (Jer 15:8), with להבות, \"flames\", for בהלות. It can also be read simply as \"city\"."
+    },
+    "3": {
+     "he": "אין מהם חולק מהרה תשובה",
+     "note": "The sense of חולק here is not certain (\"takes a share\"? \"dissents\"?)."
+    }
    }
   }
  ],
  "footnotes": [
-  {"page": "p033", "n": "82", "en": "*Katheder*, *Stuhl* [German: lectern, chair]. \"[If she brought him] four [maidservants], she sits in an armchair\" (Ketubot 59b). And Rashi explained: \"She does not trouble herself for him, to go on an errand to bring him an object from the house to the upper room.\"", "notes": {}},
-  {"page": "p033", "n": "83", "en": "\"If they said it of bread that is worked, shall they say it of bread that is not worked?\" (Pesachim 37a).", "notes": {}},
-  {"page": "p033", "n": "84", "en": "\"With Gordelian wine or with Ḥardalian wine\" (Shabbat 62b).", "notes": {}},
-  {"page": "p033", "n": "85", "en": "Berakhot 17a.", "notes": {}},
-  {"page": "p033", "n": "86", "en": "\"At once she was turned into a daughter\" (ibid. 60a); see there, concerning Dinah.", "notes": {}},
-  {"page": "p034", "n": "87", "en": "\"A man should not say: I have no wish for the flesh of swine\" [but: I wish for it, and what can I do, since my Father in heaven has decreed it upon me]. Sifra, and it is cited in Rashi (Leviticus 20:26).", "notes": {}},
-  {"page": "p034", "n": "88", "en": "See above, note 19.", "notes": {}},
-  {"page": "p034", "n": "89", "en": "Avot 6:2.", "notes": {}},
-  {"page": "p034", "n": "90", "en": "\"They sent to R. Judah ben Bathyra: Peace to you, R. Judah ben Bathyra, for you are in Nisibis and your net is spread in Jerusalem\" (Pesachim 3b).", "notes": {}},
-  {"page": "p034", "n": "91", "en": "\"Our Rabbis taught: 'Justice, justice shall you pursue': go after a good court, after R. Eliezer to Lod, etc.\" (Sanhedrin 32b).", "notes": {}},
-  {"page": "p034", "n": "92", "en": "\"And the whole house was filled with light\" (Sotah 12a).", "notes": {}},
-  {"page": "p034", "n": "93", "en": "\"Like the food of Ben Derosai\" (Shabbat 20a). \"He was a robber, and he cooked his dish a third.\" Rashi.", "notes": {}},
-  {"page": "p034", "n": "94", "en": "\"There came out of it: Shabbetai the hoarder of produce\" (Yoma 83b ⚠1).", "notes": {"1": {"he": "יומא פ\"ג ב'", "note": "In the Sefaria text of the Talmud the words are at Yoma 83a."}}},
-  {"page": "p035", "n": "95", "en": "Yalkut, Isaiah.", "notes": {}},
-  {"page": "p035", "n": "96", "en": "The wording of Maimonides in his introduction: \"Greater than Rav is Rabbi, etc.\"", "notes": {}},
-  {"page": "p035", "n": "97", "en": "\"And at the hour when they were shining\" (Yerushalmi Pesachim 1:1).", "notes": {}},
-  {"page": "p035", "n": "98", "en": "The end of Sotah.", "notes": {}},
-  {"page": "p036", "n": "99", "en": "\"For all the wild animals eat thorns\" (Chullin 43b).", "notes": {}},
-  {"page": "p036", "n": "100", "en": "Sanhedrin 111b ⚠1.", "notes": {"1": {"he": "סנהדרין קי\"א ב'", "note": "In the Sefaria text of the Talmud the saying is at Sanhedrin 111a."}}},
-  {"page": "p036", "n": "101", "en": "\"It is better that they be in error and not be wilful\" (Beitzah 30a; Bava Batra 60b).", "notes": {}},
-  {"page": "p036", "n": "102", "en": "Sotah 49b; Sanhedrin 97a.", "notes": {}},
-  {"page": "p036", "n": "103", "en": "\"Not everyone who wishes to take the name may take it\" (Berakhot 16b, in the Mishnah).", "notes": {}},
-  {"page": "p036", "n": "104", "en": "It should read: \"a generation [in which] have come to an end\".", "notes": {}},
-  {"page": "p037", "n": "105", "en": "Sanhedrin 98a.", "notes": {}},
-  {"page": "p037", "n": "106", "en": "*Familie* [German: family]. \"Everyone who occupies himself with Torah for its own sake makes peace in the household on high and in the household below\" (ibid. 99a ⚠1).", "notes": {"1": {"he": "שם צ\"ט א'", "note": "In the Sefaria text of the Talmud the saying is at Sanhedrin 99b."}}},
-  {"page": "p037", "n": "107", "en": "Bava Batra 12b.", "notes": {}},
-  {"page": "p037", "n": "108", "en": "Its explanation: a lion's whelp.", "notes": {}},
-  {"page": "p037", "n": "109", "en": "*Zuto* (*Grund* [German: bottom]) and *shelilot* (*Graben*, *Wasserleitung* [German: ditch, water conduit]). \"In the *zuto* of the sea and in the *shelilot* of a river\" (Bava Metzia 21b). \"What is *shelilot*? Rav Judah said in the name of Samuel: A place where the rainwaters carry off [*sholelim*]\" [and it is from the language of \"for your olives will drop off\" (Deuteronomy 28:40), \"you shall surely pull out for her\" (Ruth 2:16)]; \"and R. Yoḥanan said: A water channel that deals out spoil [*shalal*] to its banks.\"", "notes": {}},
-  {"page": "p037", "n": "110", "en": "Its explanation: silver that goes to waste [*timyon*].", "notes": {}},
-  {"page": "p037", "n": "111", "en": "This river is mentioned (Sanhedrin 65b; Genesis Rabbah 11; She'iltot and Tanḥuma, parashat Bereshit). And see about it a precious essay, which is as its name, \"Imrei Binah\" [Words of Understanding], printed (*Pirḥei Tzafon*, part 2, p. 133), whose author is my friend, the great rabbi and scholar, our teacher R. Samuel Joseph Fuenn, may his light shine.", "notes": {}},
-  {"page": "p037", "n": "112", "en": "Pesachim 110a.", "notes": {}}
+  {
+   "page": "p033",
+   "n": "82",
+   "en": "*Katheder*, *Stuhl* [German: lectern, chair]. \"[If she brought him] four [maidservants], she sits in an armchair\" (Ketubot 59b). And Rashi explained: \"She does not trouble herself for him, to go on an errand to bring him an object from the house to the upper room.\"",
+   "notes": {}
+  },
+  {
+   "page": "p033",
+   "n": "83",
+   "en": "\"If they said it of bread that is worked, shall they say it of bread that is not worked?\" (Pesachim 37a).",
+   "notes": {}
+  },
+  {
+   "page": "p033",
+   "n": "84",
+   "en": "\"With Gordelian wine or with Ḥardalian wine\" (Shabbat 62b).",
+   "notes": {}
+  },
+  {
+   "page": "p033",
+   "n": "85",
+   "en": "Berakhot 17a.",
+   "notes": {}
+  },
+  {
+   "page": "p033",
+   "n": "86",
+   "en": "\"At once she was turned into a daughter\" (ibid. 60a); see there, concerning Dinah.",
+   "notes": {}
+  },
+  {
+   "page": "p034",
+   "n": "87",
+   "en": "\"A man should not say: I have no wish for the flesh of swine\" [but: I wish for it, and what can I do, since my Father in heaven has decreed it upon me]. Sifra, and it is cited in Rashi (Leviticus 20:26).",
+   "notes": {}
+  },
+  {
+   "page": "p034",
+   "n": "88",
+   "en": "See above, note 19.",
+   "notes": {}
+  },
+  {
+   "page": "p034",
+   "n": "89",
+   "en": "Avot 6:2.",
+   "notes": {}
+  },
+  {
+   "page": "p034",
+   "n": "90",
+   "en": "\"They sent to R. Judah ben Bathyra: Peace to you, R. Judah ben Bathyra, for you are in Nisibis and your net is spread in Jerusalem\" (Pesachim 3b).",
+   "notes": {}
+  },
+  {
+   "page": "p034",
+   "n": "91",
+   "en": "\"Our Rabbis taught: 'Justice, justice shall you pursue': go after a good court, after R. Eliezer to Lod, etc.\" (Sanhedrin 32b).",
+   "notes": {}
+  },
+  {
+   "page": "p034",
+   "n": "92",
+   "en": "\"And the whole house was filled with light\" (Sotah 12a).",
+   "notes": {}
+  },
+  {
+   "page": "p034",
+   "n": "93",
+   "en": "\"Like the food of Ben Derosai\" (Shabbat 20a). \"He was a robber, and he cooked his dish a third.\" Rashi.",
+   "notes": {}
+  },
+  {
+   "page": "p034",
+   "n": "94",
+   "en": "\"There came out of it: Shabbetai the hoarder of produce\" (Yoma 83b ⚠1).",
+   "notes": {
+    "1": {
+     "he": "יומא פ\"ג ב'",
+     "note": "In the Sefaria text of the Talmud the words are at Yoma 83a."
+    }
+   }
+  },
+  {
+   "page": "p035",
+   "n": "95",
+   "en": "Yalkut, Isaiah.",
+   "notes": {}
+  },
+  {
+   "page": "p035",
+   "n": "96",
+   "en": "The wording of Maimonides in his introduction: \"Greater than Rav is Rabbi, etc.\"",
+   "notes": {}
+  },
+  {
+   "page": "p035",
+   "n": "97",
+   "en": "\"And at the hour when they were shining\" (Yerushalmi Pesachim 1:1).",
+   "notes": {}
+  },
+  {
+   "page": "p035",
+   "n": "98",
+   "en": "The end of Sotah.",
+   "notes": {}
+  },
+  {
+   "page": "p036",
+   "n": "99",
+   "en": "\"For all the wild animals eat thorns\" (Chullin 43b).",
+   "notes": {}
+  },
+  {
+   "page": "p036",
+   "n": "100",
+   "en": "Sanhedrin 111b ⚠1.",
+   "notes": {
+    "1": {
+     "he": "סנהדרין קי\"א ב'",
+     "note": "In the Sefaria text of the Talmud the saying is at Sanhedrin 111a."
+    }
+   }
+  },
+  {
+   "page": "p036",
+   "n": "101",
+   "en": "\"It is better that they be in error and not be wilful\" (Beitzah 30a; Bava Batra 60b).",
+   "notes": {}
+  },
+  {
+   "page": "p036",
+   "n": "102",
+   "en": "Sotah 49b; Sanhedrin 97a.",
+   "notes": {}
+  },
+  {
+   "page": "p036",
+   "n": "103",
+   "en": "\"Not everyone who wishes to take the name may take it\" (Berakhot 16b, in the Mishnah).",
+   "notes": {}
+  },
+  {
+   "page": "p036",
+   "n": "104",
+   "en": "It should read: \"a generation [in which] have come to an end\".",
+   "notes": {}
+  },
+  {
+   "page": "p037",
+   "n": "105",
+   "en": "Sanhedrin 98a.",
+   "notes": {}
+  },
+  {
+   "page": "p037",
+   "n": "106",
+   "en": "*Familie* [German: family]. \"Everyone who occupies himself with Torah for its own sake makes peace in the household on high and in the household below\" (ibid. 99a ⚠1).",
+   "notes": {
+    "1": {
+     "he": "שם צ\"ט א'",
+     "note": "In the Sefaria text of the Talmud the saying is at Sanhedrin 99b."
+    }
+   }
+  },
+  {
+   "page": "p037",
+   "n": "107",
+   "en": "Bava Batra 12b.",
+   "notes": {}
+  },
+  {
+   "page": "p037",
+   "n": "108",
+   "en": "Its explanation: a lion's whelp.",
+   "notes": {}
+  },
+  {
+   "page": "p037",
+   "n": "109",
+   "en": "*Zuto* (*Grund* [German: bottom]) and *shelilot* (*Graben*, *Wasserleitung* [German: ditch, water conduit]). \"In the *zuto* of the sea and in the *shelilot* of a river\" (Bava Metzia 21b). \"What is *shelilot*? Rav Judah said in the name of Samuel: A place where the rainwaters carry off [*sholelim*]\" [and it is from the language of \"for your olives will drop off\" (Deuteronomy 28:40), \"you shall surely pull out for her\" (Ruth 2:16)]; \"and R. Yoḥanan said: A water channel that deals out spoil [*shalal*] to its banks.\"",
+   "notes": {}
+  },
+  {
+   "page": "p037",
+   "n": "110",
+   "en": "Its explanation: silver that goes to waste [*timyon*].",
+   "notes": {}
+  },
+  {
+   "page": "p037",
+   "n": "111",
+   "en": "This river is mentioned (Sanhedrin 65b; Genesis Rabbah 11; She'iltot and Tanḥuma, parashat Bereshit). And see about it a precious essay, which is as its name, \"Imrei Binah\" [Words of Understanding], printed (*Pirḥei Tzafon*, part 2, p. 133), whose author is my friend, the great rabbi and scholar, our teacher R. Samuel Joseph Fuenn, may his light shine.",
+   "notes": {}
+  },
+  {
+   "page": "p037",
+   "n": "112",
+   "en": "Pesachim 110a.",
+   "notes": {}
+  }
  ],
  "report": "Pages p033–p037 (printed pp. 17–21) are proofread and translated: 6 paragraphs (the last one finished on p038, line 14) and notes 82–112. OCR errors fixed: ה/ח, ג/נ (מגפן, הדאגה), ס/ש and צ/ל in the Rashi-type notes (פרוסה, צדק צדק), the lost word סבטיון at the end of p037 line 12, the damaged note numbers 83 and 107, Familie in note 106, spaces before punctuation. All Bible references were run through verses.py: none had a wrong verse, 7 weak ones (one common word) were removed; the Talmud search confirmed the notes' leaves, except notes 94, 100 and 106, where Sefaria has the facing side (marked ⚠). For the editor: the author writes \"R. Eliezer ben Azariah in Lod\" (note 91 has R. Eliezer); doubtful words are marked in rows 2, 4, 5 and 6 (הצפון, דמיו, בישרה, נתנו לה, בחרבה, לגלות כי יארך, בן שודא, עיר בלהבות, חולק); the first 14 lines of p033 and the first note lines there belong to unit 2."
 }

@@ -65,11 +65,15 @@
   {
    "start": "p123:27",
    "kind": "p",
-   "en": "The author says: I finished the epistle in the tenth month, that is the month of Tevet [Esth 2:16], after the fifth thousand, eighty-three years old [Exod 7:7; said of Aaron; here the year (5)083 after the fifth thousand, that is Tevet 5083, winter 1322–23, not the author's age: he was born in 1286]. I am he whose thousand is the poorest [Judg 6:15] among those who know letters [Isa 29:12], young in being [Job 32:6] among the least of the servants of their servants [Gen 9:25], praying to the Lord, the God of heaven [Neh 1:4], for the remnant that is left [Isa 37:4], though I am not worthy; smitten of God and afflicted [Isa 53:4] by the reversals of time, in general and in particular; roaring like a lion at the distress of his time, his own and that of others; when one does violence to his booth [Lam 2:6], tramples him like the mire of the streets [Isa 10:6], loads on his shoulder a burden of hardships and terrors; who makes prayer continually for the remnant, the treasure of his nation, by decree and custom ⚠1.",
+   "en": "The author says: I finished the epistle in the tenth month, that is the month of Tevet [Esth 2:16], after the fifth thousand, eighty-three years old [Exod 7:7; said of Aaron; here the year (5)083 after the fifth thousand, that is Tevet 5083, winter 1322–23, not the author's age: he was born in 1286] ⚠2. I am he whose thousand is the poorest [Judg 6:15] among those who know letters [Isa 29:12], young in being [Job 32:6] among the least of the servants of their servants [Gen 9:25], praying to the Lord, the God of heaven [Neh 1:4], for the remnant that is left [Isa 37:4], though I am not worthy; smitten of God and afflicted [Isa 53:4] by the reversals of time, in general and in particular; roaring like a lion at the distress of his time, his own and that of others; when one does violence to his booth [Lam 2:6], tramples him like the mire of the streets [Isa 10:6], loads on his shoulder a burden of hardships and terrors; who makes prayer continually for the remnant, the treasure of his nation, by decree and custom ⚠1.",
    "notes": {
     "1": {
      "he": "גזרה ונימוס",
      "note": "Literally \"decree and *nimus*\" (Greek *nomos*, \"law, custom\"), set for the rhyme in -מוס; how it joins the sentence is not certain."
+    },
+    "2": {
+     "he": "אחר האלף החמישי בן שלש ושמנים שנה",
+     "note": "The manuscripts have one word more: טבת והעולם אחר האלף החמישי בן שלש ושמנים שנה, \"and the world, after the fifth thousand, is eighty-three years old\", that is the year 5083 (Bodleian MS Michael 240 and others, quoted by T. Dunkelgrün, \"Dating the Even Bohan of Qalonymos ben Qalonymos of Arles: A Microhistory of Scholarship\", pp. 54–55). The printed editions lost the word והעולם, and the words were then read as the author's age."
     }
    }
   },
