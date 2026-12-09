@@ -71,7 +71,8 @@ def parse_pages(stems):
     units, notes, para = [], [], []
     # a call: a number and ')' right after a word or a full stop. The print numbers the notes through the whole
     # book, and the reader keeps those numbers.
-    call = re.compile(r"(?<=[א-ת׳״'\"“”„),.?!])\s?(\d{1,3})\)")
+    # A call can also stand at the start of a printed line (it belongs to the last word of the line before).
+    call = re.compile(r"(?:^|(?<=[א-ת׳״'\"“”„),.?!]))\s?(\d{1,3})\)")
     nonlocal_seq = [0]
     cur = None  # a note may run on into the next page's footnote block
     CALLS.clear()
@@ -97,6 +98,10 @@ def parse_pages(stems):
                 nonlocal_seq[0] = int(m.group(1)); local[m.group(1)] = nonlocal_seq[0]; CALLS[(stem, m.group(1))] = nonlocal_seq[0]
                 return f"⟦{nonlocal_seq[0]}⟧"
             s = call.sub(num, s)
+            lead = re.match(r"⟦\d+⟧\s*", s)
+            if lead and para:
+                # a call at the start of a line: join it to the line before, in front of a page mark
+                para[-1] += lead.group(0).strip(); s = s[lead.end():]
             if first and s:
                 s = f"{{page:{stem}}} " + s
                 first = False
