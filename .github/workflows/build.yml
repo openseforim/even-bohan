@@ -1,0 +1,18 @@
+# Build this reader on GitHub Actions with the shared build kit (openseforim/kit).
+# Mode now: build and compare with the committed pages (deploy: false). See the kit's README.
+name: build
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  build:
+    uses: openseforim/kit/.github/workflows/build-reader.yml@v0.2.0
+    with:
+      slug: even-bohan
+      kit-ref: v0.2.0
+      deploy: false
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
