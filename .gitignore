@@ -5,3 +5,7 @@ data/work/pilot/verses_out.txt
 data/work/u*/
 logs/
 __pycache__/
+
+# built by GitHub Actions (.github/workflows/build.yml) and deployed to Pages; build locally to preview
+docs/*.html
+docs/work.json

@@ -2,6 +2,10 @@
 
 Site: <https://openseforim.org/even-bohan/>
 
+The pages are built by GitHub Actions on every push (`.github/workflows/build.yml`, with the shared build kit
+[openseforim/kit](https://github.com/openseforim/kit)) and are not committed. To preview locally:
+`py -3.13 -I scripts/build_site.py` (needs the kit: `py -3.13 -m pip install -e ../openseforim-kit`).
+
 Kalonymus ben Kalonymus ben Meir (born at Arles in 1286, died after 1328), called Maestro Calo, wrote *Even Boḥan*
 ("The Touchstone") in 1322: a moral satire in rhymed prose on the Jewish society of Provence and Catalonia, on its
 scholars, its rich men and himself, which ends in a lament for the sufferings of the Jews in his time. No complete
