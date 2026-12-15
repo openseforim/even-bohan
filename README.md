@@ -1,16 +1,18 @@
 # Kalonymus ben Kalonymus, *Even Boḥan*: Hebrew and English
 
-Site: <https://openseforim.org/even-bohan/>
-
-The pages are built by GitHub Actions on every push (`.github/workflows/build.yml`, with the shared build kit
-[openseforim/kit](https://github.com/openseforim/kit)) and are not committed. To preview locally:
-`py -3.13 -I scripts/build_site.py` (needs the kit: `py -3.13 -m pip install -e ../openseforim-kit`).
-
 Kalonymus ben Kalonymus ben Meir (born at Arles in 1286, died after 1328), called Maestro Calo, wrote *Even Boḥan*
 ("The Touchstone") in 1322: a moral satire in rhymed prose on the Jewish society of Provence and Catalonia, on its
 scholars, its rich men and himself, which ends in a lament for the sufferings of the Jews in his time. No complete
 English translation is known. This repository holds a Hebrew text checked against the scan, an English translation
 paragraph by paragraph, and the scripts that build the reader.
+
+<!-- top block: made by openseforim-kit/scripts/readme_top_block.py; edit work.json, not these lines -->
+**[Read it at openseforim.org/even-bohan](https://openseforim.org/even-bohan/)**
+
+- **Status:** Complete · the rhymed half (pp. 1–62), with the lament and the closing note
+- **Cite:** Kalonymus ben Kalonymus, *Even Boḥan*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim, <https://openseforim.org/even-bohan/>.
+- **Found a mistake?** [Open an issue](https://github.com/openseforim/even-bohan/issues) on this repository.
+<!-- end of top block -->
 
 ## Status
 
@@ -66,3 +68,9 @@ matter of the 1865 edition (title page, dedication to Zunz, Wolf's poem and intr
 
 Text and translation: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The Hebrew original is in the
 public domain.
+
+## For developers
+
+The pages are built by GitHub Actions on every push (`.github/workflows/build.yml`, with the shared build kit
+[openseforim/kit](https://github.com/openseforim/kit)) and are not committed. To preview locally:
+`py -3.13 -I scripts/build_site.py` (needs the kit: `py -3.13 -m pip install -e ../openseforim-kit`).
