@@ -7,10 +7,10 @@ on:
   workflow_dispatch:
 jobs:
   build:
-    uses: openseforim/kit/.github/workflows/build-reader.yml@v0.2.0
+    uses: openseforim/kit/.github/workflows/build-reader.yml@v0.2.1
     with:
       slug: even-bohan
-      kit-ref: v0.2.0
+      kit-ref: v0.2.1
       deploy: false
     permissions:
       contents: read
