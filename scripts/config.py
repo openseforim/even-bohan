@@ -78,6 +78,16 @@ scholars, its rich men and himself, which ends in a lament for the sufferings of
 known now above all for the passage in which the author wishes that he had been born a woman. No complete English
 translation is known."""
 
+# The pages also load docs/style.css (the verse lines of the Sentences view).
+OWN_CSS = True
+# The paragraph "About this text" at the top of each part page ({pages}, {edition}, {scan_name} are filled in).
+PART_ABOUT = """Pp. {pages} ({edition}). One row is one heading or one paragraph of the print. The notes of the
+1865 edition (<i>Avnei Milluim</i>, by Joseph Kohen-Zedek: the rabbinic sources of the author's phrases) follow the
+text, with their numbers as printed. Boxes marked "p. N" in the Hebrew show where a printed page begins; they link to
+{scan_name}, and the <b>Scan</b> button at the top shows the page beside the text. References in
+<span class="ref">[gray brackets]</span> are the translator's. <a class="warn" href="#notes">⚠</a> marks an uncertain
+rendering. The Hebrew was checked against the scan line by line; spelling and abbreviations are as printed."""
+
 BACKGROUND_BLURB = "Kalonymus of Arles, how the book is built, and the persecutions of 1306–1321 behind it."
 
 INDEX_BODY = """<h2>The Hebrew text</h2>
