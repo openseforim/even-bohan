@@ -150,5 +150,5 @@ WORK = {"schema": 1, "slug": "even-bohan", "order": 27, "kind": "translation",
                          "scan_rights": {"name": "public domain"}},
         "method": "Paragraph-aligned Hebrew and English; Hebrew from Kraken OCR checked against the scan.",
         "cite": "Kalonymus ben Kalonymus, *Even Boḥan*, Hebrew text with English translation, ed. Ezra Brand. Open Seforim",
-        "url": "https://openseforim.org/even-bohan/", "repo": "https://github.com/openseforim/even-bohan",
+        "url": "https://openseforim.org/even-bohan/", "repo": "https://github.com/openseforim/even-bohan", "doi": "10.5281/zenodo.25419302",
         "licence": {"name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/"}}
